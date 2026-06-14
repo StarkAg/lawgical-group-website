@@ -37,64 +37,27 @@ export default function GavelCursor() {
   useEffect(() => {
     if (isTouchDevice) return;
 
-    const handleMouseEnterLink = () => setHoverState('hovering-link');
-    const handleMouseEnterButton = () => setHoverState('hovering-button');
-    
-    const handleMouseEnterAttorney = (e) => {
-      setHoverState('hovering-attorney');
-      setTooltipText(e.currentTarget.getAttribute('data-cursor-tooltip') || 'View Bio');
+    const onMouseOver = (e) => {
+      const target = e.target;
+      if (target.closest('[data-cursor-tooltip]')) {
+        setHoverState('hovering-attorney');
+        setTooltipText(target.closest('[data-cursor-tooltip]').getAttribute('data-cursor-tooltip') || 'View Bio');
+      } else if (target.closest('button, .btn, .segmented-chip, .filter-tab, [role="button"]')) {
+        setHoverState('hovering-button');
+        setTooltipText('');
+      } else if (target.closest('a, .nav-link, .mega-menu-link, .page-dot, .social-btn')) {
+        setHoverState('hovering-link');
+        setTooltipText('');
+      } else {
+        setHoverState('');
+        setTooltipText('');
+      }
     };
 
-    const handleMouseLeave = () => {
-      setHoverState('');
-      setTooltipText('');
-    };
-
-    const updateListeners = () => {
-      const links = document.querySelectorAll('a, .nav-link, .mega-menu-link, .page-dot, .social-btn');
-      const buttons = document.querySelectorAll('button, .btn, .segmented-chip, .filter-tab');
-      const attorneys = document.querySelectorAll('[data-cursor-tooltip]');
-
-      links.forEach(el => {
-        el.addEventListener('mouseenter', handleMouseEnterLink);
-        el.addEventListener('mouseleave', handleMouseLeave);
-      });
-
-      buttons.forEach(el => {
-        el.addEventListener('mouseenter', handleMouseEnterButton);
-        el.addEventListener('mouseleave', handleMouseLeave);
-      });
-
-      attorneys.forEach(el => {
-        el.addEventListener('mouseenter', handleMouseEnterAttorney);
-        el.addEventListener('mouseleave', handleMouseLeave);
-      });
-    };
-
-    updateListeners();
-    const observer = new MutationObserver(updateListeners);
-    observer.observe(document.body, { childList: true, subtree: true });
+    document.addEventListener('mouseover', onMouseOver);
 
     return () => {
-      observer.disconnect();
-      const links = document.querySelectorAll('a, .nav-link, .mega-menu-link, .page-dot, .social-btn');
-      const buttons = document.querySelectorAll('button, .btn, .segmented-chip, .filter-tab');
-      const attorneys = document.querySelectorAll('[data-cursor-tooltip]');
-
-      links.forEach(el => {
-        el.removeEventListener('mouseenter', handleMouseEnterLink);
-        el.removeEventListener('mouseleave', handleMouseLeave);
-      });
-
-      buttons.forEach(el => {
-        el.removeEventListener('mouseenter', handleMouseEnterButton);
-        el.removeEventListener('mouseleave', handleMouseLeave);
-      });
-
-      attorneys.forEach(el => {
-        el.removeEventListener('mouseenter', handleMouseEnterAttorney);
-        el.removeEventListener('mouseleave', handleMouseLeave);
-      });
+      document.removeEventListener('mouseover', onMouseOver);
     };
   }, [isTouchDevice]);
 

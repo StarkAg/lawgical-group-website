@@ -497,7 +497,7 @@ export const PRACTICE_PREVIEWS = {
     },
     attorney: { en: 'Muskan Bangani', ar: 'مسكان بانغاني', zh: '穆斯坎·班加尼' },
     role: { en: 'Legal Associate', ar: 'مساعدة قانونية', zh: '执业律师' },
-    image: '/images/portraits/muskan-bg.png' // Wait, portrait file is muskan-bangani.png
+    image: '/images/portraits/muskan-bangani.png'
   },
   'BF': {
     name: { en: 'Banking & Finance Law', ar: 'قانون البنوك والتمويل', zh: '银行与金融法' },
@@ -613,5 +613,3 @@ export const PRACTICE_PREVIEWS = {
   }
 };
 
-// Fix typo for IP image
-PRACTICE_PREVIEWS.IP.image = '/images/portraits/muskan-bangani.png';

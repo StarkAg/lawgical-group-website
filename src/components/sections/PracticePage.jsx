@@ -7,44 +7,44 @@ const MILESTONES = [
   { 
     year: '2004', 
     title: 'Founded in Dubai', 
-    titleZh: 'åˆ›ç«‹äºŽè¿ªæ‹œ',
+    titleZh: '创立于迪拜',
     desc: 'Lawgical Group established as a boutique corporate advisory practice in the heart of Dubai.',
-    descZh: 'Lawgical Group æˆç«‹äºŽè¿ªæ‹œå¸‚ä¸­å¿ƒï¼Œæœ€åˆæ˜¯ä¸€å®¶ç²¾å“å…¬å¸é¡¾é—®äº‹åŠ¡æ‰€ã€‚'
+    descZh: 'Lawgical Group 成立于迪拜市中心，最初是一家精品公司顾问事务所。'
   },
   { 
     year: '2008', 
     title: 'Regional Expansion', 
-    titleZh: 'åŒºåŸŸæ‹“å±•',
+    titleZh: '区域拓展',
     desc: 'Extended our services to serve clients across the GCC, building a cross-border transactions practice.',
-    descZh: 'ä¸šåŠ¡å»¶ä¼¸è‡³æœåŠ¡æ•´ä¸ªæµ·åˆä¼šåœ°åŒºçš„å®¢æˆ·ï¼Œå»ºç«‹èµ·è·¨å¢ƒäº¤æ˜“æœåŠ¡ä¸šåŠ¡ã€‚'
+    descZh: '业务延伸至服务整个海合会地区的客户，建立起跨境交易服务业务。'
   },
   { 
     year: '2012', 
     title: 'Litigation Practice Launched', 
-    titleZh: 'æŽ¨å‡ºè¯‰è®¼ä¸šåŠ¡',
+    titleZh: '推出诉讼业务',
     desc: 'Expanded into commercial litigation and international arbitration, representing clients in DIAC and ICC proceedings.',
-    descZh: 'ä¸šåŠ¡æ‰©å±•è‡³å•†ä¸šè¯‰è®¼ä¸Žå›½é™…ä»²è£ï¼Œä»£è¡¨å®¢æˆ·å‚ä¸Ž DIAC å’Œ ICC ä»²è£ç¨‹åºã€‚'
+    descZh: '业务扩展至商业诉讼与国际仲裁，代表客户参与 DIAC 和 ICC 仲裁程序。'
   },
   { 
     year: '2016', 
     title: 'DIFC & ADGM Expertise', 
-    titleZh: 'DIFC ä¸Ž ADGM ä¸“ä¸šçŸ¥è¯†',
+    titleZh: 'DIFC 与 ADGM 专业知识',
     desc: 'Developed specialist capabilities advising clients in the DIFC and Abu Dhabi Global Market jurisdictions.',
-    descZh: 'å»ºç«‹èµ·åœ¨è¿ªæ‹œå›½é™…é‡‘èžä¸­å¿ƒï¼ˆDIFCï¼‰å’Œé˜¿å¸ƒæ‰Žæ¯”å…¨çƒå¸‚åœºï¼ˆADGMï¼‰å¸æ³•ç®¡è¾–åŒºä¸ºå®¢æˆ·æä¾›æœåŠ¡çš„é«˜æ°´å¹³ä¸“ä¸šèƒ½åŠ›ã€‚'
+    descZh: '建立起在迪拜国际金融中心（DIFC）和阿布扎比全球市场（ADGM）司法管辖区为客户提供服务的高水平专业能力。'
   },
   { 
     year: '2020', 
     title: 'Digital & Regulatory Advisory', 
-    titleZh: 'æ•°å­—ä¸Žç›‘ç®¡å’¨è¯¢',
+    titleZh: '数字与监管咨询',
     desc: 'Launched a dedicated regulatory and compliance practice to serve the UAE\'s fast-evolving technology and fintech sector.',
-    descZh: 'æŽ¨å‡ºä¸“é—¨çš„ç›‘ç®¡ä¸Žåˆè§„ä¸šåŠ¡ï¼ŒæœåŠ¡äºŽé˜¿è”é…‹å¿«é€Ÿå‘å±•çš„ç§‘æŠ€ä¸Žé‡‘èžç§‘æŠ€è¡Œä¸šã€‚'
+    descZh: '推出专门的监管与合规业务，服务于阿联酋快速发展的科技与金融科技行业。'
   },
   { 
     year: '2024', 
     title: 'Two Decades of Excellence', 
-    titleZh: 'å“è¶ŠäºŒåè½½',
+    titleZh: '卓越二十载',
     desc: 'Celebrating 20 years of trusted legal counsel, with 200+ corporate clients across the UAE and GCC.',
-    descZh: 'åº†ç¥æä¾›ä¿¡èµ–æ³•å¾‹æœåŠ¡ 20 å‘¨å¹´ï¼Œåœ¨é˜¿è”é…‹å’Œæµ·åˆä¼šåœ°åŒºæ‹¥æœ‰ 200 å¤šå®¶ä¼ä¸šå®¢æˆ·ã€‚'
+    descZh: '庆祝提供信赖法律服务 20 周年，在阿联酋和海合会地区拥有 200 多家企业客户。'
   },
 ];
 
@@ -71,56 +71,56 @@ const JOURNEY_PILLARS = [
   {
     step: '01',
     nameEn: 'TRUST',
-    nameAr: 'Ø§Ù„Ø«Ù‚Ø©',
-    nameZh: 'ä¿¡ä»»',
+    nameAr: 'الثقة',
+    nameZh: '信任',
     subEn: 'The Foundation of Counsel',
-    subAr: 'Ø£Ø³Ø§Ø³ Ø§Ù„Ø§Ø³ØªØ´Ø§Ø±Ø©',
-    subZh: 'é¡¾é—®çš„åŸºçŸ³',
+    subAr: 'أساس الاستشارة',
+    subZh: '顾问的基石',
     descEn: 'For over twenty years, we have built relationships on absolute confidentiality, clear alignment, and deep trust. Every legal strategy begins with a shared commitment.',
-    descAr: 'Ø¹Ù„Ù‰ Ù…Ø¯Ù‰ Ø£ÙƒØ«Ø± Ù…Ù† Ø¹Ø´Ø±ÙŠÙ† Ø¹Ø§Ù…Ø§Ù‹ØŒ Ø¨Ù†ÙŠÙ†Ø§ Ø¹Ù„Ø§Ù‚Ø§ØªÙ†Ø§ Ø¹Ù„Ù‰ Ø§Ù„Ø³Ø±ÙŠØ© Ø§Ù„Ù…Ø·Ù„Ù‚Ø© ÙˆØ§Ù„Ù†Ø²Ø§Ù‡Ø© ÙˆØ§Ù„Ø¹Ù…Ù„ Ø§Ù„Ø¯Ø¤ÙˆØ¨. ÙÙƒÙ„ Ø§Ø³ØªØ±Ø§ØªÙŠØ¬ÙŠØ© Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© ØªØ¨Ø¯Ø£ Ø¨Ø§Ù„ØªØ²Ø§Ù… Ù…Ø´ØªØ±Ùƒ ÙˆØ«Ù‚Ø© Ù…ØªØ¨Ø§Ø¯Ù„Ø©.',
-    descZh: 'äºŒåå¤šå¹´æ¥ï¼Œæˆ‘ä»¬å§‹ç»ˆåœ¨ç»å¯¹ä¿å¯†ã€é«˜åº¦ååŒä¸Žæ·±åŽšä¿¡ä»»çš„åŸºç¡€ä¸Šå»ºç«‹åˆä½œå…³ç³»ã€‚æ¯ä¸€é¡¹æ³•å¾‹ç­–ç•¥éƒ½å§‹äºŽå…±åŒçš„æ‰¿è¯ºã€‚'
+    descAr: 'على مدى أكثر من عشرين عاماً، بنينا علاقاتنا على السرية المطلقة والنزاهة والعمل الدؤوب. فكل استراتيجية قانونية تبدأ بالتزام مشترك وثقة متبادلة.',
+    descZh: '二十多年来，我们始终在绝对保密、高度协同与深厚信任的基础上建立合作关系。每一项法律策略都始于共同的承诺。'
   },
   {
     step: '02',
     nameEn: 'EXPERTISE',
-    nameAr: 'Ø§Ù„Ø®Ø¨Ø±Ø©',
-    nameZh: 'ä¸“ä¸š',
+    nameAr: 'الخبرة',
+    nameZh: '专业',
     subEn: 'Mastery of the Legal Landscape',
-    subAr: 'Ø§Ù„ØªÙ…ÙƒÙ† Ù…Ù† Ø§Ù„Ù…Ø´Ù‡Ø¯ Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠ',
-    subZh: 'ç²¾é€šæ³•å¾‹ç‰ˆå›¾',
+    subAr: 'التمكن من المشهد القانوني',
+    subZh: '精通法律版图',
     descEn: 'Across 16 practice areas and two jurisdictions, our advocates bring court-certified authority and deep regulatory insight to protect your commercial interests.',
-    descAr: 'ÙÙŠ 16 Ù…Ø¬Ø§Ù„ Ù…Ù…Ø§Ø±Ø³Ø© ÙˆØ¶Ù…Ù† Ù†Ø·Ø§Ù‚ÙŠÙ† Ù‚Ø¶Ø§Ø¦ÙŠÙŠÙ†ØŒ ÙŠÙ‚Ø¯Ù… Ù…Ø­Ø§Ù…ÙˆÙ†Ø§ Ù…Ø³ØªÙˆÙŠØ§Øª Ø§Ø³ØªØ«Ù†Ø§Ø¦ÙŠØ© Ù…Ù† Ø§Ù„Ø®Ø¨Ø±Ø© ÙˆØ§Ù„Ø¹Ù…Ù‚ Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠ Ù„Ø­Ù…Ø§ÙŠØ© Ù…ØµØ§Ù„Ø­Ùƒ Ø§Ù„ØªØ¬Ø§Ø±ÙŠØ©.',
-    descZh: 'åœ¨ 16 ä¸ªä¸šåŠ¡é¢†åŸŸå’Œä¸¤ä¸ªå¸æ³•ç®¡è¾–åŒºå†…ï¼Œæˆ‘ä»¬çš„å¾‹å¸ˆå‡­å€Ÿæ³•é™¢è®¤è¯çš„æƒå¨å’Œæ·±åŽšçš„ç›‘ç®¡æ´žå¯ŸåŠ›ä¿æŠ¤æ‚¨çš„å•†ä¸šåˆ©ç›Šã€‚'
+    descAr: 'في 16 مجال ممارسة وضمن نطاقين قضائيين، يقدم محامونا مستويات استثنائية من الخبرة والعمق القانوني لحماية مصالحك التجارية.',
+    descZh: '在 16 个业务领域和两个司法管辖区内，我们的律师凭借法院认证的权威和深厚的监管洞察力保护您的商业利益。'
   },
   {
     step: '03',
     nameEn: 'STRATEGY',
-    nameAr: 'Ø§Ù„Ø§Ø³ØªØ±Ø§ØªÙŠØ¬ÙŠØ©',
-    nameZh: 'æˆ˜ç•¥',
+    nameAr: 'الاستراتيجية',
+    nameZh: '战略',
     subEn: 'Precision in Execution',
-    subAr: 'Ø§Ù„Ø¯Ù‚Ø© ÙÙŠ Ø§Ù„ØªÙ†ÙÙŠØ°',
-    subZh: 'ç²¾å‡†æ‰§è¡Œ',
+    subAr: 'الدقة في التنفيذ',
+    subZh: '精准执行',
     descEn: 'Law is not a static set of rules, but a framework for growth. We translate complex regional regulations into precise, actionable strategies tailored to your business objectives.',
-    descAr: 'Ø§Ù„Ù‚Ø§Ù†ÙˆÙ† Ù„ÙŠØ³ Ù…Ø¬Ø±Ø¯ Ù‚ÙˆØ§Ø¹Ø¯ Ø¬Ø§Ù…Ø¯Ø©ØŒ Ø¨Ù„ Ù‡Ùˆ Ø¥Ø·Ø§Ø± Ù„Ù„Ù†Ù…Ùˆ ÙˆØ§Ù„ØªÙ…ÙƒÙŠÙ†. Ù†Ø­Ù† Ù†ØªØ±Ø¬Ù… Ø§Ù„Ø£Ù†Ø¸Ù…Ø© Ø§Ù„Ø¥Ù‚Ù„ÙŠÙ…ÙŠØ© Ø§Ù„Ù…Ø¹Ù‚Ø¯Ø© Ø¥Ù„Ù‰ Ø§Ø³ØªØ±Ø§ØªÙŠØ¬ÙŠØ§Øª Ø¯Ù‚ÙŠÙ‚Ø© ÙˆÙ‚Ø§Ø¨Ù„Ø© Ù„Ù„ØªÙ†ÙÙŠØ° ØªÙ†Ø§Ø³Ø¨ Ø£Ù‡Ø¯Ø§Ù Ø£Ø¹Ù…Ø§Ù„Ùƒ.',
-    descZh: 'æ³•å¾‹ä¸æ˜¯ä¸€æˆä¸å˜çš„è§„åˆ™ï¼Œè€Œæ˜¯å¢žé•¿çš„æ¡†æž¶ã€‚æˆ‘ä»¬å°†å¤æ‚çš„åŒºåŸŸæ³•è§„è½¬åŒ–ä¸ºé‡èº«å®šåˆ¶ã€ç²¾å‡†ä¸”å¯æ‰§è¡Œçš„æˆ˜ç•¥ï¼Œä»¥å®žçŽ°æ‚¨çš„å•†ä¸šç›®æ ‡ã€‚'
+    descAr: 'القانون ليس مجرد قواعد جامدة، بل هو إطار للنمو والتمكين. نحن نترجم الأنظمة الإقليمية المعقدة إلى استراتيجيات دقيقة وقابلة للتنفيذ تناسب أهداف أعمالك.',
+    descZh: '法律不是一成不变的规则，而是增长的框架。我们将复杂的区域法规转化为量身定制、精准且可执行的战略，以实现您的商业目标。'
   },
   {
     step: '04',
     nameEn: 'RESULTS',
-    nameAr: 'Ø§Ù„ØªÙ…ÙƒÙŠÙ† Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠ',
-    nameZh: 'æˆæžœ',
+    nameAr: 'التمكين القانوني',
+    nameZh: '成果',
     subEn: 'Proven Corporate Outcomes',
-    subAr: 'Ù†ØªØ§Ø¦Ø¬ Ù…Ø¤Ø³Ø³ÙŠØ© Ù…Ø«Ø¨ØªØ©',
-    subZh: 'ç»è¯å®žçš„å•†ä¸šæˆæ•ˆ',
+    subAr: 'نتائج مؤسسية مثبتة',
+    subZh: '经证实的商业成效',
     descEn: 'From high-stakes dispute resolution to multi-million dollar cross-border acquisitions, we deliver measurable results that secure your business and empower your future.',
-    descAr: 'Ø¨Ø¯Ø¡Ø§Ù‹ Ù…Ù† ØªØ³ÙˆÙŠØ© Ø§Ù„Ù†Ø²Ø§Ø¹Ø§Øª Ø§Ù„ÙƒØ¨Ø±Ù‰ Ø¥Ù„Ù‰ Ø¹Ù…Ù„ÙŠØ§Øª Ø§Ù„Ø§Ø³ØªØ­ÙˆØ§Ø° Ø§Ù„Ø¹Ø§Ø¨Ø±Ø© Ù„Ù„Ø­Ø¯ÙˆØ¯ Ø¨Ù…Ù„ÙŠØ§Ø±Ø§Øª Ø§Ù„Ø¯ÙˆÙ„Ø§Ø±Ø§ØªØŒ Ù†Ø­Ù† Ù†Ø­Ù‚Ù‚ Ù†ØªØ§Ø¦Ø¬ Ù…Ù„Ù…ÙˆØ³Ø© ØªØ¤Ù…Ù† Ø£Ø¹Ù…Ø§Ù„Ùƒ ÙˆØªÙ…Ù‡Ø¯ Ø§Ù„Ø·Ø±ÙŠÙ‚ Ù„Ù†Ù…ÙˆÙƒ Ø§Ù„Ù…Ø³ØªÙ‚Ø¨Ù„ÙŠ.',
-    descZh: 'ä»Žé«˜é£Žé™©çš„äº‰è®®è§£å†³åˆ°æ•°ç™¾ä¸‡ç¾Žå…ƒçš„è·¨å¢ƒå¹¶è´­ï¼Œæˆ‘ä»¬æä¾›å¯è¡¡é‡çš„æˆæžœï¼Œä¸ºæ‚¨çš„ä¸šåŠ¡ä¿é©¾æŠ¤èˆªå¹¶èµ‹èƒ½æ‚¨çš„æœªæ¥ã€‚'
+    descAr: 'بدءاً من تسوية النزاعات الكبرى إلى عمليات الاستحواذ العابرة للحدود بمليارات الدولارات، نحن نحقق نتائج ملموسة تؤمن أعمالك وتمهد الطريق لنموك المستقبلي.',
+    descZh: '从高风险的争议解决到数百万美元的跨境并购，我们提供可衡量的成果，为您的业务保驾护航并赋能您的未来。'
   }
 ];
 
 // --- SKYLINE IMAGE PATHS: Swap these to update the hero background without changing code ---
 const SKYLINE_IMAGES = {
-  // Primary skyline â€” the hero layer (use user's reference images for best quality)
+  // Primary skyline — the hero layer (use user's reference images for best quality)
   primary: 'Refrence/Award-winning_architectural_visualization_of_the_202606132120.jpeg',
   // Secondary skyline for mid-depth parallax layer
   secondary: 'Refrence/Panoramic_view_of_the_Dubai_202606132121.jpeg',
@@ -167,7 +167,7 @@ function ThreeArchitectureBg({ active = true }) {
     camera.position.set(0, 0, 10);
     camera.lookAt(0, 0, 0);
 
-    // Renderer â€” transparent background so the CSS navy shows through
+    // Renderer — transparent background so the CSS navy shows through
     const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
     renderer.setSize(width, height);
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
@@ -196,11 +196,11 @@ function ThreeArchitectureBg({ active = true }) {
           // Scale the plane to cover the viewport completely (object-fit: cover)
           let planeW, planeH;
           if (imgAspect > aspect) {
-            // Image is wider â€” scale height to match, width overflows
+            // Image is wider — scale height to match, width overflows
             planeH = frustumHeight * scaleMultiplier;
             planeW = planeH * imgAspect;
           } else {
-            // Image is taller â€” scale width to match, height overflows
+            // Image is taller — scale width to match, height overflows
             planeW = frustumWidth * scaleMultiplier;
             planeH = planeW / imgAspect;
           }
@@ -221,7 +221,7 @@ function ThreeArchitectureBg({ active = true }) {
           layerGroup.add(mesh);
           resolve(mesh);
         }, undefined, () => {
-          // Texture load failed â€” resolve silently
+          // Texture load failed — resolve silently
           resolve(null);
         });
       });
@@ -303,13 +303,13 @@ function ThreeArchitectureBg({ active = true }) {
 
     const initLayers = async () => {
       const results = await Promise.all([
-        // Layer 0 â€” Background skyline (deepest, slight scale up for parallax room)
+        // Layer 0 — Background skyline (deepest, slight scale up for parallax room)
         createImagePlane(SKYLINE_IMAGES.secondary, -2, 0.3, 1.2, 0.05),
-        // Layer 1 â€” Primary skyline (main visual, full opacity)
+        // Layer 1 — Primary skyline (main visual, full opacity)
         createImagePlane(SKYLINE_IMAGES.primary, 0, 0.85, 1.15, 0),
-        // Layer 2 â€” Atmospheric glow overlay
+        // Layer 2 — Atmospheric glow overlay
         createImagePlane(SKYLINE_IMAGES.glow, 2, 0.15, 1.3, -0.15),
-        // Layer 3 â€” Water reflection (positioned below)
+        // Layer 3 — Water reflection (positioned below)
         createReflectionPlane(SKYLINE_IMAGES.primary, -1, 0.12, -0.85),
       ]);
       skylinePlanes = results.filter(Boolean);
@@ -518,14 +518,14 @@ function AboutScrollJourney({ lang }) {
           
           <div className="relative z-10">
             <h1 className="journey-intro-title">
-              {isZh ? 'Lawgical Group ç½—æ°é¡¾é—®' : (isAr ? 'Ù…Ø¬Ù…ÙˆØ¹Ø© Ù„ÙˆØ¬ÙŠÙƒØ§Ù„' : 'LAWGICAL GROUP')}
+              {isZh ? 'Lawgical Group 罗杰顾问' : (isAr ? 'مجموعة لوجيكال' : 'LAWGICAL GROUP')}
             </h1>
             <p className="journey-intro-subtitle">
-              {isZh ? 'äºŒåå¹´å“è¶Šæ³•å¾‹æœåŠ¡' : (isAr ? '20 Ø¹Ø§Ù…Ø§Ù‹ Ù…Ù† Ø§Ù„ØªÙ…ÙŠØ² Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠ' : '20 YEARS OF LEGAL EXCELLENCE')}
+              {isZh ? '二十年卓越法律服务' : (isAr ? '20 عاماً من التميز القانوني' : '20 YEARS OF LEGAL EXCELLENCE')}
             </p>
             <div className="journey-scroll-hint">
               <span className="journey-scroll-text">
-                {isZh ? 'å‘ä¸‹æ»šåŠ¨ æŽ¢ç´¢æ›´å¤š' : (isAr ? 'Ù…Ø±Ù‘Ø± Ù„Ù„Ø§ÙƒØªØ´Ø§Ù' : 'Scroll To Discover')}
+                {isZh ? '向下滚动 探索更多' : (isAr ? 'مرّر للاكتشاف' : 'Scroll To Discover')}
               </span>
               <div className="journey-scroll-line"></div>
             </div>
@@ -550,7 +550,7 @@ function AboutScrollJourney({ lang }) {
                 return (
                   <div key={p.step} className="journey-node-item">
                     <div className={`journey-node-circle ${isActive ? 'active' : ''} ${isCompleted ? 'completed' : ''}`}>
-                      {isCompleted ? 'âœ“' : p.step}
+                      {isCompleted ? '✓' : p.step}
                     </div>
                     <span className="journey-node-label">
                       {isZh ? p.nameZh : (isAr ? p.nameAr : p.nameEn)}
@@ -596,35 +596,35 @@ function AboutPage({ attorneys, onNav, lang }) {
       { title: 'Client First', desc: 'Your commercial objectives guide everything we do. We invest time to understand your business before offering advice.' },
     ],
     ar: [
-      { title: 'Ø§Ù„Ù†Ø²Ø§Ù‡Ø©', desc: 'Ù†Ø­Ù† Ù†Ù„ØªØ²Ù… Ø¨Ø£Ø¹Ù„Ù‰ Ø§Ù„Ù…Ø¹Ø§ÙŠÙŠØ± Ø§Ù„Ø£Ø®Ù„Ø§Ù‚ÙŠØ© ÙÙŠ ÙƒÙ„ Ø¹Ù„Ø§Ù‚Ø© Ù…Ø¹ Ø§Ù„Ø¹Ù…ÙŠÙ„ ÙˆÙƒÙ„ Ù‚Ø¶ÙŠØ© Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ù†ØªÙˆÙ„Ø§Ù‡Ø§.' },
-      { title: 'Ø§Ù„ØªÙ…ÙŠØ²', desc: 'Ù†Ø­Ù† Ù†Ø³Ø¹Ù‰ Ù„ØªØ­Ù‚ÙŠÙ‚ Ø£ÙØ¶Ù„ Ù†ØªÙŠØ¬Ø© Ù…Ù…ÙƒÙ†Ø© Ù„Ø¹Ù…Ù„Ø§Ø¦Ù†Ø§ØŒ ÙˆÙ†Ø±ÙØ¶ Ø§Ù„Ù…Ø³Ø§ÙˆÙ…Ø© Ø¹Ù„Ù‰ Ø§Ù„Ø¬ÙˆØ¯Ø© Ø£Ùˆ Ø§Ù„Ø¯Ù‚Ø©.' },
-      { title: 'Ø§Ù„Ø¹Ù…ÙŠÙ„ Ø£ÙˆÙ„Ø§Ù‹', desc: 'Ø£Ù‡Ø¯Ø§ÙÙƒ Ø§Ù„ØªØ¬Ø§Ø±ÙŠØ© ØªÙˆØ¬Ù‡ ÙƒÙ„ Ù…Ø§ Ù†Ù‚ÙˆÙ… Ø¨Ù‡. Ù†Ø­Ù† Ù†Ø³ØªØ«Ù…Ø± Ø§Ù„ÙˆÙ‚Øª Ù„ÙÙ‡Ù… Ø¹Ù…Ù„Ùƒ Ù‚Ø¨Ù„ ØªÙ‚Ø¯ÙŠÙ… Ø§Ù„Ù…Ø´ÙˆØ±Ø©.' },
+      { title: 'النزاهة', desc: 'نحن نلتزم بأعلى المعايير الأخلاقية في كل علاقة مع العميل وكل قضية قانونية نتولاها.' },
+      { title: 'التميز', desc: 'نحن نسعى لتحقيق أفضل نتيجة ممكنة لعملائنا، ونرفض المساومة على الجودة أو الدقة.' },
+      { title: 'العميل أولاً', desc: 'أهدافك التجارية توجه كل ما نقوم به. نحن نستثمر الوقت لفهم عملك قبل تقديم المشورة.' },
     ],
     zh: [
-      { title: 'è¯šä¿¡æ­£ç›´', desc: 'æˆ‘ä»¬åœ¨æ¯ä¸€æ¬¡å®¢æˆ·åˆä½œå’Œæ‰¿åŠžçš„æ³•å¾‹äº‹åŠ¡ä¸­ï¼Œéƒ½æªå®ˆæœ€é«˜æ ‡å‡†çš„èŒä¸šæ“å®ˆä¸Žä¼¦ç†å‡†åˆ™ã€‚' },
-      { title: 'è¿½æ±‚å“è¶Š', desc: 'æˆ‘ä»¬ä¸ºå®¢æˆ·äº‰å–æœ€ç†æƒ³çš„åˆ¤å†³ç»“æžœï¼Œåœ¨ä¸“ä¸šæ°´å‡†ä¸Žè°ƒç ”æ·±åº¦ä¸Šç»ä¸å¦¥åã€‚' },
-      { title: 'å®¢æˆ·è‡³ä¸Š', desc: 'æ‚¨çš„å•†ä¸šç›®æ ‡æŒ‡å¼•ç€æˆ‘ä»¬çš„ä¸€åˆ‡è¡ŒåŠ¨ã€‚åœ¨æä¾›æ³•å¾‹å»ºè®®å‰ï¼Œæˆ‘ä»¬ä¼šæ·±ç ”æ‚¨çš„ä¸šåŠ¡æƒ…å†µã€‚' },
+      { title: '诚信正直', desc: '我们在每一次客户合作和承办的法律事务中，都恪守最高标准的职业操守与伦理准则。' },
+      { title: '追求卓越', desc: '我们为客户争取最理想的判决结果，在专业水准与调研深度上绝不妥协。' },
+      { title: '客户至上', desc: '您的商业目标指引着我们的一切行动。在提供法律建议前，我们会深研您的业务情况。' },
     ]
   }[lang] || values.en;
   
   const awards = {
     en: [
-      'Legal 500 â€” Recognised Firm, UAE 2025',
-      'Chambers & Partners â€” Band 2, Corporate/M&A 2025',
-      'IFLR1000 â€” Rising Firm of the Year 2024',
-      'UAE Legal Awards â€” Best Boutique Firm 2023',
+      'Legal 500 — Recognised Firm, UAE 2025',
+      'Chambers & Partners — Band 2, Corporate/M&A 2025',
+      'IFLR1000 — Rising Firm of the Year 2024',
+      'UAE Legal Awards — Best Boutique Firm 2023',
     ],
     ar: [
-      'Legal 500 â€” Ù…ÙƒØªØ¨ Ù…Ø¹ØªØ±Ù Ø¨Ù‡ØŒ Ø§Ù„Ø¥Ù…Ø§Ø±Ø§Øª 2025',
-      'Chambers & Partners â€” Ø§Ù„ÙØ¦Ø© Ø§Ù„Ø«Ø§Ù†ÙŠØ©ØŒ Ø§Ù„Ø´Ø±ÙƒØ§Øª ÙˆØ§Ù„Ø¯Ù…Ø¬ ÙˆØ§Ù„Ø§Ø³ØªØ­ÙˆØ§Ø° 2025',
-      'IFLR1000 â€” Ø£ÙØ¶Ù„ Ø´Ø±ÙƒØ© ØµØ§Ø¹Ø¯Ø© Ù„Ø¹Ø§Ù… 2024',
-      'UAE Legal Awards â€” Ø£ÙØ¶Ù„ Ù…ÙƒØªØ¨ Ø¨ÙˆØªÙŠÙƒ 2023',
+      'Legal 500 — مكتب معترف به، الإمارات 2025',
+      'Chambers & Partners — الفئة الثانية، الشركات والدمج والاستحواذ 2025',
+      'IFLR1000 — أفضل شركة صاعدة لعام 2024',
+      'UAE Legal Awards — أفضل مكتب بوتيك 2023',
     ],
     zh: [
-      'Legal 500 â€” é˜¿è”é…‹æŽ¨èå¾‹å¸ˆäº‹åŠ¡æ‰€ 2025',
-      'Chambers & Partners â€” å…¬å¸ä¸Žå¹¶è´­é¢†åŸŸç¬¬äºŒç­‰æ¢¯é˜Ÿ 2025',
-      'IFLR1000 â€” å¹´åº¦æ–°é”å¾‹å¸ˆäº‹åŠ¡æ‰€ 2024',
-      'é˜¿è”é…‹æ³•å¾‹å¤§å¥– â€” æœ€ä½³ç²¾å“äº‹åŠ¡æ‰€ 2023',
+      'Legal 500 — 阿联酋推荐律师事务所 2025',
+      'Chambers & Partners — 公司与并购领域第二等梯队 2025',
+      'IFLR1000 — 年度新锐律师事务所 2024',
+      '阿联酋法律大奖 — 最佳精品事务所 2023',
     ]
   }[lang] || awards.en;
 
@@ -632,7 +632,7 @@ function AboutPage({ attorneys, onNav, lang }) {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
+          entry.target.classList.add('visible'); entry.target.setAttribute('data-visible', 'true');
         }
       });
     }, { threshold: 0.15, rootMargin: '0px 0px -50px 0px' });
@@ -654,8 +654,8 @@ function AboutPage({ attorneys, onNav, lang }) {
       {(() => {
         const T = {
           en: { eyebrow: 'Who We Are', title: 'About Lawgical Group', desc: 'A premier corporate law firm built on two decades of experience serving businesses across the UAE and GCC.' },
-          ar: { eyebrow: 'Ù…Ù† Ù†Ø­Ù†', title: 'Ø­ÙˆÙ„ Ù…Ø¬Ù…ÙˆØ¹Ø© Ù„ÙˆØ¬ÙŠÙƒØ§Ù„', desc: 'Ø´Ø±ÙƒØ© Ù…Ø­Ø§Ù…Ø§Ø© Ø±Ø§Ø¦Ø¯Ø© Ù„Ù„Ø´Ø±ÙƒØ§Øª Ù…Ø¨Ù†ÙŠØ© Ø¹Ù„Ù‰ Ø¹Ù‚Ø¯ÙŠÙ† Ù…Ù† Ø§Ù„Ø®Ø¨Ø±Ø© ÙÙŠ Ø®Ø¯Ù…Ø© Ø§Ù„Ø´Ø±ÙƒØ§Øª ÙÙŠ Ø¬Ù…ÙŠØ¹ Ø£Ù†Ø­Ø§Ø¡ Ø§Ù„Ø¥Ù…Ø§Ø±Ø§Øª ÙˆØ§Ù„Ø®Ù„ÙŠØ¬.' },
-          zh: { eyebrow: 'å…³äºŽæˆ‘ä»¬', title: 'å…³äºŽ Lawgical Group', desc: 'ä¸€å®¶ä¾æ‰˜äºŒåè½½è¡Œä¸šç§¯æ·€ã€ç«­è¯šæœåŠ¡é˜¿è”é…‹ä¸Žæµ·åˆä¼šåœ°åŒºä¼ä¸šçš„ä¸€æµå…¬å¸æ³•å¾‹äº‹åŠ¡æ‰€ã€‚' }
+          ar: { eyebrow: 'من نحن', title: 'حول مجموعة لوجيكال', desc: 'شركة محاماة رائدة للشركات مبنية على عقدين من الخبرة في خدمة الشركات في جميع أنحاء الإمارات والخليج.' },
+          zh: { eyebrow: '关于我们', title: '关于 Lawgical Group', desc: '一家依托二十载行业积淀、竭诚服务阿联酋与海合会地区企业的一流公司法律事务所。' }
         }[lang] || { en: {} };
         return (
           <section className="section bg-[var(--surface)] pt-32 pb-24 border-b border-[var(--color-border)] fade-in" id="about-story-start">
@@ -676,15 +676,15 @@ function AboutPage({ attorneys, onNav, lang }) {
         const T = {
           en: {
             mEyebrow: 'Our Mission', mTitle: 'Empowering Business Through Law', mP1: 'Our mission is to provide businesses with clear, commercially focused legal advice that enables confident decision-making. We translate complex legal landscapes into actionable strategies.', mP2: 'Founded in Dubai in 2004, Lawgical Group has grown from a boutique advisory practice into one of the UAE\'s most trusted law firms for corporate and commercial matters.',
-            vEyebrow: 'Our Vision', vTitle: "The Region's Most Trusted Legal Partner", vP1: 'We aspire to be the first call for any business operating in the UAE and GCC â€” known not just for legal expertise, but for our ability to understand business and deliver results.', vP2: 'We are growing our team and capabilities to serve clients in new jurisdictions, bringing the same standard of excellence to every market we enter.'
+            vEyebrow: 'Our Vision', vTitle: "The Region's Most Trusted Legal Partner", vP1: 'We aspire to be the first call for any business operating in the UAE and GCC — known not just for legal expertise, but for our ability to understand business and deliver results.', vP2: 'We are growing our team and capabilities to serve clients in new jurisdictions, bringing the same standard of excellence to every market we enter.'
           },
           ar: {
-            mEyebrow: 'Ø±Ø³Ø§Ù„ØªÙ†Ø§', mTitle: 'ØªÙ…ÙƒÙŠÙ† Ø§Ù„Ø£Ø¹Ù…Ø§Ù„ Ù…Ù† Ø®Ù„Ø§Ù„ Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†', mP1: 'Ø±Ø³Ø§Ù„ØªÙ†Ø§ Ù‡ÙŠ ØªØ²ÙˆÙŠØ¯ Ø§Ù„Ø´Ø±ÙƒØ§Øª Ø¨Ù…Ø´ÙˆØ±Ø© Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© ÙˆØ§Ø¶Ø­Ø© ÙˆÙ…Ø±ÙƒØ²Ø© ØªØ¬Ø§Ø±ÙŠÙ‹Ø§ ØªÙ…ÙƒÙ†Ù‡Ø§ Ù…Ù† Ø§ØªØ®Ø§Ø° Ø§Ù„Ù‚Ø±Ø§Ø±Ø§Øª Ø¨Ø«Ù‚Ø©. Ù†Ø­Ù† Ù†ØªØ±Ø¬Ù… Ø§Ù„Ù…Ø´Ø§Ù‡Ø¯ Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ø§Ù„Ù…Ø¹Ù‚Ø¯Ø© Ø¥Ù„Ù‰ Ø§Ø³ØªØ±Ø§ØªÙŠØ¬ÙŠØ§Øª Ù‚Ø§Ø¨Ù„Ø© Ù„Ù„ØªÙ†ÙÙŠØ°.', mP2: 'ØªØ£Ø³Ø³Øª Ù…Ø¬Ù…ÙˆØ¹Ø© Ù„ÙˆØ¬ÙŠÙƒØ§Ù„ ÙÙŠ Ø¯Ø¨ÙŠ Ø¹Ø§Ù… 2004ØŒ ÙˆÙ†Ù…Øª Ù…Ù† Ù…Ù…Ø§Ø±Ø³Ø© Ø§Ø³ØªØ´Ø§Ø±ÙŠØ© Ø¨ÙˆØªÙŠÙƒ Ù„ØªØµØ¨Ø­ ÙˆØ§Ø­Ø¯Ø© Ù…Ù† Ø£ÙƒØ«Ø± Ø´Ø±ÙƒØ§Øª Ø§Ù„Ù…Ø­Ø§Ù…Ø§Ø© Ù…ÙˆØ«ÙˆÙ‚ÙŠØ© ÙÙŠ Ø§Ù„Ø¥Ù…Ø§Ø±Ø§Øª Ù„Ù„Ù…Ø³Ø§Ø¦Ù„ Ø§Ù„ØªØ¬Ø§Ø±ÙŠØ©.',
-            vEyebrow: 'Ø±Ø¤ÙŠØªÙ†Ø§', vTitle: 'Ø§Ù„Ø´Ø±ÙŠÙƒ Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠ Ø§Ù„Ø£ÙƒØ«Ø± Ù…ÙˆØ«ÙˆÙ‚ÙŠØ© ÙÙŠ Ø§Ù„Ù…Ù†Ø·Ù‚Ø©', vP1: 'Ù†Ø­Ù† Ù†Ø·Ù…Ø­ Ø¥Ù„Ù‰ Ø£Ù† Ù†ÙƒÙˆÙ† Ø§Ù„Ø®ÙŠØ§Ø± Ø§Ù„Ø£ÙˆÙ„ Ù„Ø£ÙŠ Ø´Ø±ÙƒØ© ØªØ¹Ù…Ù„ ÙÙŠ Ø§Ù„Ø¥Ù…Ø§Ø±Ø§Øª ÙˆÙ…Ù†Ø·Ù‚Ø© Ø§Ù„Ø®Ù„ÙŠØ¬ â€” Ù„ÙŠØ³ ÙÙ‚Ø· Ù„Ù…Ø¹Ø±ÙØªÙ†Ø§ Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© ÙˆÙ„ÙƒÙ† Ù„Ù‚Ø¯Ø±ØªÙ†Ø§ Ø¹Ù„Ù‰ ÙÙ‡Ù… Ø§Ù„Ø£Ø¹Ù…Ø§Ù„ ÙˆØªØ­Ù‚ÙŠÙ‚ Ø§Ù„Ù†ØªØ§Ø¦Ø¬.', vP2: 'Ù†Ø­Ù† Ù†Ø¹Ù…Ù„ Ø¹Ù„Ù‰ ØªÙˆØ³ÙŠØ¹ ÙØ±ÙŠÙ‚Ù†Ø§ ÙˆÙ‚Ø¯Ø±Ø§ØªÙ†Ø§ Ù„Ø®Ø¯Ù…Ø© Ø§Ù„Ø¹Ù…Ù„Ø§Ø¡ ÙÙŠ Ù†Ø·Ø§Ù‚Ø§Øª Ù‚Ø¶Ø§Ø¦ÙŠØ© Ø¬Ø¯ÙŠØ¯Ø©ØŒ Ø¬Ø§Ù„Ø¨ÙŠÙ† Ù†ÙØ³ Ù…Ø¹Ø§ÙŠÙŠØ± Ø§Ù„ØªÙ…ÙŠØ² Ø¥Ù„Ù‰ ÙƒÙ„ Ø³ÙˆÙ‚ Ù†Ø¯Ø®Ù„Ù‡.'
+            mEyebrow: 'رسالتنا', mTitle: 'تمكين الأعمال من خلال القانون', mP1: 'رسالتنا هي تزويد الشركات بمشورة قانونية واضحة ومركزة تجاريًا تمكنها من اتخاذ القرارات بثقة. نحن نترجم المشاهد القانونية المعقدة إلى استراتيجيات قابلة للتنفيذ.', mP2: 'تأسست مجموعة لوجيكال في دبي عام 2004، ونمت من ممارسة استشارية بوتيك لتصبح واحدة من أكثر شركات المحاماة موثوقية في الإمارات للمسائل التجارية.',
+            vEyebrow: 'رؤيتنا', vTitle: 'الشريك القانوني الأكثر موثوقية في المنطقة', vP1: 'نحن نطمح إلى أن نكون الخيار الأول لأي شركة تعمل في الإمارات ومنطقة الخليج — ليس فقط لمعرفتنا القانونية ولكن لقدرتنا على فهم الأعمال وتحقيق النتائج.', vP2: 'نحن نعمل على توسيع فريقنا وقدراتنا لخدمة العملاء في نطاقات قضائية جديدة، جالبين نفس معايير التميز إلى كل سوق ندخله.'
           },
           zh: {
-            mEyebrow: 'æˆ‘ä»¬çš„ä½¿å‘½', mTitle: 'ä»¥æ³•å¾‹èµ‹èƒ½å•†ä¸šå‘å±•', mP1: 'æˆ‘ä»¬çš„ä½¿å‘½æ˜¯ä¸ºä¼ä¸šæä¾›æ¸…æ™°ã€ä»¥å•†ä¸šå®žæ•ˆä¸ºå¯¼å‘çš„æ³•å¾‹å»ºè®®ï¼ŒåŠ©åŠ›ä¼ä¸šåšå‡ºä»Žå®¹è‡ªä¿¡çš„å•†ä¸šå†³ç­–ã€‚æˆ‘ä»¬å°†ç¹å¤çš„æ³•å¾‹æ¡æ–‡è½¬åŒ–ä¸ºåˆ‡å®žå¯è¡Œçš„æˆ˜ç•¥æ–¹æ¡ˆã€‚', mP2: 'Lawgical Group äºŽ 2004 å¹´åˆ›ç«‹äºŽè¿ªæ‹œï¼ŒçŽ°å·²ä»Žä¸€å®¶ç²¾å“é¡¾é—®æœºæž„æˆé•¿ä¸ºé˜¿è”é…‹åœ¨å…¬å¸ä¸Žå•†ä¸šé¢†åŸŸæœ€å—ä¿¡èµ–çš„æ³•å¾‹äº‹åŠ¡æ‰€ä¹‹ä¸€ã€‚',
-            vEyebrow: 'æˆ‘ä»¬çš„æ„¿æ™¯', vTitle: 'æˆä¸ºåœ°åŒºæœ€å€¼å¾—ä¿¡èµ–çš„åˆä½œä¼™ä¼´', vP1: 'æˆ‘ä»¬çš„æ„¿æ™¯æ˜¯æˆä¸ºåœ¨é˜¿è”é…‹ä¸Žæµ·åˆä¼šåœ°åŒºè¿è¥çš„å„ç±»åž‹ä¼ä¸šçš„ç¬¬ä¸€é€‰æ‹© â€”â€” æˆ‘ä»¬ä¸ä»…åœ¨æ³•å¾‹ä¸“ä¸šä¸Šå£°èª‰å“è‘—ï¼Œæ›´å› æ·±è°™å•†ä¸šé€»è¾‘å¹¶èƒ½åˆ›é€ å®žæ•ˆè€Œé—»åã€‚', vP2: 'æˆ‘ä»¬æ­£åœ¨æŒç»­æ‰©å¤§å›¢é˜Ÿä¸ŽæœåŠ¡ç‰ˆå›¾ï¼Œä»¥æœŸåœ¨æ–°çš„å¸æ³•ç®¡è¾–åŒºæœåŠ¡å¹¿å¤§å®¢æˆ·ï¼Œå°†å§‹ç»ˆå¦‚ä¸€çš„ç²¾æ¹›æ°´å‡†å¸¦å…¥æˆ‘ä»¬æ¶‰è¶³çš„æ¯ä¸€ä¸ªå¸‚åœºã€‚'
+            mEyebrow: '我们的使命', mTitle: '以法律赋能商业发展', mP1: '我们的使命是为企业提供清晰、以商业实效为导向的法律建议，助力企业做出从容自信的商业决策。我们将繁复的法律条文转化为切实可行的战略方案。', mP2: 'Lawgical Group 于 2004 年创立于迪拜，现已从一家精品顾问机构成长为阿联酋在公司与商业领域最受信赖的法律事务所之一。',
+            vEyebrow: '我们的愿景', vTitle: '成为地区最值得信赖的合作伙伴', vP1: '我们的愿景是成为在阿联酋与海合会地区运营的各类型企业的第一选择 —— 我们不仅在法律专业上声誉卓著，更因深谙商业逻辑并能创造实效而闻名。', vP2: '我们正在持续扩大团队与服务版图，以期在新的司法管辖区服务广大客户，将始终如一的精湛水准带入我们涉足的每一个市场。'
           }
         }[lang] || {};
         return (
@@ -714,9 +714,9 @@ function AboutPage({ attorneys, onNav, lang }) {
       {/* Timeline */}
       {(() => {
         const T = {
-          en: { eyebrow: 'Our Journey', title: '20 Years of Legal Excellence', desc: 'From a boutique Dubai practice to a trusted adviser for businesses across the UAE and GCC â€” our story is one of steady growth, deep expertise, and enduring client relationships.' },
-          ar: { eyebrow: 'Ù…Ø³ÙŠØ±ØªÙ†Ø§', title: '20 Ø¹Ø§Ù…Ø§Ù‹ Ù…Ù† Ø§Ù„ØªÙ…ÙŠØ² Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠ', desc: 'Ù…Ù† Ù…ÙƒØªØ¨ Ø¨ÙˆØªÙŠÙƒ ÙÙŠ Ø¯Ø¨ÙŠ Ø¥Ù„Ù‰ Ù…Ø³ØªØ´Ø§Ø± Ù…ÙˆØ«ÙˆÙ‚ Ù„Ù„Ø´Ø±ÙƒØ§Øª ÙÙŠ Ø§Ù„Ø¥Ù…Ø§Ø±Ø§Øª ÙˆØ§Ù„Ø®Ù„ÙŠØ¬ â€” Ù‚ØµØªÙ†Ø§ Ù‡ÙŠ Ù‚ØµØ© Ù†Ù…Ùˆ Ù…Ø³ØªÙ…Ø± ÙˆØ®Ø¨Ø±Ø© Ø¹Ù…ÙŠÙ‚Ø© ÙˆØ¹Ù„Ø§Ù‚Ø§Øª Ø¯Ø§Ø¦Ù…Ø©.' },
-          zh: { eyebrow: 'å¥‹æ–—åŽ†ç¨‹', title: 'äºŒåè½½å“è¶Šæ³•å¾‹æœåŠ¡', desc: 'ä»Žè¿ªæ‹œçš„ä¸€å®¶ç²¾å“æ³•åŠ¡æœºæž„ï¼Œå‘å±•ä¸ºé˜¿è”é…‹ä¸Žæµ·åˆä¼šåœ°åŒºå„ä¼ä¸šæ·±å—ä¿¡èµ–çš„æ³•å¾‹é¡¾é—®é¡¾é—® â€”â€” æˆ‘ä»¬çš„å‘å±•å²æ˜¯ä¸€éƒ¨ç¨³æ­¥æˆé•¿ã€æ·±è€•ä¸“ä¸šå¹¶ä¸Žå®¢æˆ·å»ºç«‹æŒä¹…ä¿¡ä»»çš„å¥‹æ–—å²ã€‚' }
+          en: { eyebrow: 'Our Journey', title: '20 Years of Legal Excellence', desc: 'From a boutique Dubai practice to a trusted adviser for businesses across the UAE and GCC — our story is one of steady growth, deep expertise, and enduring client relationships.' },
+          ar: { eyebrow: 'مسيرتنا', title: '20 عاماً من التميز القانوني', desc: 'من مكتب بوتيك في دبي إلى مستشار موثوق للشركات في الإمارات والخليج — قصتنا هي قصة نمو مستمر وخبرة عميقة وعلاقات دائمة.' },
+          zh: { eyebrow: '奋斗历程', title: '二十载卓越法律服务', desc: '从迪拜的一家精品法务机构，发展为阿联酋与海合会地区各企业深受信赖的法律顾问顾问 —— 我们的发展史是一部稳步成长、深耕专业并与客户建立持久信任的奋斗史。' }
         }[lang] || { en: {} };
         return (
           <section className="section bg-[var(--surface)] fade-in" aria-labelledby="timeline-heading">
@@ -753,8 +753,8 @@ function AboutPage({ attorneys, onNav, lang }) {
       <section className="section bg-[var(--background)] fade-in">
         <div className="container">
           <div className="text-center max-w-2xl mx-auto mb-16">
-            <span className="eyebrow text-brand-gold text-xs uppercase tracking-widest block mb-2">{{ en: 'Our Values', ar: 'Ù‚ÙŠÙ…Ù†Ø§', zh: 'æ ¸å¿ƒä»·å€¼' }[lang] || 'Our Values'}</span>
-            <h2 className="text-2xl md:text-3xl font-heading font-bold">{{ en: 'The Principles That Guide Us', ar: 'Ø§Ù„Ù…Ø¨Ø§Ø¯Ø¦ Ø§Ù„ØªÙŠ ØªÙˆØ¬Ù‡Ù†Ø§', zh: 'æŒ‡å¼•æˆ‘ä»¬å‰è¡Œçš„åŽŸåˆ™' }[lang] || ''}</h2>
+            <span className="eyebrow text-brand-gold text-xs uppercase tracking-widest block mb-2">{{ en: 'Our Values', ar: 'قيمنا', zh: '核心价值' }[lang] || 'Our Values'}</span>
+            <h2 className="text-2xl md:text-3xl font-heading font-bold">{{ en: 'The Principles That Guide Us', ar: 'المبادئ التي توجهنا', zh: '指引我们前行的原则' }[lang] || ''}</h2>
             <div className="divider bg-brand-gold w-12 h-[2px] mx-auto mt-4"></div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -777,8 +777,8 @@ function AboutPage({ attorneys, onNav, lang }) {
           {(() => {
             const T = {
               en: { eyebrow: 'Leadership', title: 'Our Senior Team', btn: 'View All Attorneys' },
-              ar: { eyebrow: 'Ø§Ù„Ù‚ÙŠØ§Ø¯Ø©', title: 'ÙØ±ÙŠÙ‚Ù†Ø§ Ø±ÙÙŠØ¹ Ø§Ù„Ù…Ø³ØªÙˆÙ‰', btn: 'Ø¹Ø±Ø¶ Ø¬Ù…ÙŠØ¹ Ø§Ù„Ù…Ø­Ø§Ù…ÙŠÙ†' },
-              zh: { eyebrow: 'ç®¡ç†å›¢é˜Ÿ', title: 'æˆ‘ä»¬çš„èµ„æ·±å›¢é˜Ÿ', btn: 'æŸ¥çœ‹æ‰€æœ‰å‡ºåº­å¾‹å¸ˆ' }
+              ar: { eyebrow: 'القيادة', title: 'فريقنا رفيع المستوى', btn: 'عرض جميع المحامين' },
+              zh: { eyebrow: '管理团队', title: '我们的资深团队', btn: '查看所有出庭律师' }
             }[lang] || { en: {} };
             return (
               <div className="flex flex-wrap justify-between items-end mb-12 gap-6">
@@ -797,7 +797,7 @@ function AboutPage({ attorneys, onNav, lang }) {
               const name = lang === 'zh' ? (a.nameZh || a.name) : a.name;
               const title = lang === 'zh' ? (a.titleZh || a.title) : a.title;
               const prac = lang === 'zh' ? (a.practiceZh || a.practice) : a.practice;
-              const btnTooltip = { en: 'View Bio', ar: 'Ø¹Ø±Ø¶ Ø§Ù„Ø³ÙŠØ±Ø© Ø§Ù„Ø°Ø§ØªÙŠØ©', zh: 'æŸ¥çœ‹ç®€åŽ†' }[lang] || 'View Bio';
+              const btnTooltip = { en: 'View Bio', ar: 'عرض السيرة الذاتية', zh: '查看简历' }[lang] || 'View Bio';
               return (
                 <div 
                   key={a.id} 
@@ -833,8 +833,8 @@ function AboutPage({ attorneys, onNav, lang }) {
             {(() => {
               const T = {
                 en: { eyebrow: 'Recognition', title: 'Awards & Rankings', desc: 'Our commitment to legal excellence has been recognised by leading international legal directories and regional advisory organizations.' },
-                ar: { eyebrow: 'Ø§Ù„ØªÙ‚Ø¯ÙŠØ± ÙˆØ§Ù„Ø¬ÙˆØ§Ø¦Ø²', title: 'Ø§Ù„Ø¬ÙˆØ§Ø¦Ø² ÙˆØ§Ù„ØªØµÙ†ÙŠÙØ§Øª', desc: 'ØªÙ… Ø§Ù„Ø§Ø¹ØªØ±Ø§Ù Ø¨Ø§Ù„ØªØ²Ø§Ù…Ù†Ø§ Ø¨Ø§Ù„ØªÙ…ÙŠØ² Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠ Ù…Ù† Ù‚Ø¨Ù„ Ø§Ù„Ø£Ø¯Ù„Ø© Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ø§Ù„Ø¯ÙˆÙ„ÙŠØ© Ø§Ù„Ø±Ø§Ø¦Ø¯Ø© ÙˆØ§Ù„Ù…Ø¤Ø³Ø³Ø§Øª Ø§Ù„Ø§Ø³ØªØ´Ø§Ø±ÙŠØ© Ø§Ù„Ø¥Ù‚Ù„ÙŠÙ…ÙŠØ©.' },
-                zh: { eyebrow: 'ä¸šç•Œè®¤å¯', title: 'è£èª‰å¥–é¡¹ä¸Žè¯„çº§', desc: 'æˆ‘ä»¬åœ¨æ³•å¾‹æœåŠ¡é¢†åŸŸçš„å“è¶Šæ‰¿è¯ºï¼Œèµ¢å¾—äº†å…¨çƒé¢†å…ˆçš„æ³•å¾‹åå½•åŠåŒºåŸŸé¡¾é—®å’¨è¯¢æœºæž„çš„ä¸€è‡´å…¬è®¤ã€‚' }
+                ar: { eyebrow: 'التقدير والجوائز', title: 'الجوائز والتصنيفات', desc: 'تم الاعتراف بالتزامنا بالتميز القانوني من قبل الأدلة القانونية الدولية الرائدة والمؤسسات الاستشارية الإقليمية.' },
+                zh: { eyebrow: '业界认可', title: '荣誉奖项与评级', desc: '我们在法律服务领域的卓越承诺，赢得了全球领先的法律名录及区域顾问咨询机构的一致公认。' }
               }[lang] || { en: {} };
               return (
                 <div>
@@ -873,18 +873,18 @@ export default function PracticePage({ practiceAreas, lang }) {
       { key: 'property', label: 'Property & Finance' },
     ],
     ar: [
-      { key: 'all', label: 'Ø¬Ù…ÙŠØ¹ Ø§Ù„Ù…Ø¬Ø§Ù„Ø§Øª' },
-      { key: 'corporate', label: 'Ø§Ù„Ø´Ø±ÙƒØ§Øª' },
-      { key: 'litigation', label: 'Ø§Ù„ØªÙ‚Ø§Ø¶ÙŠ' },
-      { key: 'advisory', label: 'Ø§Ù„Ø§Ø³ØªØ´Ø§Ø±Ø§Øª' },
-      { key: 'property', label: 'Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª ÙˆØ§Ù„ØªÙ…ÙˆÙŠÙ„' },
+      { key: 'all', label: 'جميع المجالات' },
+      { key: 'corporate', label: 'الشركات' },
+      { key: 'litigation', label: 'التقاضي' },
+      { key: 'advisory', label: 'الاستشارات' },
+      { key: 'property', label: 'العقارات والتمويل' },
     ],
     zh: [
-      { key: 'all', label: 'å…¨éƒ¨é¢†åŸŸ' },
-      { key: 'corporate', label: 'å…¬å¸æ³•åŠ¡' },
-      { key: 'litigation', label: 'è¯‰è®¼äº‰è®®' },
-      { key: 'advisory', label: 'é¡¾é—®å’¨è¯¢' },
-      { key: 'property', label: 'æˆ¿åœ°äº§ä¸Žé‡‘èž' },
+      { key: 'all', label: '全部领域' },
+      { key: 'corporate', label: '公司法务' },
+      { key: 'litigation', label: '诉讼争议' },
+      { key: 'advisory', label: '顾问咨询' },
+      { key: 'property', label: '房地产与金融' },
     ]
   }[lang] || categories.en;
 
@@ -895,8 +895,8 @@ export default function PracticePage({ practiceAreas, lang }) {
       {(() => {
         const T = {
           en: { eyebrow: 'What We Do', title: 'Our Practice Areas', desc: '16 specialised practice areas. One firm. Focused on delivering the legal expertise your business demands.' },
-          ar: { eyebrow: 'Ù…Ø§Ø°Ø§ Ù†ÙØ¹Ù„', title: 'Ù…Ø¬Ø§Ù„Ø§Øª Ø§Ù„Ù…Ù…Ø§Ø±Ø³Ø© Ù„Ø¯ÙŠÙ†Ø§', desc: '16 Ù…Ø¬Ø§Ù„ Ù…Ù…Ø§Ø±Ø³Ø© Ù…ØªØ®ØµØµ. Ù…ÙƒØªØ¨ ÙˆØ§Ø­Ø¯. ÙŠØ±ÙƒØ² Ø¹Ù„Ù‰ ØªÙ‚Ø¯ÙŠÙ… Ø§Ù„Ø®Ø¨Ø±Ø© Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ø§Ù„ØªÙŠ ÙŠØªØ·Ù„Ø¨Ù‡Ø§ Ø¹Ù…Ù„Ùƒ.' },
-          zh: { eyebrow: 'ä¸šåŠ¡ç‰ˆå›¾', title: 'æˆ‘ä»¬çš„ä¸šåŠ¡é¢†åŸŸ', desc: '16 ä¸ªç»†åˆ†ä¸“ä¸šé¢†åŸŸã€‚ä¸€å®¶é¡¾é—®ã€‚ä¸“æ³¨äºŽäº¤ä»˜æ‚¨ä¼ä¸šæ‰€éœ€çš„æ³•å¾‹ä¸“é•¿ã€‚' }
+          ar: { eyebrow: 'ماذا نفعل', title: 'مجالات الممارسة لدينا', desc: '16 مجال ممارسة متخصص. مكتب واحد. يركز على تقديم الخبرة القانونية التي يتطلبها عملك.' },
+          zh: { eyebrow: '业务版图', title: '我们的业务领域', desc: '16 个细分专业领域。一家顾问。专注于交付您企业所需的法律专长。' }
         }[lang] || { en: {} };
         return (
           <section className="section bg-[var(--surface)] pt-32 pb-24 border-b border-[var(--color-border)]">
@@ -933,7 +933,7 @@ export default function PracticePage({ practiceAreas, lang }) {
               const activeLang = lang === 'zh' ? 'zh' : (lang === 'ar' ? 'ar' : 'en');
               const name = (preview.name && preview.name[activeLang]) || p.name;
               const summary = (preview.desc && preview.desc[activeLang]) || p.summary;
-              const learnMoreBtn = { en: 'Learn More â†’', ar: 'Ø¹Ø±Ø¶ Ø§Ù„ØªÙØ§ØµÙŠÙ„ â†', zh: 'äº†è§£æ›´å¤š â†’' }[lang] || 'Learn More â†’';
+              const learnMoreBtn = { en: 'Learn More →', ar: 'عرض التفاصيل ←', zh: '了解更多 →' }[lang] || 'Learn More →';
               return (
                 <div 
                   key={p.id}
@@ -975,16 +975,16 @@ export default function PracticePage({ practiceAreas, lang }) {
             const name = (preview.name && preview.name[activeLang]) || selectedPractice.name;
             const desc = (preview.desc && preview.desc[activeLang]) || selectedPractice.description;
             const catLabel = {
-              corporate: { en: 'Corporate', ar: 'Ø§Ù„Ø´Ø±ÙƒØ§Øª', zh: 'å…¬å¸æ³•åŠ¡' },
-              litigation: { en: 'Litigation', ar: 'Ø§Ù„ØªÙ‚Ø§Ø¶ÙŠ', zh: 'è¯‰è®¼äº‰è®®' },
-              advisory: { en: 'Advisory', ar: 'Ø§Ù„Ø§Ø³ØªØ´Ø§Ø±Ø§Øª', zh: 'é¡¾é—®å’¨è¯¢' },
-              property: { en: 'Property & Finance', ar: 'Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª ÙˆØ§Ù„ØªÙ…ÙˆÙŠÙ„', zh: 'æˆ¿åœ°äº§ä¸Žé‡‘èž' }
+              corporate: { en: 'Corporate', ar: 'الشركات', zh: '公司法务' },
+              litigation: { en: 'Litigation', ar: 'التقاضي', zh: '诉讼争议' },
+              advisory: { en: 'Advisory', ar: 'الاستشارات', zh: '顾问咨询' },
+              property: { en: 'Property & Finance', ar: 'العقارات والتمويل', zh: '房地产与金融' }
             }[selectedPractice.category]?.[activeLang] || selectedPractice.category;
-            const closeBtnText = { en: 'Close Details', ar: 'Ø¥ØºÙ„Ø§Ù‚ Ø§Ù„ØªÙØ§ØµÙŠÙ„', zh: 'å…³é—­è¯¦æƒ…' }[lang] || 'Close Details';
+            const closeBtnText = { en: 'Close Details', ar: 'إغلاق التفاصيل', zh: '关闭详情' }[lang] || 'Close Details';
             return (
               <div className="modal-box glass-card border border-brand-gold/20 max-w-2xl bg-[var(--background)] text-[var(--text-primary)]">
                 <div className="modal-close p-6 pb-0 flex justify-end bg-transparent sticky top-0 z-10">
-                  <button className="modal-close-btn" onClick={() => setSelectedPractice(null)} aria-label="Close modal">âœ•</button>
+                  <button className="modal-close-btn" onClick={() => setSelectedPractice(null)} aria-label="Close modal">✕</button>
                 </div>
                 <div className="p-8 pt-2">
                   <span className="text-brand-gold font-heading text-5xl font-extrabold opacity-40 block mb-4">

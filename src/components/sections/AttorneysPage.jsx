@@ -24,7 +24,7 @@ function AttorneyModal({ attorney, onClose, lang, onNav }) {
     >
       <div className="modal-box bg-[var(--background)] border border-[var(--color-border)] rounded-lg max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl relative">
         <div className="modal-close p-6 pb-0 flex justify-end sticky top-0 bg-[var(--background)] z-10">
-          <button className="modal-close-btn w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-[var(--text-secondary)] hover:bg-brand-gold hover:text-brand-navy transition-colors" onClick={onClose} aria-label="Close profile">âœ•</button>
+          <button className="modal-close-btn w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-[var(--text-secondary)] hover:bg-brand-gold hover:text-brand-navy transition-colors" onClick={onClose} aria-label="Close profile">✕</button>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-12 gap-0">
           {/* Photo col */}
@@ -47,8 +47,8 @@ function AttorneyModal({ attorney, onClose, lang, onNav }) {
             
             const T = {
               en: { eduHeader: 'Education', contactBtn: `Contact ${a.name.split(' ')[0]}`, closeBtn: 'Close', langMap: { 'English':'English', 'Arabic':'Arabic', 'Hindi':'Hindi', 'Tagalog':'Tagalog', 'Urdu':'Urdu' } },
-              ar: { eduHeader: 'Ø§Ù„ØªØ¹Ù„ÙŠÙ…', contactBtn: `Ø§ØªØµÙ„ Ø¨Ù€ ${a.name.split(' ')[0]}`, closeBtn: 'Ø¥ØºÙ„Ø§Ù‚', langMap: { 'English':'Ø§Ù„Ø¥Ù†Ø¬Ù„ÙŠØ²ÙŠØ©', 'Arabic':'Ø§Ù„Ø¹Ø±Ø¨ÙŠØ©', 'Hindi':'Ø§Ù„Ù‡Ù†Ø¯ÙŠØ©', 'Tagalog':'Ø§Ù„ØªØ§ØºØ§Ù„ÙˆØºÙŠØ©', 'Urdu':'Ø§Ù„Ø£Ø±Ø¯ÙŠØ©' } },
-              zh: { eduHeader: 'æ•™è‚²èƒŒæ™¯ / èŒä¸šå±¥åŽ†', contactBtn: `è”ç³» ${name.split(' ')[0]}`, closeBtn: 'å…³é—­', langMap: { 'English':'è‹±è¯­', 'Arabic':'é˜¿æ‹‰ä¼¯è¯­', 'Hindi':'å°åœ°è¯­', 'Tagalog':'ä»–åŠ ç¦„è¯­', 'Urdu':'ä¹Œå°”éƒ½è¯­' } }
+              ar: { eduHeader: 'التعليم', contactBtn: `اتصل بـ ${a.name.split(' ')[0]}`, closeBtn: 'إغلاق', langMap: { 'English':'الإنجليزية', 'Arabic':'العربية', 'Hindi':'الهندية', 'Tagalog':'التاغالوغية', 'Urdu':'الأردية' } },
+              zh: { eduHeader: '教育背景 / 职业履历', contactBtn: `联系 ${name.split(' ')[0]}`, closeBtn: '关闭', langMap: { 'English':'英语', 'Arabic':'阿拉伯语', 'Hindi':'印地语', 'Tagalog':'他加禄语', 'Urdu':'乌尔都语' } }
             }[activeLang] || {};
             
             return (
@@ -125,19 +125,19 @@ function AttorneyCard({ a, lang }) {
 
         const T = {
           en: {
-            readBio: 'Read Bio â†’', practiceLabel: 'Practice Area', eduLabel: 'Credentials / Education',
-            langLabel: 'Languages', bioLabel: 'Biography', flipLabel: 'Click to flip', backLabel: 'â† Back',
+            readBio: 'Read Bio →', practiceLabel: 'Practice Area', eduLabel: 'Credentials / Education',
+            langLabel: 'Languages', bioLabel: 'Biography', flipLabel: 'Click to flip', backLabel: '← Back',
             langMap: { 'English':'English', 'Arabic':'Arabic', 'Hindi':'Hindi', 'Tagalog':'Tagalog', 'Urdu':'Urdu' }
           },
           ar: {
-            readBio: 'Ø¹Ø±Ø¶ Ø§Ù„Ø³ÙŠØ±Ø© â†', practiceLabel: 'Ù…Ø¬Ø§Ù„ Ø§Ù„ØªØ®ØµØµ', eduLabel: 'Ø§Ù„Ù…Ø¤Ù‡Ù„Ø§Øª / Ø§Ù„ØªØ¹Ù„ÙŠÙ…',
-            langLabel: 'Ø§Ù„Ù„ØºØ§Øª', bioLabel: 'Ø§Ù„Ø³ÙŠØ±Ø© Ø§Ù„Ø°Ø§ØªÙŠØ©', flipLabel: 'Ø§Ù†Ù‚Ø± Ù„Ù„Ù‚Ù„Ø¨', backLabel: 'Ø§Ù„Ø®Ù„Ù â†’',
-            langMap: { 'English':'Ø§Ù„Ø¥Ù†Ø¬Ù„ÙŠØ²ÙŠØ©', 'Arabic':'Ø§Ù„Ø¹Ø±Ø¨ÙŠØ©', 'Hindi':'Ø§Ù„Ù‡Ù†Ø¯ÙŠØ©', 'Tagalog':'Ø§Ù„ØªØ§ØºØ§Ù„ÙˆØºÙŠØ©', 'Urdu':'Ø§Ù„Ø£Ø±Ø¯ÙŠØ©' }
+            readBio: 'عرض السيرة ←', practiceLabel: 'مجال التخصص', eduLabel: 'المؤهلات / التعليم',
+            langLabel: 'اللغات', bioLabel: 'السيرة الذاتية', flipLabel: 'انقر للقلب', backLabel: 'الخلف →',
+            langMap: { 'English':'الإنجليزية', 'Arabic':'العربية', 'Hindi':'الهندية', 'Tagalog':'التاغالوغية', 'Urdu':'الأردية' }
           },
           zh: {
-            readBio: 'é˜…è¯»ç®€åŽ† â†’', practiceLabel: 'ä¸šåŠ¡é¢†åŸŸ', eduLabel: 'æ•™è‚²èƒŒæ™¯ / å±¥åŽ†',
-            langLabel: 'å·¥ä½œè¯­è¨€', bioLabel: 'ä¸ªäººç®€ä»‹', flipLabel: 'ç‚¹å‡»å¡ç‰‡ç¿»è½¬', backLabel: 'è¿”å›žæ­£é¢ â†',
-            langMap: { 'English':'è‹±è¯­', 'Arabic':'é˜¿æ‹‰ä¼¯è¯­', 'Hindi':'å°åœ°è¯­', 'Tagalog':'ä»–åŠ ç¦„è¯­', 'Urdu':'ä¹Œå°”éƒ½è¯­' }
+            readBio: '阅读简历 →', practiceLabel: '业务领域', eduLabel: '教育背景 / 履历',
+            langLabel: '工作语言', bioLabel: '个人简介', flipLabel: '点击卡片翻转', backLabel: '返回正面 ←',
+            langMap: { 'English':'英语', 'Arabic':'阿拉伯语', 'Hindi':'印地语', 'Tagalog':'他加禄语', 'Urdu':'乌尔都语' }
           }
         }[activeLang] || {};
 
@@ -256,18 +256,18 @@ export default function AttorneysPage({ attorneys, onNav, lang }) {
       { key: 'property', label: 'Property & Finance' },
     ],
     ar: [
-      { key: 'all', label: 'Ø¬Ù…ÙŠØ¹ Ø§Ù„Ù…Ø­Ø§Ù…ÙŠÙ†' },
-      { key: 'corporate', label: 'Ø§Ù„Ø´Ø±ÙƒØ§Øª' },
-      { key: 'litigation', label: 'Ø§Ù„ØªÙ‚Ø§Ø¶ÙŠ' },
-      { key: 'advisory', label: 'Ø§Ù„Ø§Ø³ØªØ´Ø§Ø±Ø§Øª' },
-      { key: 'property', label: 'Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª ÙˆØ§Ù„ØªÙ…ÙˆÙŠÙ„' },
+      { key: 'all', label: 'جميع المحامين' },
+      { key: 'corporate', label: 'الشركات' },
+      { key: 'litigation', label: 'التقاضي' },
+      { key: 'advisory', label: 'الاستشارات' },
+      { key: 'property', label: 'العقارات والتمويل' },
     ],
     zh: [
-      { key: 'all', label: 'å…¨ä½“æˆå‘˜' },
-      { key: 'corporate', label: 'å…¬å¸äº‹åŠ¡éƒ¨' },
-      { key: 'litigation', label: 'è¯‰è®¼ä»²è£éƒ¨' },
-      { key: 'advisory', label: 'ç»¼åˆé¡¾é—®éƒ¨' },
-      { key: 'property', label: 'æˆ¿äº§é‡‘èžéƒ¨' },
+      { key: 'all', label: '全体成员' },
+      { key: 'corporate', label: '公司事务部' },
+      { key: 'litigation', label: '诉讼仲裁部' },
+      { key: 'advisory', label: '综合顾问部' },
+      { key: 'property', label: '房产金融部' },
     ]
   }[lang] || [
     { key: 'all', label: 'All Attorneys' },
@@ -286,14 +286,14 @@ export default function AttorneysPage({ attorneys, onNav, lang }) {
       desc: 'Experienced lawyers with deep regional knowledge and international pedigree, committed to your success.'
     },
     ar: {
-      eyebrow: 'ÙØ±ÙŠÙ‚Ù†Ø§',
-      title: 'ÙØ±ÙŠÙ‚Ù†Ø§ Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠ',
-      desc: 'Ù…Ø­Ø§Ù…ÙˆÙ† Ø°ÙˆÙˆ Ø®Ø¨Ø±Ø© ÙˆÙ…Ø¹Ø±ÙØ© Ø¥Ù‚Ù„ÙŠÙ…ÙŠØ© Ø¹Ù…ÙŠÙ‚Ø© ÙˆÙ…Ø¤Ù‡Ù„Ø§Øª Ø¯ÙˆÙ„ÙŠØ©ØŒ Ù…Ù„ØªØ²Ù…ÙˆÙ† Ø¨Ù†Ø¬Ø§Ø­ÙƒÙ….'
+      eyebrow: 'فريقنا',
+      title: 'فريقنا القانوني',
+      desc: 'محامون ذوو خبرة ومعرفة إقليمية عميقة ومؤهلات دولية، ملتزمون بنجاحكم.'
     },
     zh: {
-      eyebrow: 'ä¼˜ç§€å›¢é˜Ÿ',
-      title: 'æ‰§ä¸šå¾‹å¸ˆå›¢é˜Ÿ',
-      desc: 'æ±‡èšé˜»ç¢æœ¬åœŸç»éªŒä¸Žå›½é™…åŒ–ä¸“ä¸šèƒŒæ™¯çš„èµ„æ·±å¾‹å¸ˆï¼Œç«­è¯šæŠ¤èˆªæ‚¨çš„å•†ä¸šæˆåŠŸã€‚'
+      eyebrow: '优秀团队',
+      title: '执业律师团队',
+      desc: '汇聚阻碍本土经验与国际化专业背景的资深律师，竭诚护航您的商业成功。'
     }
   }[lang] || {};
 
@@ -358,7 +358,7 @@ function InsightsCarousel({ insights, lang }) {
             const title = lang === 'zh' ? (ins.titleZh || ins.title) : (lang === 'ar' ? (ins.titleAr || ins.title) : ins.title);
             const snippet = lang === 'zh' ? (ins.snippetZh || ins.snippet) : (lang === 'ar' ? (ins.snippetAr || ins.snippet) : ins.snippet);
             const date = lang === 'zh' ? (ins.dateZh || ins.date) : (lang === 'ar' ? (ins.dateAr || ins.date) : ins.date);
-            const readBtnText = { en: 'Read Article â†’', ar: 'Ø§Ù‚Ø±Ø£ Ø§Ù„Ù…Ø²ÙŠØ¯ â†', zh: 'é˜…è¯»å…¨æ–‡ â†’' }[lang] || 'Read Article â†’';
+            const readBtnText = { en: 'Read Article →', ar: 'اقرأ المزيد ←', zh: '阅读全文 →' }[lang] || 'Read Article →';
             const imageUrl = INSIGHT_IMAGES[ins.category] || INSIGHT_IMAGES['Corporate Law'];
 
             return (
@@ -404,7 +404,7 @@ function InsightsCarousel({ insights, lang }) {
             disabled={idx === 0}
             aria-label="Previous insights"
           >
-            â†
+            ←
           </button>
           <div className="flex items-center gap-2">
             {Array.from({ length: max + 1 }).map((_, i) => (
@@ -422,7 +422,7 @@ function InsightsCarousel({ insights, lang }) {
             disabled={idx >= max}
             aria-label="Next insights"
           >
-            â†’
+            →
           </button>
         </div>
       )}
@@ -442,18 +442,18 @@ function InsightsPage({ insights, lang }) {
       { key: 'Real Estate', label: 'Real Estate' },
     ],
     ar: [
-      { key: 'all', label: 'Ø¬Ù…ÙŠØ¹ Ø§Ù„Ù…Ù‚Ø§Ù„Ø§Øª' },
-      { key: 'Corporate Law', label: 'Ù‚Ø§Ù†ÙˆÙ† Ø§Ù„Ø´Ø±ÙƒØ§Øª' },
-      { key: 'Transactions', label: 'Ø§Ù„Ø¯Ù…Ø¬ ÙˆØ§Ù„Ø§Ø³ØªØ­ÙˆØ§Ø°' },
-      { key: 'Employment', label: 'Ù‚Ø§Ù†ÙˆÙ† Ø§Ù„Ø¹Ù…Ù„' },
-      { key: 'Real Estate', label: 'Ù‚Ø§Ù†ÙˆÙ† Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª' },
+      { key: 'all', label: 'جميع المقالات' },
+      { key: 'Corporate Law', label: 'قانون الشركات' },
+      { key: 'Transactions', label: 'الدمج والاستحواذ' },
+      { key: 'Employment', label: 'قانون العمل' },
+      { key: 'Real Estate', label: 'قانون العقارات' },
     ],
     zh: [
-      { key: 'all', label: 'å…¨éƒ¨æ–‡ç« ' },
-      { key: 'Corporate Law', label: 'å…¬å¸æ³•' },
-      { key: 'Transactions', label: 'å¹¶è´­äº¤æ˜“' },
-      { key: 'Employment', label: 'åŠ³åŠ¨é›‡ä½£' },
-      { key: 'Real Estate', label: 'æˆ¿åœ°äº§æ³•' },
+      { key: 'all', label: '全部文章' },
+      { key: 'Corporate Law', label: '公司法' },
+      { key: 'Transactions', label: '并购交易' },
+      { key: 'Employment', label: '劳动雇佣' },
+      { key: 'Real Estate', label: '房地产法' },
     ]
   }[lang] || [
     { key: 'all', label: 'All Insights' },
@@ -477,22 +477,22 @@ function InsightsPage({ insights, lang }) {
       browseTitle: 'All Articles'
     },
     ar: {
-      eyebrow: 'Ø§Ù„Ù…Ø¹Ø±ÙØ© ÙˆØ§Ù„ØªØ­Ù„ÙŠÙ„',
-      title: 'Ø§Ù„Ù…Ù‚Ø§Ù„Ø§Øª ÙˆØ§Ù„Ø£Ø®Ø¨Ø§Ø±',
-      desc: 'ØªØ­Ù„ÙŠÙ„Ø§Øª Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ù…Ù† Ø§Ù„Ø®Ø¨Ø±Ø§Ø¡ØŒ ÙˆÙ…Ø³ØªØ¬Ø¯Ø§Øª ØªÙ†Ø¸ÙŠÙ…ÙŠØ©ØŒ ÙˆØ±Ø¤Ù‰ ÙÙƒØ±ÙŠØ© Ù…Ù† Ù…Ù…Ø§Ø±Ø³ÙŠÙ†Ø§.',
-      featuredTag: 'Ù…Ù…ÙŠØ²',
-      readBtn: 'Ø§Ù‚Ø±Ø£ Ø§Ù„Ù…Ù‚Ø§Ù„',
-      browseEyebrow: 'ØªØµÙØ­',
-      browseTitle: 'Ø¬Ù…ÙŠØ¹ Ø§Ù„Ù…Ù‚Ø§Ù„Ø§Øª'
+      eyebrow: 'المعرفة والتحليل',
+      title: 'المقالات والأخبار',
+      desc: 'تحليلات قانونية من الخبراء، ومستجدات تنظيمية، ورؤى فكرية من ممارسينا.',
+      featuredTag: 'مميز',
+      readBtn: 'اقرأ المقال',
+      browseEyebrow: 'تصفح',
+      browseTitle: 'جميع المقالات'
     },
     zh: {
-      eyebrow: 'çŸ¥è¯†ä¸Žåˆ†æž',
-      title: 'è§è§£ä¸Žæ–°é—»',
-      desc: 'æ¥è‡ªæˆ‘ä»¬æ‰§ä¸šå¾‹å¸ˆçš„ä¸“ä¸šæ³•å¾‹åˆ†æžã€ç›‘ç®¡åŠ¨æ€åŠå‰æ²¿è§†ç‚¹ã€‚',
-      featuredTag: 'æŽ¨è',
-      readBtn: 'é˜…è¯»æ–‡ç« ',
-      browseEyebrow: 'æµè§ˆ',
-      browseTitle: 'å…¨éƒ¨æ–‡ç« '
+      eyebrow: '知识与分析',
+      title: '见解与新闻',
+      desc: '来自我们执业律师的专业法律分析、监管动态及前沿视点。',
+      featuredTag: '推荐',
+      readBtn: '阅读文章',
+      browseEyebrow: '浏览',
+      browseTitle: '全部文章'
     }
   }[lang] || {};
 
@@ -534,7 +534,7 @@ function InsightsPage({ insights, lang }) {
             </div>
             <div className="hidden lg:flex flex-col items-center justify-center border-l border-[var(--color-border)] pl-8 h-full">
               <span className="insight-category bg-brand-gold/10 text-brand-gold text-xs font-bold tracking-wider px-4 py-1.5 rounded">{featuredCat}</span>
-              <div className="text-[var(--text-secondary)]/10 font-heading text-6xl font-bold mt-4 select-none">{lang === 'zh' ? 'è§†ç‚¹' : (lang === 'ar' ? 'ØªØ­Ù„ÙŠÙ„' : 'Insight')}</div>
+              <div className="text-[var(--text-secondary)]/10 font-heading text-6xl font-bold mt-4 select-none">{lang === 'zh' ? '视点' : (lang === 'ar' ? 'تحليل' : 'Insight')}</div>
             </div>
           </div>
         </div>

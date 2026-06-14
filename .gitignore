@@ -1,34 +1,35 @@
-# Dependencies
-/node_modules
-/.pnp
+# === DEPENDENCIES ===
+node_modules/
+.pnp
 .pnp.js
 
-# Testing
-/coverage
+# === NEXT.JS BUILD OUTPUT ===
+.next/
+out/
+build/
+dist/
 
-# Next.js build output
-/.next/
-/out/
-/build/
-/dist/
+# === ENVIRONMENT ===
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 
-# Vercel
+# === VERCEL ===
 .vercel
 
-# Debug logs
+# === LOGS ===
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Local env files
-.env*.local
-
-# OS files
+# === OS ===
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Editors
+# === EDITORS ===
 .idea/
 .vscode/
 *.suo
@@ -36,3 +37,44 @@ desktop.ini
 *.njsproj
 *.sln
 *.sw?
+
+# === LOCAL BACKUP SNAPSHOTS ===
+migration_backup_backup_*/
+migration_backup_snapshot_*/
+migration_backup/
+
+# === GENERATED SCREENSHOTS ===
+reports/screenshots/
+screenshots/
+
+# === DEBUG / MIGRATION ARTIFACTS ===
+unpacked_debug/
+uploads/
+home_rendered.html
+lla_rendered.html
+pre_audit_file_manifest.txt
+
+# === DUPLICATE / SUPERSEDED ASSET TREES ===
+# /videos/ anchored to repo root — does NOT match public/videos/ (application assets)
+/videos/
+# /Potraits/ anchored to repo root — does NOT match public/images/portraits/
+/Potraits/
+# /assets/ anchored to repo root — does NOT match public/images/
+/assets/
+# /logo.png anchored to repo root — does NOT match public/images/logos/logo.png
+/logo.png
+
+# === LEGACY PRE-MIGRATION SOURCE FILES ===
+law-home.jsx
+law-main.jsx
+law-about-practice.jsx
+law-attorneys-insights.jsx
+law-careers-contact.jsx
+law-nav-footer.jsx
+law-styles.css
+tweaks-panel.jsx
+Law Website.html
+Lawgical Group - Website (Standalone).html
+
+# === COVERAGE ===
+/coverage

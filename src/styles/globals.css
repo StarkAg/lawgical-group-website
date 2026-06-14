@@ -1,5 +1,14 @@
 @tailwind base;
 @tailwind components;
+
+/* .divider defaults are placed here (before @tailwind utilities) so Tailwind utility
+   classes like mx-auto, mb-8, h-[2px], w-16 correctly override the CSS defaults.
+   Previously, the shorthand "margin: 8px 0 24px" came AFTER @tailwind utilities and
+   silently overrode mx-auto (left/right auto → 0), h-[2px] (2px → 3px), w-16 (64px → 48px),
+   and mb-8 (32px → 24px) on every divider. */
+.divider { width: 48px; height: 3px; background: var(--color-accent); margin-top: 8px; margin-bottom: 24px; border-radius: 2px; }
+.divider-center { margin-left: auto; margin-right: auto; }
+
 @tailwind utilities;
 
 /* ==========================================
@@ -173,8 +182,6 @@ p, li, span, button { font-family: var(--font-body); }
   margin-bottom: 12px;
 }
 .lead { font-size: 17px; line-height: 1.72; color: var(--color-text-muted); text-wrap: pretty; }
-.divider { width: 48px; height: 3px; background: var(--color-accent); margin: 8px 0 24px; border-radius: 2px; }
-.divider-center { margin: 8px auto 24px; }
 
 /* === BUTTONS === */
 .btn {
@@ -720,7 +727,7 @@ p, li, span, button { font-family: var(--font-body); }
 [dir="rtl"] body { font-family: 'Noto Sans Arabic', var(--font-body); }
 [dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3,[dir="rtl"] h4 { font-family: 'Noto Sans Arabic', var(--font-heading); letter-spacing: 0; }
 [dir="rtl"] .divider { margin-right: 0; }
-[dir="rtl"] .divider-center { margin: 8px auto 24px; }
+[dir="rtl"] .divider-center { margin-left: auto; margin-right: auto; }
 [dir="rtl"] .section-header-left { text-align: right; }
 [dir="rtl"] .hero-content { text-align: right; }
 [dir="rtl"] .hero-ctas { flex-direction: row-reverse; justify-content: flex-end; }
@@ -740,7 +747,7 @@ p, li, span, button { font-family: var(--font-body); }
 
 @media (prefers-reduced-motion: no-preference) {
   .fade-in { opacity:0; transform:translateY(22px); }
-  .fade-in.visible { animation: fadeUp 0.58s ease forwards; }
+  .fade-in.visible, .fade-in[data-visible="true"] { animation: fadeUp 0.58s ease forwards; }
   .fade-in:nth-child(2) { animation-delay:0.09s; }
   .fade-in:nth-child(3) { animation-delay:0.17s; }
   .fade-in:nth-child(4) { animation-delay:0.25s; }
@@ -777,7 +784,7 @@ p, li, span, button { font-family: var(--font-body); }
 }
 
 /* ==========================================
-   LAWGICAL GROUP â€” Design System v3 Updates
+   LAWGICAL GROUP — Design System v3 Updates
    ========================================== */
 
 /* --- Loading Screen --- */
@@ -929,7 +936,7 @@ html.custom-cursor-active, html.custom-cursor-active * {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0;
+  opacity: 0.85;
   transform: scale(1.06);
   transition: opacity 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94),
               transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
@@ -1405,7 +1412,7 @@ html.custom-cursor-active, html.custom-cursor-active * {
 }
 
 /* ==========================================
-   LAWGICAL GROUP â€” Storytelling Redesign Styles
+   LAWGICAL GROUP — Storytelling Redesign Styles
    ========================================== */
 
 /* Page Scroll Tracker (Vertical Progress Sidebar) */
@@ -2844,7 +2851,7 @@ html[lang="zh"], html[lang="zh"] * {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0;
+  opacity: 0.35;
   transform: scale(1.00);
   transition: opacity 450ms cubic-bezier(0.16, 1, 0.3, 1),
               transform 450ms cubic-bezier(0.16, 1, 0.3, 1);
@@ -2904,7 +2911,7 @@ html[lang="zh"], html[lang="zh"] * {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0;
+  opacity: 0.15;
   transform: scale(1.00);
   transition: opacity 450ms cubic-bezier(0.16, 1, 0.3, 1),
               transform 450ms cubic-bezier(0.16, 1, 0.3, 1);

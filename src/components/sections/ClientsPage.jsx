@@ -6,71 +6,71 @@ const CLIENT_STORIES_VIDEOS = [
   {
     id: 'c1',
     title: 'B2B Debt Recovery Operations',
-    titleZh: 'B2B å€ºåŠ¡å‚¬æ”¶ä¸Žå›žç¬¼ä¸šåŠ¡',
+    titleZh: 'B2B 债务催收与回笼业务',
     filename: 'Collection_Video-1.mp4',
     path: '/videos/testimonials/collection-video.mp4',
     client: 'Nikhat Badami',
     role: 'Finance Director',
-    roleZh: 'è´¢åŠ¡æ€»ç›‘',
+    roleZh: '财务总监',
     summary: 'A detailed overview of B2B collections, legal pre-litigation recovery, and attachment proceedings in Dubai Civil Courts.',
-    summaryAr: 'Ù†Ø¸Ø±Ø© Ø´Ø§Ù…Ù„Ø© Ø­ÙˆÙ„ ØªØ­ØµÙŠÙ„ Ø§Ù„Ø¯ÙŠÙˆÙ† Ø§Ù„ØªØ¬Ø§Ø±ÙŠØ©ØŒ ÙˆØ§Ù„Ø¥Ø¬Ø±Ø§Ø¡Ø§Øª Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ø§Ù„Ø³Ø§Ø¨Ù‚Ø© Ù„Ù„ØªÙ‚Ø§Ø¶ÙŠØŒ ÙˆØ£ÙˆØ§Ù…Ø± Ø§Ù„Ø­Ø¬Ø² ÙÙŠ Ù…Ø­Ø§ÙƒÙ… Ø¯Ø¨ÙŠ Ø§Ù„Ù…Ø¯Ù†ÙŠØ©.',
-    summaryZh: 'è¯¦ç»†ä»‹ç» B2B è´¦æ¬¾å‚¬æ”¶ã€æ³•å¾‹è¯‰å‰æ¸…æ”¶ä»¥åŠè¿ªæ‹œæ°‘äº‹æ³•é™¢çš„æ‰§è¡Œæ‰£æŠ¼ç¨‹åºã€‚',
+    summaryAr: 'نظرة شاملة حول تحصيل الديون التجارية، والإجراءات القانونية السابقة للتقاضي، وأوامر الحجز في محاكم دبي المدنية.',
+    summaryZh: '详细介绍 B2B 账款催收、法律诉前清收以及迪拜民事法院的执行扣押程序。',
     duration: '0:45'
   },
   {
     id: 'c2',
     title: 'Commercial Advisory & Structuring',
-    titleZh: 'å•†ä¸šå’¨è¯¢ä¸Žå…¬å¸æž¶æž„é‡ç»„',
+    titleZh: '商业咨询与公司架构重组',
     filename: 'Jalpa_Testimonial.mp4',
     path: '/videos/testimonials/jalpa.mp4',
     client: 'N H',
     role: 'Corporate Client',
-    roleZh: 'ä¼ä¸šå®¢æˆ·',
+    roleZh: '企业客户',
     summary: 'Advising on complex regulatory frameworks, corporate restructurings, and shareholder alliances in the UAE mainland and freezones.',
-    summaryAr: 'ØªÙ‚Ø¯ÙŠÙ… Ø§Ù„Ø§Ø³ØªØ´Ø§Ø±Ø§Øª Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ø­ÙˆÙ„ Ø§Ù„Ø£Ø·Ø± Ø§Ù„ØªÙ†Ø¸ÙŠÙ…ÙŠØ© Ø§Ù„Ù…Ø¹Ù‚Ø¯Ø©ØŒ ÙˆØ¥Ø¹Ø§Ø¯Ø© Ù‡ÙŠÙƒÙ„Ø© Ø§Ù„Ø´Ø±ÙƒØ§ØªØŒ ÙˆØªØ­Ø§Ù„ÙØ§Øª Ø§Ù„Ù…Ø³Ø§Ù‡Ù…ÙŠÙ† ÙÙŠ Ø¯Ø¨ÙŠ ÙˆØ§Ù„Ù…Ù†Ø§Ø·Ù‚ Ø§Ù„Ø­Ø±Ø©.',
-    summaryZh: 'å°±é˜¿è”é…‹æœ¬åœŸå’Œå…ç¨ŽåŒºå†…å¤æ‚çš„ç›‘ç®¡æ¡†æž¶ã€å…¬å¸é‡ç»„åŠè‚¡ä¸œè”ç›Ÿæä¾›æ³•å¾‹å’¨è¯¢ã€‚',
+    summaryAr: 'تقديم الاستشارات القانونية حول الأطر التنظيمية المعقدة، وإعادة هيكلة الشركات، وتحالفات المساهمين في دبي والمناطق الحرة.',
+    summaryZh: '就阿联酋本土和免税区内复杂的监管框架、公司重组及股东联盟提供法律咨询。',
     duration: '0:52'
   },
   {
     id: 'c3',
     title: 'DIAC Arbitration Proceedings',
-    titleZh: 'DIAC ä»²è£ä»£ç†ç¨‹åº',
+    titleZh: 'DIAC 仲裁代理程序',
     filename: 'Mostafa_Testimonial.mp4',
     path: '/videos/testimonials/mostafa.mp4',
     client: 'Menka Pokhriyal',
     role: 'Business Owner',
-    roleZh: 'ä¼ä¸šä¸»',
+    roleZh: '企业主',
     summary: 'Representing commercial enterprise interests in high-stakes arbitration hearings under DIAC and ICC rules.',
-    summaryAr: 'ØªÙ…Ø«ÙŠÙ„ Ù…ØµØ§Ù„Ø­ Ø§Ù„Ø´Ø±ÙƒØ§Øª Ø§Ù„ØªØ¬Ø§Ø±ÙŠØ© ÙÙŠ Ø¬Ù„Ø³Ø§Øª Ø§Ù„ØªØ­ÙƒÙŠÙ… Ø§Ù„ÙƒØ¨Ø±Ù‰ Ø¨Ù…ÙˆØ¬Ø¨ Ù‚ÙˆØ§Ø¹Ø¯ Ù…Ø±ÙƒØ² Ø¯Ø¨ÙŠ Ù„Ù„ØªØ­ÙƒÙŠÙ… Ø§Ù„Ø¯ÙˆÙ„ÙŠ ÙˆØºØ±ÙØ© Ø§Ù„ØªØ¬Ø§Ø±Ø© Ø§Ù„Ø¯ÙˆÙ„ÙŠØ©.',
-    summaryZh: 'ä»£è¡¨å•†ä¸šä¼ä¸šåˆ©ç›Šå‚ä¸Žç¬¦åˆ DIAC åŠ ICC è§„åˆ™çš„é«˜é¢ä»²è£å¬è¯ä¼šã€‚',
+    summaryAr: 'تمثيل مصالح الشركات التجارية في جلسات التحكيم الكبرى بموجب قواعد مركز دبي للتحكيم الدولي وغرفة التجارة الدولية.',
+    summaryZh: '代表商业企业利益参与符合 DIAC 及 ICC 规则的高额仲裁听证会。',
     duration: '1:14'
   },
   {
     id: 'c4',
     title: 'Real Estate & Rental Portfolio Litigation',
-    titleZh: 'æˆ¿åœ°äº§ä¸Žç§Ÿèµä¸šåŠ¡ç»„åˆè¯‰è®¼',
+    titleZh: '房地产与租赁业务组合诉讼',
     filename: 'Shadhad_testimonial.mp4',
     path: '/videos/testimonials/shadhad.mp4',
     client: 'Neela Menon',
     role: 'Property Management Partner',
-    roleZh: 'èµ„äº§ç®¡ç†åˆä¼™äºº',
+    roleZh: '资产管理合伙人',
     summary: 'Securing landlord and developer property interests through litigation, rental dispute settlements, and DIFC courts.',
-    summaryAr: 'ØªØ£Ù…ÙŠÙ† Ø§Ù„Ù…ØµØ§Ù„Ø­ Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ© Ù„Ù„Ù…Ù„Ø§Ùƒ ÙˆØ§Ù„Ù…Ø·ÙˆØ±ÙŠÙ† Ù…Ù† Ø®Ù„Ø§Ù„ Ø§Ù„ØªÙ‚Ø§Ø¶ÙŠØŒ ÙˆØªØ³ÙˆÙŠØ© Ø§Ù„Ù…Ù†Ø§Ø²Ø¹Ø§Øª Ø§Ù„Ø¥ÙŠØ¬Ø§Ø±ÙŠØ©ØŒ ÙˆÙ…Ø­Ø§ÙƒÙ… Ù…Ø±ÙƒØ² Ø¯Ø¨ÙŠ Ø§Ù„Ù…Ø§Ù„ÙŠ Ø§Ù„Ø¹Ø§Ù„Ù…ÙŠ.',
-    summaryZh: 'é€šè¿‡è¯‰è®¼ã€ç§Ÿèµäº‰è®®è°ƒè§£åŠ DIFC æ³•é™¢ç¨‹åºç»´æŠ¤ä¸šä¸»ä¸Žå¼€å‘å•†çš„èµ„äº§æƒç›Šã€‚',
+    summaryAr: 'تأمين المصالح العقارية للملاك والمطورين من خلال التقاضي، وتسوية المنازعات الإيجارية، ومحاكم مركز دبي المالي العالمي.',
+    summaryZh: '通过诉讼、租赁争议调解及 DIFC 法院程序维护业主与开发商的资产权益。',
     duration: '1:02'
   },
   {
     id: 'c5',
     title: 'Private Client Legal Counsel',
-    titleZh: 'ç§äººå®¢æˆ·æ³•å¾‹é¡¾é—®æœåŠ¡',
+    titleZh: '私人客户法律顾问服务',
     filename: 'Srinivas_Singh.mp4',
     path: '/videos/testimonials/srinivas-singh.mp4',
     client: 'Movina Singh',
     role: 'Private Client',
-    roleZh: 'ç§äººå®¢æˆ·',
+    roleZh: '私人客户',
     summary: 'Providing sensitive, personalized legal counsel and navigating medical negligence and clinical compensation claims.',
-    summaryAr: 'ØªÙ‚Ø¯ÙŠÙ… Ø§Ù„Ù…Ø´ÙˆØ±Ø© Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ø§Ù„Ø´Ø®ØµÙŠØ© Ø§Ù„Ø­Ø³Ø§Ø³Ø© ÙˆÙ…ØªØ§Ø¨Ø¹Ø© Ù…Ø·Ø§Ù„Ø¨Ø§Øª Ø§Ù„ØªØ¹ÙˆÙŠØ¶ Ø§Ù„Ø·Ø¨ÙŠ ÙˆØ§Ù„Ù†Ø²Ø§Ø¹Ø§Øª Ø§Ù„Ù…Ø¯Ù†ÙŠØ© Ù„Ù„Ø£ÙØ±Ø§Ø¯.',
-    summaryZh: 'æä¾›å¦¥è´´ä¸”ä¸ªæ€§åŒ–çš„æ³•å¾‹å’¨è¯¢ï¼Œåº”å¯¹åŒ»ç–—ç–å¤±æŒ‡æŽ§åŠä¸´åºŠèµ”å¿è¯·æ±‚ã€‚',
+    summaryAr: 'تقديم المشورة القانونية الشخصية الحساسة ومتابعة مطالبات التعويض الطبي والنزاعات المدنية للأفراد.',
+    summaryZh: '提供妥贴且个性化的法律咨询，应对医疗疏失指控及临床赔偿请求。',
     duration: '1:28'
   }
 ];
@@ -79,120 +79,120 @@ const CSR_VIDEOS = [
   {
     id: 'csr1',
     title: 'World Gratitude Day Event',
-    titleZh: 'ä¸–ç•Œæ„Ÿæ©æ—¥ç››å…¸',
+    titleZh: '世界感恩日盛典',
     filename: 'World Gratitude Day.mov',
     path: '/videos/csr/world-gratitude-day.mov',
     category: 'philanthropy',
     summary: 'Mobilizing employee volunteer teams to support local community centers and UAE family care foundations.',
-    summaryAr: 'ØªØ¹Ø¨Ø¦Ø© ÙØ±Ù‚ Ø§Ù„ØªØ·ÙˆØ¹ Ù…Ù† Ù…ÙˆØ¸ÙÙŠÙ†Ø§ Ù„Ø¯Ø¹Ù… Ù…Ø±Ø§ÙƒØ² Ø§Ù„Ù…Ø¬ØªÙ…Ø¹ Ø§Ù„Ù…Ø­Ù„ÙŠ ÙˆÙ…Ø¤Ø³Ø³Ø§Øª Ø±Ø¹Ø§ÙŠØ© Ø§Ù„Ø£Ø³Ø±Ø© ÙÙŠ Ø¯ÙˆÙ„Ø© Ø§Ù„Ø¥Ù…Ø§Ø±Ø§Øª.',
-    summaryZh: 'ç»„ç»‡å‘˜å·¥å¿—æ„¿è€…å›¢é˜Ÿæ”¯æŒæœ¬åœ°ç¤¾åŒºä¸­å¿ƒå’Œé˜¿è”é…‹å®¶åº­å…³æ€€åŸºé‡‘ä¼šã€‚'
+    summaryAr: 'تعبئة فرق التطوع من موظفينا لدعم مراكز المجتمع المحلي ومؤسسات رعاية الأسرة في دولة الإمارات.',
+    summaryZh: '组织员工志愿者团队支持本地社区中心和阿联酋家庭关怀基金会。'
   },
   {
     id: 'csr2',
     title: 'Breast Cancer Awareness Drive',
-    titleZh: 'ä¹³è…ºç™Œé˜²æ²»å…¬ç›Šè®²åº§',
+    titleZh: '乳腺癌防治公益讲座',
     filename: 'Breast-Cancer-Awareness.mov',
     path: '/videos/csr/breast-cancer-awareness.mov',
     category: 'philanthropy',
     summary: 'Sponsoring medical check-ups, awareness workshops, and community support networks across Dubai.',
-    summaryAr: 'Ø±Ø¹Ø§ÙŠØ© Ø§Ù„ÙØ­ÙˆØµØ§Øª Ø§Ù„Ø·Ø¨ÙŠØ©ØŒ ÙˆÙˆØ±Ø´ Ø¹Ù…Ù„ Ø§Ù„ØªÙˆØ¹ÙŠØ©ØŒ ÙˆØ´Ø¨ÙƒØ§Øª Ø§Ù„Ø¯Ø¹Ù… Ø§Ù„Ù…Ø¬ØªÙ…Ø¹ÙŠ Ù„Ù„Ù…Ø±Ø£Ø© ÙÙŠ Ù…Ø®ØªÙ„Ù Ø£Ù†Ø­Ø§Ø¡ Ø¯Ø¨ÙŠ.',
-    summaryZh: 'åœ¨è¿ªæ‹œèµžåŠ©ä½“æ£€ã€é˜²ç™Œç§‘æ™®è®²åº§åŠç¤¾åŒºæ”¯æŒç½‘ç»œã€‚'
+    summaryAr: 'رعاية الفحوصات الطبية، وورش عمل التوعية، وشبكات الدعم المجتمعي للمرأة في مختلف أنحاء دبي.',
+    summaryZh: '在迪拜赞助体检、防癌科普讲座及社区支持网络。'
   },
   {
     id: 'csr3',
     title: 'Workplace Well-being & Stress Awareness',
-    titleZh: 'èŒåœºèº«å¿ƒå¥åº·ä¸Žå¿ƒç†å‡åŽ‹',
+    titleZh: '职场身心健康与心理减压',
     filename: 'International Stress Awareness Day-UK-Horizontal.mp4',
     path: '/videos/csr/stress-awareness.mp4',
     category: 'sustainability',
     summary: 'Implementing eco-friendly workflows and stress management seminars to foster clean workplace conditions.',
-    summaryAr: 'ØªØ·Ø¨ÙŠÙ‚ Ø¨ÙŠØ¦Ø§Øª Ø¹Ù…Ù„ Ø®Ø§Ù„ÙŠØ© Ù…Ù† Ø§Ù„Ù…Ø¹Ø§Ù…Ù„Ø§Øª Ø§Ù„ÙˆØ±Ù‚ÙŠØ© ÙˆÙ†Ø¯ÙˆØ§Øª Ø§Ù„ØªØ«Ù‚ÙŠÙ Ø§Ù„Ù†ÙØ³ÙŠ Ù„Ù„Ù…ÙˆØ¸ÙÙŠÙ† Ù„ØªØ¹Ø²ÙŠØ² Ø§Ù„ØªÙ†Ù…ÙŠØ© Ø§Ù„Ù…Ø³ØªØ¯Ø§Ù…Ø©.',
-    summaryZh: 'æŽ¨å¹¿ç»¿è‰²çŽ¯ä¿å·¥ä½œæµå¹¶ä¸¾åŠžå‡åŽ‹ç®¡ç†è®²åº§ï¼Œè¥é€ å¥åº·æ´å‡€çš„å·¥ä½œçŽ¯å¢ƒã€‚'
+    summaryAr: 'تطبيق بيئات عمل خالية من المعاملات الورقية وندوات التثقيف النفسي للموظفين لتعزيز التنمية المستدامة.',
+    summaryZh: '推广绿色环保工作流并举办减压管理讲座，营造健康洁净的工作环境。'
   },
   {
     id: 'csr4',
     title: 'International Day of Education Support',
-    titleZh: 'å›½é™…æ•™è‚²æ—¥æ”¯æŒè®¡åˆ’',
+    titleZh: '国际教育日支持计划',
     filename: 'Website-International-Day-of-Education.mp4',
     path: '/videos/csr/education-day.mp4',
     category: 'empowerment',
     summary: 'Funding academic legal scholarships and providing free legal literacy books for local Emirati schools.',
-    summaryAr: 'ØªÙ…ÙˆÙŠÙ„ Ø§Ù„Ù…Ù†Ø­ Ø§Ù„Ø¯Ø±Ø§Ø³ÙŠØ© Ø§Ù„Ø£ÙƒØ§Ø¯ÙŠÙ…ÙŠØ© Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© ÙˆØªÙˆÙÙŠØ± ÙƒØªØ¨ Ø§Ù„ØªØ«Ù‚ÙŠÙ Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠ Ø§Ù„Ù…Ø¬Ø§Ù†ÙŠØ© Ù„Ø·Ù„Ø§Ø¨ Ø§Ù„Ù…Ø¯Ø§Ø±Ø³ Ø§Ù„Ù…Ø­Ù„ÙŠØ©.',
-    summaryZh: 'èµ„åŠ©æ³•å­¦å­¦æœ¯å¥–å­¦é‡‘ï¼Œå¹¶å‘é˜¿è”é…‹æœ¬åœ°å­¦æ ¡èµ é€å…è´¹æ³•å¾‹çŸ¥è¯†ä¸›ä¹¦ã€‚'
+    summaryAr: 'تمويل المنح الدراسية الأكاديمية القانونية وتوفير كتب التثقيف القانوني المجانية لطلاب المدارس المحلية.',
+    summaryZh: '资助法学学术奖学金，并向阿联酋本地学校赠送免费法律知识丛书。'
   },
   {
     id: 'csr5',
     title: 'UN Social Goals Alliance',
-    titleZh: 'è”åˆå›½ç¤¾ä¼šç›®æ ‡è”ç›Ÿå€¡è®®',
+    titleZh: '联合国社会目标联盟倡议',
     filename: 'UN-Post-1.mov',
     path: '/videos/csr/un-post.mov',
     category: 'empowerment',
     summary: 'Aligning corporate policies with UN sustainability benchmarks and offering pro-bono counsel for small business owners.',
-    summaryAr: 'Ù…ÙˆØ§Ø¡Ù…Ø© Ø§Ù„Ø³ÙŠØ§Ø³Ø§Øª Ø§Ù„Ù…Ø¤Ø³Ø³ÙŠØ© Ù…Ø¹ Ù…Ø¹Ø§ÙŠÙŠØ± Ø§Ù„Ø§Ø³ØªØ¯Ø§Ù…Ø© Ù„Ù„Ø£Ù…Ù… Ø§Ù„Ù…ØªØ­Ø¯Ø© ÙˆØªÙ‚Ø¯ÙŠÙ… Ø§Ø³ØªØ´Ø§Ø±Ø§Øª Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ù…Ø¬Ø§Ù†ÙŠØ© Ù„Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ø´Ø§Ø±ÙŠØ¹ Ø§Ù„ØµØºÙŠØ±Ø©.',
-    summaryZh: 'ä½¿å…¬å¸æ”¿ç­–ä¸Žè”åˆå›½å¯æŒç»­å‘å±•æŒ‡æ ‡ä¿æŒä¸€è‡´ï¼Œå¹¶ä¸ºå°å¾®ä¼ä¸šä¸»æä¾›å…¬ç›Šæ³•å¾‹å’¨è¯¢ã€‚'
+    summaryAr: 'مواءمة السياسات المؤسسية مع معايير الاستدامة للأمم المتحدة وتقديم استشارات قانونية مجانية لأصحاب المشاريع الصغيرة.',
+    summaryZh: '使公司政策与联合国可持续发展指标保持一致，并为小微企业主提供公益法律咨询。'
   }
 ];
 
 const LOGO_ROW1 = [
-  { id: 'first-flight', name: 'First Flight', path: 'uploads/client%20logos/all_25_client_logos/first-flight.png' },
-  { id: 'sika', name: 'SIKA', path: 'uploads/client%20logos/all_25_client_logos/sika.png' },
-  { id: 'fleurs', name: 'Fleurs', path: 'uploads/client%20logos/all_25_client_logos/fleurs.png' },
-  { id: 'aims', name: 'AIMS', path: 'uploads/client%20logos/all_25_client_logos/aims.png' },
-  { id: 'union-coop', name: 'Union Coop', path: 'uploads/client%20logos/all_25_client_logos/union-coop.png' },
-  { id: 'saveto', name: 'Saveto', path: 'uploads/client%20logos/all_25_client_logos/saveto.png' },
-  { id: 'danube', name: 'Danube', path: 'uploads/client%20logos/all_25_client_logos/danube.png' },
-  { id: 'sibca', name: 'SIBCA', path: 'uploads/client%20logos/all_25_client_logos/sibca.png' },
-  { id: 'britannia', name: 'Britannia', path: 'uploads/client%20logos/all_25_client_logos/britannia.png' }
+  { id: 'first-flight', name: 'First Flight', path: '/images/logos/clients/first-flight.png' },
+  { id: 'sika', name: 'SIKA', path: '/images/logos/clients/sika.png' },
+  { id: 'fleurs', name: 'Fleurs', path: '/images/logos/clients/fleurs.png' },
+  { id: 'aims', name: 'AIMS', path: '/images/logos/clients/aims.png' },
+  { id: 'union-coop', name: 'Union Coop', path: '/images/logos/clients/union-coop.png' },
+  { id: 'saveto', name: 'Saveto', path: '/images/logos/clients/saveto.png' },
+  { id: 'danube', name: 'Danube', path: '/images/logos/clients/danube.png' },
+  { id: 'sibca', name: 'SIBCA', path: '/images/logos/clients/sibca.png' },
+  { id: 'britannia', name: 'Britannia', path: '/images/logos/clients/britannia.png' }
 ];
 
 const LOGO_ROW2 = [
-  { id: 'transwill', name: 'Transwill', path: 'uploads/client%20logos/all_25_client_logos/transwill.png' },
-  { id: 'aipl-tapes', name: 'AIPL Tapes Industry', path: 'uploads/client%20logos/all_25_client_logos/aipl.png' },
-  { id: 'konecranes', name: 'Konecranes', path: 'uploads/client%20logos/all_25_client_logos/konecranes.png' },
-  { id: 'pidilite', name: 'Pidilite', path: 'uploads/client%20logos/all_25_client_logos/pidilite.png' },
-  { id: 'nova', name: 'Nova Systems Engineering', path: 'uploads/client%20logos/all_25_client_logos/nova.png' },
-  { id: 'al-seeb', name: 'Al Seeb Real Estate', path: 'uploads/client%20logos/all_25_client_logos/al-seeb.png' },
-  { id: 'c1-water', name: 'C1 Water Systems', path: 'uploads/client%20logos/all_25_client_logos/c1-water.png' },
-  { id: 'ecs', name: 'ECS Global Wire & Cable', path: 'uploads/client%20logos/all_25_client_logos/ecs.png' }
+  { id: 'transwill', name: 'Transwill', path: '/images/logos/clients/transwill.png' },
+  { id: 'aipl-tapes', name: 'AIPL Tapes Industry', path: '/images/logos/clients/aipl.png' },
+  { id: 'konecranes', name: 'Konecranes', path: '/images/logos/clients/konecranes.png' },
+  { id: 'pidilite', name: 'Pidilite', path: '/images/logos/clients/pidilite.png' },
+  { id: 'nova', name: 'Nova Systems Engineering', path: '/images/logos/clients/nova.png' },
+  { id: 'al-seeb', name: 'Al Seeb Real Estate', path: '/images/logos/clients/al-seeb.png' },
+  { id: 'c1-water', name: 'C1 Water Systems', path: '/images/logos/clients/c1-water.png' },
+  { id: 'ecs', name: 'ECS Global Wire & Cable', path: '/images/logos/clients/ecs.png' }
 ];
 
 const LOGO_ROW3 = [
-  { id: 'chestertons', name: 'Chestertons', path: 'uploads/client%20logos/all_25_client_logos/chestertons.png' },
-  { id: 'christies', name: 'Christieâ€™s International Real Estate', path: 'uploads/client%20logos/all_25_client_logos/christies.png' },
-  { id: 'link-middle-east', name: 'Link Middle East', path: 'uploads/client%20logos/all_25_client_logos/link-middle-east.png' },
-  { id: 'seg', name: 'SEG (Safety Electrical)', path: 'uploads/client%20logos/all_25_client_logos/seg.png' },
-  { id: 'falcon-group', name: 'Falcon Group', path: 'uploads/client%20logos/all_25_client_logos/falcon-group.png' },
-  { id: 'johnson-arabia', name: 'Johnson Arabia', path: 'uploads/client%20logos/all_25_client_logos/johnson-arabia.png' },
-  { id: 'culligan', name: 'Culligan Water', path: 'uploads/client%20logos/all_25_client_logos/culligan.png' },
-  { id: 'beehive', name: 'Beehive', path: 'uploads/client%20logos/all_25_client_logos/beehive.png' }
+  { id: 'chestertons', name: 'Chestertons', path: '/images/logos/clients/chestertons.png' },
+  { id: 'christies', name: 'Christie’s International Real Estate', path: '/images/logos/clients/christies.png' },
+  { id: 'link-middle-east', name: 'Link Middle East', path: '/images/logos/clients/link-middle-east.png' },
+  { id: 'seg', name: 'SEG (Safety Electrical)', path: '/images/logos/clients/seg.png' },
+  { id: 'falcon-group', name: 'Falcon Group', path: '/images/logos/clients/falcon-group.png' },
+  { id: 'johnson-arabia', name: 'Johnson Arabia', path: '/images/logos/clients/johnson-arabia.png' },
+  { id: 'culligan', name: 'Culligan Water', path: '/images/logos/clients/culligan.png' },
+  { id: 'beehive', name: 'Beehive', path: '/images/logos/clients/beehive.png' }
 ];
 
 const CLIENT_UNIVERSE = [
-  { id: 'first-flight', name: 'First Flight', catEn: 'Logistics', catAr: 'Ø§Ù„Ø®Ø¯Ù…Ø§Øª Ø§Ù„Ù„ÙˆØ¬Ø³ØªÙŠØ©', path: 'uploads/client%20logos/all_25_client_logos/first-flight.png' },
-  { id: 'sika', name: 'SIKA', catEn: 'Construction Materials', catAr: 'Ù…ÙˆØ§Ø¯ Ø§Ù„Ø¨Ù†Ø§Ø¡', path: 'uploads/client%20logos/all_25_client_logos/sika.png' },
-  { id: 'fleurs', name: 'Fleurs', catEn: 'Consumer Goods', catAr: 'Ø§Ù„Ø³Ù„Ø¹ Ø§Ù„Ø§Ø³ØªÙ‡Ù„Ø§ÙƒÙŠØ©', path: 'uploads/client%20logos/all_25_client_logos/fleurs.png' },
-  { id: 'aims', name: 'AIMS', catEn: 'Education Services', catAr: 'Ø§Ù„Ø®Ø¯Ù…Ø§Øª Ø§Ù„ØªØ¹Ù„ÙŠÙ…ÙŠØ©', path: 'uploads/client%20logos/all_25_client_logos/aims.png' },
-  { id: 'union-coop', name: 'Union Coop', catEn: 'Retail & Consumer', catAr: 'Ø§Ù„ØªØ¬Ø²Ø¦Ø© ÙˆØ§Ù„Ø§Ø³ØªÙ‡Ù„Ø§Ùƒ', path: 'uploads/client%20logos/all_25_client_logos/union-coop.png' },
-  { id: 'saveto', name: 'Saveto', catEn: 'Construction & Materials', catAr: 'Ø§Ù„Ø¨Ù†Ø§Ø¡ ÙˆØ§Ù„Ù…ÙˆØ§Ø¯', path: 'uploads/client%20logos/all_25_client_logos/saveto.png' },
-  { id: 'danube', name: 'Danube', catEn: 'Logistics & Trade', catAr: 'Ø§Ù„Ø®Ø¯Ù…Ø§Øª Ø§Ù„Ù„ÙˆØ¬Ø³ØªÙŠØ© ÙˆØ§Ù„ØªØ¬Ø§Ø±Ø©', path: 'uploads/client%20logos/all_25_client_logos/danube.png' },
-  { id: 'sibca', name: 'SIBCA', catEn: 'Construction & Systems', catAr: 'Ø§Ù„Ø¨Ù†Ø§Ø¡ ÙˆØ§Ù„Ø£Ù†Ø¸Ù…Ø©', path: 'uploads/client%20logos/all_25_client_logos/sibca.png' },
-  { id: 'britannia', name: 'Britannia', catEn: 'FMCG Foods', catAr: 'Ø§Ù„Ø£ØºØ°ÙŠØ© Ø§Ù„Ø§Ø³ØªÙ‡Ù„Ø§ÙƒÙŠØ©', path: 'uploads/client%20logos/all_25_client_logos/britannia.png' },
-  { id: 'transwill', name: 'Transwill', catEn: 'Logistics & Supply', catAr: 'Ø§Ù„Ø®Ø¯Ù…Ø§Øª Ø§Ù„Ù„ÙˆØ¬Ø³ØªÙŠØ© ÙˆØ§Ù„Ø¥Ù…Ø¯Ø§Ø¯', path: 'uploads/client%20logos/all_25_client_logos/transwill.png' },
-  { id: 'aipl-tapes', name: 'AIPL Tapes Industry', catEn: 'Manufacturing', catAr: 'Ø§Ù„ØªØµÙ†ÙŠØ¹ ÙˆØ§Ù„Ø¥Ù†ØªØ§Ø¬', path: 'uploads/client%20logos/all_25_client_logos/aipl.png' },
-  { id: 'konecranes', name: 'Konecranes', catEn: 'Industrial Cranes', catAr: 'Ø§Ù„Ø±Ø§ÙØ¹Ø§Øª Ø§Ù„ØµÙ†Ø§Ø¹ÙŠØ©', path: 'uploads/client%20logos/all_25_client_logos/konecranes.png' },
-  { id: 'pidilite', name: 'Pidilite', catEn: 'Manufacturing & Adhesives', catAr: 'Ø§Ù„ØªØµÙ†ÙŠØ¹ ÙˆØ§Ù„Ù…ÙˆØ§Ø¯ Ø§Ù„Ù„Ø§ØµÙ‚Ø©', path: 'uploads/client%20logos/all_25_client_logos/pidilite.png' },
-  { id: 'nova', name: 'Nova Systems Engineering', catEn: 'Engineering Services', catAr: 'Ø§Ù„Ø®Ø¯Ù…Ø§Øª Ø§Ù„Ù‡Ù†Ø¯Ø³ÙŠØ©', path: 'uploads/client%20logos/all_25_client_logos/nova.png' },
-  { id: 'al-seeb', name: 'Al Seeb Real Estate', catEn: 'Real Estate Development', catAr: 'Ø§Ù„ØªØ·ÙˆÙŠØ± Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠ', path: 'uploads/client%20logos/all_25_client_logos/al-seeb.png' },
-  { id: 'c1-water', name: 'C1 Water Systems', catEn: 'Utilities & Water', catAr: 'Ø§Ù„Ù…ÙŠØ§Ù‡ ÙˆØ§Ù„Ù…Ø±Ø§ÙÙ‚', path: 'uploads/client%20logos/all_25_client_logos/c1-water.png' },
-  { id: 'ecs', name: 'ECS Global Wire & Cable', catEn: 'Industrial Manufacturing', catAr: 'Ø§Ù„ØªØµÙ†ÙŠØ¹ Ø§Ù„ØµÙ†Ø§Ø¹ÙŠ', path: 'uploads/client%20logos/all_25_client_logos/ecs.png' },
-  { id: 'chestertons', name: 'Chestertons', catEn: 'Real Estate Agency', catAr: 'Ø§Ù„Ø®Ø¯Ù…Ø§Øª Ø§Ù„Ø¹Ù‚Ø§Ø±ÙŠØ©', path: 'uploads/client%20logos/all_25_client_logos/chestertons.png' },
-  { id: 'christies', name: 'Christieâ€™s International Real Estate', catEn: 'Luxury Brokerage', catAr: 'Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª Ø§Ù„ÙØ§Ø®Ø±Ø©', path: 'uploads/client%20logos/all_25_client_logos/christies.png' },
-  { id: 'link-middle-east', name: 'Link Middle East', catEn: 'Manufacturing & Steel', catAr: 'ØªØµÙ†ÙŠØ¹ Ø§Ù„Ø­Ø¯ÙŠØ¯ ÙˆØ§Ù„ØµÙ„Ø¨', path: 'uploads/client%20logos/all_25_client_logos/link-middle-east.png' },
-  { id: 'seg', name: 'SEG (Safety Electrical)', catEn: 'Engineering & Electrical', catAr: 'Ø§Ù„Ù‡Ù†Ø¯Ø³Ø© Ø§Ù„ÙƒÙ‡Ø±Ø¨Ø§Ø¦ÙŠØ© ÙˆØ§Ù„Ø£Ø³Ù„Ø§Ùƒ', path: 'uploads/client%20logos/all_25_client_logos/seg.png' },
-  { id: 'falcon-group', name: 'Falcon Group', catEn: 'Logistics Services', catAr: 'Ø®Ø¯Ù…Ø§Øª Ø§Ù„Ø¯Ø¹Ù… Ø§Ù„Ù„ÙˆØ¬Ø³ØªÙŠ', path: 'uploads/client%20logos/all_25_client_logos/falcon-group.png' },
-  { id: 'johnson-arabia', name: 'Johnson Arabia', catEn: 'Logistics & Equipment', catAr: 'ØªØ£Ø¬ÙŠØ± Ø§Ù„Ù…Ø¹Ø¯Ø§Øª ÙˆØ§Ù„Ù„ÙˆØ¬Ø³ØªÙŠØ§Øª', path: 'uploads/client%20logos/all_25_client_logos/johnson-arabia.png' },
-  { id: 'culligan', name: 'Culligan Water', catEn: 'Utilities & Treatment', catAr: 'Ù…Ø¹Ø§Ù„Ø¬Ø© Ø§Ù„Ù…ÙŠØ§Ù‡ ÙˆØ§Ù„Ù…Ø±Ø§ÙÙ‚', path: 'uploads/client%20logos/all_25_client_logos/culligan.png' },
-  { id: 'beehive', name: 'Beehive', catEn: 'Fintech Financing', catAr: 'Ø§Ù„ØªÙ…ÙˆÙŠÙ„ Ø§Ù„Ø±Ù‚Ù…ÙŠ Ø§Ù„Ù…Ø´ØªØ±Ùƒ', path: 'uploads/client%20logos/all_25_client_logos/beehive.png' }
+  { id: 'first-flight', name: 'First Flight', catEn: 'Logistics', catAr: 'الخدمات اللوجستية', path: '/images/logos/clients/first-flight.png' },
+  { id: 'sika', name: 'SIKA', catEn: 'Construction Materials', catAr: 'مواد البناء', path: '/images/logos/clients/sika.png' },
+  { id: 'fleurs', name: 'Fleurs', catEn: 'Consumer Goods', catAr: 'السلع الاستهلاكية', path: '/images/logos/clients/fleurs.png' },
+  { id: 'aims', name: 'AIMS', catEn: 'Education Services', catAr: 'الخدمات التعليمية', path: '/images/logos/clients/aims.png' },
+  { id: 'union-coop', name: 'Union Coop', catEn: 'Retail & Consumer', catAr: 'التجزئة والاستهلاك', path: '/images/logos/clients/union-coop.png' },
+  { id: 'saveto', name: 'Saveto', catEn: 'Construction & Materials', catAr: 'البناء والمواد', path: '/images/logos/clients/saveto.png' },
+  { id: 'danube', name: 'Danube', catEn: 'Logistics & Trade', catAr: 'الخدمات اللوجستية والتجارة', path: '/images/logos/clients/danube.png' },
+  { id: 'sibca', name: 'SIBCA', catEn: 'Construction & Systems', catAr: 'البناء والأنظمة', path: '/images/logos/clients/sibca.png' },
+  { id: 'britannia', name: 'Britannia', catEn: 'FMCG Foods', catAr: 'الأغذية الاستهلاكية', path: '/images/logos/clients/britannia.png' },
+  { id: 'transwill', name: 'Transwill', catEn: 'Logistics & Supply', catAr: 'الخدمات اللوجستية والإمداد', path: '/images/logos/clients/transwill.png' },
+  { id: 'aipl-tapes', name: 'AIPL Tapes Industry', catEn: 'Manufacturing', catAr: 'التصنيع والإنتاج', path: '/images/logos/clients/aipl.png' },
+  { id: 'konecranes', name: 'Konecranes', catEn: 'Industrial Cranes', catAr: 'الرافعات الصناعية', path: '/images/logos/clients/konecranes.png' },
+  { id: 'pidilite', name: 'Pidilite', catEn: 'Manufacturing & Adhesives', catAr: 'التصنيع والمواد اللاصقة', path: '/images/logos/clients/pidilite.png' },
+  { id: 'nova', name: 'Nova Systems Engineering', catEn: 'Engineering Services', catAr: 'الخدمات الهندسية', path: '/images/logos/clients/nova.png' },
+  { id: 'al-seeb', name: 'Al Seeb Real Estate', catEn: 'Real Estate Development', catAr: 'التطوير العقاري', path: '/images/logos/clients/al-seeb.png' },
+  { id: 'c1-water', name: 'C1 Water Systems', catEn: 'Utilities & Water', catAr: 'المياه والمرافق', path: '/images/logos/clients/c1-water.png' },
+  { id: 'ecs', name: 'ECS Global Wire & Cable', catEn: 'Industrial Manufacturing', catAr: 'التصنيع الصناعي', path: '/images/logos/clients/ecs.png' },
+  { id: 'chestertons', name: 'Chestertons', catEn: 'Real Estate Agency', catAr: 'الخدمات العقارية', path: '/images/logos/clients/chestertons.png' },
+  { id: 'christies', name: 'Christie’s International Real Estate', catEn: 'Luxury Brokerage', catAr: 'العقارات الفاخرة', path: '/images/logos/clients/christies.png' },
+  { id: 'link-middle-east', name: 'Link Middle East', catEn: 'Manufacturing & Steel', catAr: 'تصنيع الحديد والصلب', path: '/images/logos/clients/link-middle-east.png' },
+  { id: 'seg', name: 'SEG (Safety Electrical)', catEn: 'Engineering & Electrical', catAr: 'الهندسة الكهربائية والأسلاك', path: '/images/logos/clients/seg.png' },
+  { id: 'falcon-group', name: 'Falcon Group', catEn: 'Logistics Services', catAr: 'خدمات الدعم اللوجستي', path: '/images/logos/clients/falcon-group.png' },
+  { id: 'johnson-arabia', name: 'Johnson Arabia', catEn: 'Logistics & Equipment', catAr: 'تأجير المعدات واللوجستيات', path: '/images/logos/clients/johnson-arabia.png' },
+  { id: 'culligan', name: 'Culligan Water', catEn: 'Utilities & Treatment', catAr: 'معالجة المياه والمرافق', path: '/images/logos/clients/culligan.png' },
+  { id: 'beehive', name: 'Beehive', catEn: 'Fintech Financing', catAr: 'التمويل الرقمي المشترك', path: '/images/logos/clients/beehive.png' }
 ];
 
 function InlineVideoCard({ cardId, video, playingCardId, setPlayingCardId, className, isLarge = false, lang }) {
@@ -202,6 +202,11 @@ function InlineVideoCard({ cardId, video, playingCardId, setPlayingCardId, class
   const isAr = lang === 'ar';
   const isZh = lang === 'zh';
 
+  // React does not reliably set the muted HTML attribute via JSX prop — set it imperatively on mount
+  useEffect(() => {
+    if (videoRef.current) { videoRef.current.muted = true; videoRef.current.defaultMuted = true; }
+  }, []);
+
   useEffect(() => {
     const player = videoRef.current;
     if (!player) return;
@@ -210,14 +215,14 @@ function InlineVideoCard({ cardId, video, playingCardId, setPlayingCardId, class
       player.muted = false;
       player.controls = true;
       player.loop = false;
-      player.currentTime = 0; // Play from beginning
+      player.currentTime = 0;
       player.play().catch(() => {});
     } else {
       player.controls = false;
       player.muted = true;
       player.loop = true;
       player.pause();
-      player.currentTime = 0.5; // Reset to preview thumbnail frame
+      player.currentTime = 0.5;
     }
   }, [isPlaying]);
 
@@ -255,13 +260,14 @@ function InlineVideoCard({ cardId, video, playingCardId, setPlayingCardId, class
       style={{ cursor: 'pointer' }}
     >
       <div className="mosaic-card-media relative overflow-hidden" style={{ aspectRatio: isLarge ? '16/10' : '16/11' }}>
-        <video 
+        <video
           key={`video-${video.id}-${cardId}`}
           ref={videoRef}
           src={video.path}
-          preload="metadata"
-          loop={!isPlaying}
-          muted={!isPlaying}
+          poster={video.thumbnail || video.poster || ""}
+          preload="auto"
+          loop
+          muted
           playsInline
           className="absolute inset-0 w-full h-full object-cover z-20"
           onClick={(e) => {
@@ -271,13 +277,14 @@ function InlineVideoCard({ cardId, video, playingCardId, setPlayingCardId, class
           }}
         />
 
-        {/* Play Icon overlay */}
-        <div 
-          className="video-thumbnail-overlay absolute inset-0 bg-black/40 flex items-center justify-center z-25"
-          style={{ 
-            opacity: isPlaying ? 0 : 1, 
+        {/* Play Icon overlay — zIndex inline overrides .video-thumbnail-overlay { z-index: 2 } so it sits above the z-20 video */}
+        <div
+          className="video-thumbnail-overlay absolute inset-0 bg-black/40 flex items-center justify-center"
+          style={{
+            opacity: isPlaying ? 0 : 1,
             pointerEvents: isPlaying ? 'none' : 'auto',
-            transition: 'opacity 0.2s ease'
+            transition: 'opacity 0.2s ease',
+            zIndex: 30
           }}
         >
           <div className="play-btn-circle transform scale-90">
@@ -288,11 +295,12 @@ function InlineVideoCard({ cardId, video, playingCardId, setPlayingCardId, class
         </div>
         
         {/* Duration badge */}
-        <div 
-          className="absolute bottom-3 right-3 bg-black/70 border border-[var(--color-border)] text-brand-gold text-[9px] font-bold px-1.5 py-0.5 rounded tracking-wider z-25"
-          style={{ 
-            opacity: isPlaying ? 0 : 1, 
-            transition: 'opacity 0.2s ease'
+        <div
+          className="absolute bottom-3 right-3 bg-black/70 border border-[var(--color-border)] text-brand-gold text-[9px] font-bold px-1.5 py-0.5 rounded tracking-wider"
+          style={{
+            opacity: isPlaying ? 0 : 1,
+            transition: 'opacity 0.2s ease',
+            zIndex: 31
           }}
         >
           {video.duration || '0:45'}
@@ -381,8 +389,7 @@ function VideoThumbnail({ src, onClick }) {
 
   const handleMouseEnter = () => {
     if (videoRef.current) {
-      videoRef.current.muted = true;
-      videoRef.current.play().catch(() => {});
+      videoRef.current.muted = true; videoRef.current.defaultMuted = true; videoRef.current.play().catch(() => {});
     }
   };
 
@@ -400,14 +407,7 @@ function VideoThumbnail({ src, onClick }) {
       onMouseLeave={handleMouseLeave}
       onClick={onClick}
     >
-      <video 
-        ref={videoRef}
-        src={`${src}#t=0.5`}
-        preload="metadata"
-        loop
-        muted
-        playsInline
-        className="video-thumbnail-media"
+      <video ref={videoRef} src={`${src}#t=0.5`} preload="metadata" loop muted playsInline className="video-thumbnail-media" ref={(el) => { videoRef.current = el; if(el) { el.defaultMuted=true; el.muted=true; } }}
       />
       <div className="video-thumbnail-overlay">
         <div className="play-btn-circle">
@@ -431,7 +431,7 @@ function CinematicVideoPlayer({ video, onClose, relatedVideos = [], onPlayVideo 
           onClick={onClose}
           aria-label="Close video player"
         >
-          âœ•
+          ✕
         </button>
 
         <div className="video-modal-player-wrap">
@@ -537,7 +537,7 @@ const OFFICES = [
     address: "Bay Square 2, Level 8, Business Bay, Dubai, UAE", 
     phone: "+971 4 XXX XXXX", 
     email: "info@lawgicalgroup.com",
-    hours: "Mon â€“ Fri: 9:00 AM â€“ 6:00 PM\nSat: 9:00 AM â€“ 1:00 PM",
+    hours: "Mon – Fri: 9:00 AM – 6:00 PM\nSat: 9:00 AM – 1:00 PM",
     img: "/images/insights/corporate_law.png"
   },
   { 
@@ -546,7 +546,7 @@ const OFFICES = [
     address: "Al Sila Tower, Level 24, ADGM Square, Al Maryah Island, Abu Dhabi, UAE", 
     phone: "+971 2 XXX XXXX", 
     email: "abudhabi@lawgicalgroup.com",
-    hours: "Mon â€“ Fri: 9:00 AM â€“ 6:00 PM",
+    hours: "Mon – Fri: 9:00 AM – 6:00 PM",
     img: "/images/insights/transactions.png"
   },
   { 
@@ -555,7 +555,7 @@ const OFFICES = [
     address: "King Abdullah Financial District (KAFD), Riyadh, Saudi Arabia", 
     phone: "+966 11 XXX XXXX", 
     email: "riyadh@lawgicalgroup.com",
-    hours: "Sun â€“ Thu: 9:00 AM â€“ 6:00 PM",
+    hours: "Sun – Thu: 9:00 AM – 6:00 PM",
     img: "/images/insights/real_estate.png"
   }
 ];
@@ -590,7 +590,7 @@ function OfficeAccordion() {
                   <h3 className="text-lg font-heading font-bold text-[var(--text-primary)] mt-1">{office.name}</h3>
                 </div>
                 {!isExpanded && (
-                  <span className="text-brand-gold text-sm ml-2">ðŸ“</span>
+                  <span className="text-brand-gold text-sm ml-2">📍</span>
                 )}
               </div>
 
@@ -605,8 +605,8 @@ function OfficeAccordion() {
                       </div>
                       <div>
                         <span className="font-bold text-brand-gold uppercase text-[9px] tracking-wider block mb-1">Contact Details</span>
-                        <p className="text-[var(--text-primary)]">ðŸ“ž {office.phone}</p>
-                        <p className="text-[var(--text-primary)]">âœ‰ {office.email}</p>
+                        <p className="text-[var(--text-primary)]">📞 {office.phone}</p>
+                        <p className="text-[var(--text-primary)]">✉ {office.email}</p>
                       </div>
                     </div>
                     <div className="flex flex-col justify-between">
@@ -615,7 +615,7 @@ function OfficeAccordion() {
                         <p className="text-[var(--text-primary)] leading-relaxed" style={{ whiteSpace: 'pre-line' }}>{office.hours}</p>
                       </div>
                       <a href="#" className="inline-block mt-4 text-brand-gold font-body font-bold uppercase tracking-wider hover:translate-x-1 transition-transform">
-                        View on Google Maps â†’
+                        View on Google Maps →
                       </a>
                     </div>
                   </div>
@@ -639,56 +639,56 @@ function CareersPage({ onNav, lang = 'en' }) {
 
   const benefits = [
     {
-      title: isZh ? 'ä¸“ä¸šæˆé•¿' : (isAr ? 'Ø§Ù„ØªØ·ÙˆÙŠØ± Ø§Ù„Ù…Ù‡Ù†ÙŠ' : 'Professional Development'),
-      desc: isZh ? 'æä¾›å¹´åº¦åŸ¹è®­é¢„ç®—ï¼Œå‚åŠ è¡Œä¸šé¢†å…ˆæ³•åŠ¡ä¼šè®®ï¼Œä»¥åŠèµ„æ·±åˆä¼™äººæä¾›çš„ç»“æž„åŒ–å¯¼å¸ˆæŒ‡å¯¼è®¡åˆ’ã€‚' : (isAr ? 'Ù…ÙŠØ²Ø§Ù†ÙŠØ© ØªØ¯Ø±ÙŠØ¨ Ø³Ù†ÙˆÙŠØ©ØŒ ÙˆØ­Ø¶ÙˆØ± Ø§Ù„Ù…Ø¤ØªÙ…Ø±Ø§Øª Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ø§Ù„Ø±Ø§Ø¦Ø¯Ø©ØŒ ÙˆØ¨Ø±Ù†Ø§Ù…Ø¬ Ø¥Ø±Ø´Ø§Ø¯ ÙˆØªÙˆØ¬ÙŠÙ‡ Ù…Ù†Ø¸Ù… Ù…Ù† Ù‚Ø¨Ù„ Ø§Ù„Ø´Ø±ÙƒØ§Ø¡ Ø§Ù„ÙƒØ¨Ø§Ø±.' : 'Annual training budget, access to leading legal conferences, and a structured mentorship programme from senior partners.')
+      title: isZh ? '专业成长' : (isAr ? 'التطوير المهني' : 'Professional Development'),
+      desc: isZh ? '提供年度培训预算，参加行业领先法务会议，以及资深合伙人提供的结构化导师指导计划。' : (isAr ? 'ميزانية تدريب سنوية، وحضور المؤتمرات القانونية الرائدة، وبرنامج إرشاد وتوجيه منظم من قبل الشركاء الكبار.' : 'Annual training budget, access to leading legal conferences, and a structured mentorship programme from senior partners.')
     },
     {
-      title: isZh ? 'ç«žäº‰åŠ›çš„è–ªé…¬ç¦åˆ©' : (isAr ? 'Ø±ÙˆØ§ØªØ¨ ÙˆÙ…Ø²Ø§ÙŠØ§ ØªÙ†Ø§ÙØ³ÙŠØ©' : 'Competitive Compensation'),
-      desc: isZh ? 'æä¾›è¡Œä¸šé¢†å…ˆ the è–ªé…¬æ°´å¹³ã€ç»©æ•ˆå¥–é‡‘ä»¥åŠä¸ºæ‚¨å’Œæ‚¨çš„å®¶åº­å®šåˆ¶çš„å…¨æ–¹ä½å¥åº·ç¦åˆ©ã€‚' : (isAr ? 'Ø±ÙˆØ§ØªØ¨ Ø±Ø§Ø¦Ø¯Ø© ÙÙŠ Ø§Ù„Ø³ÙˆÙ‚ØŒ ÙˆÙ…ÙƒØ§ÙØ¢Øª Ø£Ø¯Ø§Ø¡ØŒ ÙˆÙ…Ø²Ø§ÙŠØ§ ØµØ­ÙŠØ© Ø´Ø§Ù…Ù„Ø© Ù„Ùƒ ÙˆÙ„Ø¹Ø§Ø¦Ù„ØªÙƒ.' : 'Market-leading salaries, performance bonuses, and comprehensive health and wellness benefits for you and your family.')
+      title: isZh ? '竞争力的薪酬福利' : (isAr ? 'رواتب ومزايا تنافسية' : 'Competitive Compensation'),
+      desc: isZh ? '提供行业领先 the 薪酬水平、绩效奖金以及为您和您的家庭定制的全方位健康福利。' : (isAr ? 'رواتب رائدة في السوق، ومكافآت أداء، ومزايا صحية شاملة لك ولعائلتك.' : 'Market-leading salaries, performance bonuses, and comprehensive health and wellness benefits for you and your family.')
     },
     {
-      title: isZh ? 'å…¨çƒè§†é‡Žä¸Žèˆžå°' : (isAr ? 'Ø§Ù„Ø¹Ù…Ù„ Ø¹Ù„Ù‰ Ø§Ù„Ø³Ø§Ø­Ø© Ø§Ù„Ø¹Ø§Ù„Ù…ÙŠØ©' : 'Global Exposure'),
-      desc: isZh ? 'ä¸Žå›½é™…é¡¶å°–å¾‹æ‰€å’Œå…¨çƒå®¢æˆ·å¹¶è‚©åä½œï¼Œå‚ä¸Žå„ç±»è·¨å¢ƒäº¤æ˜“å’Œè·¨å¸æ³•ç®¡è¾–åŒºçš„é‡è¦æ³•åŠ¡ã€‚' : (isAr ? 'Ø§Ù„Ø¹Ù…Ù„ Ø¹Ù„Ù‰ ØµÙÙ‚Ø§Øª Ø¹Ø§Ø¨Ø±Ø© Ù„Ù„Ø­Ø¯ÙˆØ¯ ÙˆÙ‚Ø¶Ø§ÙŠØ§ Ù…ØªØ¹Ø¯Ø¯Ø© Ø§Ù„Ø§Ø®ØªØµØ§ØµØ§Øª Ø§Ù„Ù‚Ø¶Ø§Ø¦ÙŠØ© Ø¬Ù†Ø¨Ø§Ù‹ Ø¥Ù„Ù‰ Ø¬Ù†Ø¨ Ù…Ø¹ ÙƒØ¨Ø±Ù‰ Ø§Ù„Ø´Ø±ÙƒØ§Øª ÙˆØ§Ù„Ø¹Ù…Ù„Ø§Ø¡ Ø§Ù„Ø¯ÙˆÙ„ÙŠÙŠÙ†.' : 'Work on cross-border transactions and multi-jurisdictional matters alongside leading international firms and clients.')
+      title: isZh ? '全球视野与舞台' : (isAr ? 'العمل على الساحة العالمية' : 'Global Exposure'),
+      desc: isZh ? '与国际顶尖律所和全球客户并肩协作，参与各类跨境交易和跨司法管辖区的重要法务。' : (isAr ? 'العمل على صفقات عابرة للحدود وقضايا متعددة الاختصاصات القضائية جنباً إلى جنب مع كبرى الشركات والعملاء الدوليين.' : 'Work on cross-border transactions and multi-jurisdictional matters alongside leading international firms and clients.')
     },
   ];
 
   const testimonials = [
     {
-      quote: isZh ? "åŠ å…¥ Lawgical æ˜¯æˆ‘åšè¿‡çš„æœ€ä½³èŒä¸šå†³å®šã€‚è¿™é‡Œçš„å·¥ä½œè´¨é‡æžå…¶å‡ºè‰²ï¼Œå›¢é˜Ÿå‘è‡ªå†…å¿ƒåœ°æ”¯æŒä½ çš„ä¸ªäººæˆé•¿ã€‚" : (isAr ? "ÙƒØ§Ù† Ø§Ù†Ø¶Ù…Ø§Ù…ÙŠ Ø¥Ù„Ù‰ Ù„ÙˆØ¬ÙŠÙƒØ§Ù„ Ø£ÙØ¶Ù„ Ù‚Ø±Ø§Ø± Ù…Ù‡Ù†ÙŠ Ø§ØªØ®Ø°ØªÙ‡. Ø¬ÙˆØ¯Ø© Ø§Ù„Ø¹Ù…Ù„ Ø§Ø³ØªØ«Ù†Ø§Ø¦ÙŠØ© ÙˆØ§Ù„Ù†Ù‡Ø¬ Ø§Ù„Ø¹Ø§Ù… ÙŠØ³ØªØ«Ù…Ø± Ø­Ù‚Ø§Ù‹ ÙÙŠ Ù†Ù…Ùˆ Ø§Ù„ÙØ±Ø¯." : "Joining Lawgical was the best professional decision I've made. The quality of work is exceptional and the team genuinely invests in your growth."),
-      name: isZh ? "èµ„æ·±åç†å¾‹å¸ˆ" : (isAr ? "Ù…Ø­Ø§Ù…Ù Ù…Ø´Ø§Ø±Ùƒ Ø£ÙˆÙ„" : "Senior Associate"),
-      dept: isZh ? "å…¬å¸æ³•ä¸Žå¹¶è´­é‡ç»„éƒ¨" : (isAr ? "ÙØ±ÙŠÙ‚ Ø§Ù„Ø´Ø±ÙƒØ§Øª ÙˆØ§Ù„Ø¯Ù…Ø¬ ÙˆØ§Ù„Ø§Ø³ØªØ­ÙˆØ§Ø°" : "Corporate & M&A Team")
+      quote: isZh ? "加入 Lawgical 是我做过的最佳职业决定。这里的工作质量极其出色，团队发自内心地支持你的个人成长。" : (isAr ? "كان انضمامي إلى لوجيكال أفضل قرار مهني اتخذته. جودة العمل استثنائية والنهج العام يستثمر حقاً في نمو الفرد." : "Joining Lawgical was the best professional decision I've made. The quality of work is exceptional and the team genuinely invests in your growth."),
+      name: isZh ? "资深协理律师" : (isAr ? "محامٍ مشارك أول" : "Senior Associate"),
+      dept: isZh ? "公司法与并购重组部" : (isAr ? "فريق الشركات والدمج والاستحواذ" : "Corporate & M&A Team")
     },
     {
-      quote: isZh ? "è®© Lawgical è„±é¢–è€Œå‡ºçš„æ˜¯ä¼ä¸šæ–‡åŒ–ã€‚ä»Žå…¥èŒç¬¬ä¸€å¤©èµ·ï¼Œä½ å°±è¢«å……åˆ†ä¿¡ä»»å¹¶èµ‹äºˆçœŸæ­£çš„ä¸šåŠ¡è´£ä»» â€”â€” è€Œéžä»…æ˜¯è¡Œæ”¿äº‹åŠ¡ã€‚" : (isAr ? "Ù…Ø§ ÙŠÙ…ÙŠØ² Ù„ÙˆØ¬ÙŠÙƒØ§Ù„ Ù‡Ùˆ Ø§Ù„Ø«Ù‚Ø§ÙØ© ÙˆØ§Ù„Ø¨ÙŠØ¦Ø© Ø§Ù„Ø¹Ø§Ù…Ø©. ØªØ­Ø¸Ù‰ Ø¨Ø§Ù„Ø«Ù‚Ø© ÙˆØ§Ù„Ù…Ø³Ø¤ÙˆÙ„ÙŠØ© Ø§Ù„ÙƒØ§Ù…Ù„Ø© Ù…Ù†Ø° Ø§Ù„ÙŠÙˆÙ… Ø§Ù„Ø£ÙˆÙ„ â€” ÙˆÙ„ÙŠØ³ Ù…Ø¬Ø±Ø¯ Ø§Ù„Ù…Ù‡Ø§Ù… Ø§Ù„Ø¥Ø¯Ø§Ø±ÙŠØ©." : "What sets Lawgical apart is the culture. You're trusted from day one and given real responsibility â€” not just administrative tasks."),
-      name: isZh ? "åç†å¾‹å¸ˆ" : (isAr ? "Ù…Ø­Ø§Ù…Ù Ù…Ø´Ø§Ø±Ùƒ" : "Associate"),
-      dept: isZh ? "å•†ä¸šè¯‰è®¼éƒ¨" : (isAr ? "ÙØ±ÙŠÙ‚ Ø§Ù„ØªÙ‚Ø§Ø¶ÙŠ Ø§Ù„ØªØ¬Ø§Ø±ÙŠ" : "Commercial Litigation Team")
+      quote: isZh ? "让 Lawgical 脱颖而出的是企业文化。从入职第一天起，你就被充分信任并赋予真正的业务责任 —— 而非仅是行政事务。" : (isAr ? "ما يميز لوجيكال هو الثقافة والبيئة العامة. تحظى بالثقة والمسؤولية الكاملة منذ اليوم الأول — وليس مجرد المهام الإدارية." : "What sets Lawgical apart is the culture. You're trusted from day one and given real responsibility — not just administrative tasks."),
+      name: isZh ? "协理律师" : (isAr ? "محامٍ مشارك" : "Associate"),
+      dept: isZh ? "商业诉讼部" : (isAr ? "فريق التقاضي التجاري" : "Commercial Litigation Team")
     },
   ];
 
   const openings = [
     { 
       id: 1, 
-      title: isZh ? 'å…¬å¸æ³•äº‹åŠ¡åç†å¾‹å¸ˆ' : (isAr ? 'Ù…Ø­Ø§Ù…Ù Ù…Ø´Ø§Ø±Ùƒ - Ù‚Ø§Ù†ÙˆÙ† Ø§Ù„Ø´Ø±ÙƒØ§Øª' : 'Corporate Associate'), 
-      level: isZh ? '2-5å¹´ PQE æ‰§ä¸šç»éªŒ' : (isAr ? '2-5 Ø³Ù†ÙˆØ§Øª Ø®Ø¨Ø±Ø© Ø¨Ø¹Ø¯ Ø§Ù„ØªØ£Ù‡ÙŠÙ„' : '2â€“5 Years PQE'), 
-      dept: isZh ? 'å…¬å¸ä¸Žå•†ä¸šæ³•' : (isAr ? 'Ø§Ù„Ø´Ø±ÙƒØ§Øª ÙˆØ§Ù„ØªØ¬Ø§Ø±Ø©' : 'Corporate & Commercial'), 
-      location: isZh ? 'è¿ªæ‹œ' : (isAr ? 'Ø¯Ø¨ÙŠ' : 'Dubai'), 
-      type: isZh ? 'å…¨èŒ' : (isAr ? 'Ø¯ÙˆØ§Ù… ÙƒØ§Ù…Ù„' : 'Full-time') 
+      title: isZh ? '公司法事务协理律师' : (isAr ? 'محامٍ مشارك - قانون الشركات' : 'Corporate Associate'), 
+      level: isZh ? '2-5年 PQE 执业经验' : (isAr ? '2-5 سنوات خبرة بعد التأهيل' : '2–5 Years PQE'), 
+      dept: isZh ? '公司与商业法' : (isAr ? 'الشركات والتجارة' : 'Corporate & Commercial'), 
+      location: isZh ? '迪拜' : (isAr ? 'دبي' : 'Dubai'), 
+      type: isZh ? '全职' : (isAr ? 'دوام كامل' : 'Full-time') 
     },
     { 
       id: 2, 
-      title: isZh ? 'è¯‰è®¼å¾‹å¸ˆåŠ©ç† / è¾…åŠ©æ³•åŠ¡' : (isAr ? 'Ù…Ø³Ø§Ø¹Ø¯ Ù‚Ø§Ù†ÙˆÙ†ÙŠ - ØªÙ‚Ø§Ø¶ÙŠ ØªØ¬Ø§Ø±ÙŠ' : 'Litigation Paralegal'), 
-      level: isZh ? '1-3å¹´ ç›¸å…³æ³•åŠ¡å·¥ä½œç»éªŒ' : (isAr ? '1-3 Ø³Ù†ÙˆØ§Øª Ø®Ø¨Ø±Ø©' : '1â€“3 Years Experience'), 
-      dept: isZh ? 'å•†ä¸šè¯‰è®¼äº‰è®®' : (isAr ? 'Ø§Ù„ØªÙ‚Ø§Ø¶ÙŠ Ø§Ù„ØªØ¬Ø§Ø±ÙŠ' : 'Commercial Litigation'), 
-      location: isZh ? 'è¿ªæ‹œ' : (isAr ? 'Ø¯Ø¨ÙŠ' : 'Dubai'), 
-      type: isZh ? 'å…¨èŒ' : (isAr ? 'Ø¯ÙˆØ§Ù… ÙƒØ§Ù…Ù„' : 'Full-time') 
+      title: isZh ? '诉讼律师助理 / 辅助法务' : (isAr ? 'مساعد قانوني - تقاضي تجاري' : 'Litigation Paralegal'), 
+      level: isZh ? '1-3年 相关法务工作经验' : (isAr ? '1-3 سنوات خبرة' : '1–3 Years Experience'), 
+      dept: isZh ? '商业诉讼争议' : (isAr ? 'التقاضي التجاري' : 'Commercial Litigation'), 
+      location: isZh ? '迪拜' : (isAr ? 'دبي' : 'Dubai'), 
+      type: isZh ? '全职' : (isAr ? 'دوام كامل' : 'Full-time') 
     },
     { 
       id: 3, 
-      title: isZh ? 'å¹¶è´­äº‹åŠ¡èµ„æ·±åç†å¾‹å¸ˆ' : (isAr ? 'Ù…Ø­Ø§Ù…Ù Ù…Ø´Ø§Ø±Ùƒ Ø£ÙˆÙ„ - Ø§Ù„Ø¯Ù…Ø¬ ÙˆØ§Ù„Ø§Ø³ØªØ­ÙˆØ§Ø°' : 'Senior Associate, M&A'), 
-      level: isZh ? '5å¹´ä»¥ä¸Š PQE æ‰§ä¸šç»éªŒ' : (isAr ? '5+ Ø³Ù†ÙˆØ§Øª Ø®Ø¨Ø±Ø© Ø¨Ø¹Ø¯ Ø§Ù„ØªØ£Ù‡ÙŠÙ„' : '5+ Years PQE'), 
-      dept: isZh ? 'å¹¶è´­é‡ç»„ä¸Žäº¤æ˜“' : (isAr ? 'Ø§Ù„Ø¯Ù…Ø¬ ÙˆØ§Ù„Ø§Ø³ØªØ­ÙˆØ§Ø°' : 'Mergers & Acquisitions'), 
-      location: isZh ? 'è¿ªæ‹œ' : (isAr ? 'Ø¯Ø¨ÙŠ' : 'Dubai'), 
-      type: isZh ? 'å…¨èŒ' : (isAr ? 'Ø¯ÙˆØ§Ù… ÙƒØ§Ù…Ù„' : 'Full-time') 
+      title: isZh ? '并购事务资深协理律师' : (isAr ? 'محامٍ مشارك أول - الدمج والاستحواذ' : 'Senior Associate, M&A'), 
+      level: isZh ? '5年以上 PQE 执业经验' : (isAr ? '5+ سنوات خبرة بعد التأهيل' : '5+ Years PQE'), 
+      dept: isZh ? '并购重组与交易' : (isAr ? 'الدمج والاستحواذ' : 'Mergers & Acquisitions'), 
+      location: isZh ? '迪拜' : (isAr ? 'دبي' : 'Dubai'), 
+      type: isZh ? '全职' : (isAr ? 'دوام كامل' : 'Full-time') 
     },
   ];
 
@@ -708,32 +708,32 @@ function CareersPage({ onNav, lang = 'en' }) {
       speculativeBtn: 'Send a Speculative CV'
     },
     ar: {
-      eyebrow: 'Ø§Ù†Ø¶Ù… Ø¥Ù„Ù‰ ÙØ±ÙŠÙ‚Ù†Ø§',
-      title: 'Ø§Ø¨Ù†Ù Ù…Ø³ÙŠØ±ØªÙƒ Ø§Ù„Ù…Ù‡Ù†ÙŠØ© ÙÙŠ Ù„ÙˆØ¬ÙŠÙƒØ§Ù„',
-      desc: 'Ù†Ø­Ù† Ù†Ø¨Ø­Ø« Ø¯Ø§Ø¦Ù…Ø§Ù‹ Ø¹Ù† Ø§Ù„Ù…Ø­Ø§Ù…ÙŠÙ† Ø§Ù„Ù…ÙˆÙ‡ÙˆØ¨ÙŠÙ† ÙˆØ§Ù„Ø´ØºÙˆÙÙŠÙ† ÙˆØ§Ù„Ù…Ù‡Ù†ÙŠÙŠÙ† Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠÙŠÙ† Ø§Ù„Ø°ÙŠÙ† ÙŠØ´Ø§Ø±ÙƒÙˆÙ†Ù†Ø§ Ø§Ù„ØªØ²Ø§Ù…Ù†Ø§ Ø¨Ø§Ù„ØªÙ…ÙŠØ².',
-      lifeEyebrow: 'Ø§Ù„Ø­ÙŠØ§Ø© ÙÙŠ Ù„ÙˆØ¬ÙŠÙƒØ§Ù„',
-      lifeTitle: 'Ù„Ù…Ø§Ø°Ø§ ØªØ¹Ù…Ù„ Ù…Ø¹Ù†Ø§ØŸ',
-      peopleEyebrow: 'Ù…Ø§Ø°Ø§ ÙŠÙ‚ÙˆÙ„ Ù…ÙˆØ¸ÙÙˆÙ†Ø§ØŸ',
-      peopleTitle: 'Ø£ØµÙˆØ§Øª Ù…Ù† Ø§Ù„ÙØ±ÙŠÙ‚',
-      openEyebrow: 'Ø§Ù„ÙØ±Øµ Ø§Ù„Ù…ØªØ§Ø­Ø©',
-      openTitle: 'Ø§Ù„ÙˆØ¸Ø§Ø¦Ù Ø§Ù„Ø´Ø§ØºØ±Ø© Ø§Ù„Ø­Ø§Ù„ÙŠØ©',
-      applyBtn: 'Ù‚Ø¯Ù… Ø§Ù„Ø¢Ù†',
-      speculativeText: 'Ø£Ù„Ø§ ØªØ±Ù‰ Ø¯ÙˆØ±Ø§Ù‹ Ù…Ù†Ø§Ø³Ø¨Ø§Ù‹ Ù„ÙƒØŸ Ù†Ø­Ù† Ù…Ù‡ØªÙ…ÙˆÙ† Ø¯Ø§Ø¦Ù…Ø§Ù‹ Ø¨Ø§Ù„Ù…ÙˆØ§Ù‡Ø¨ Ø§Ù„Ø§Ø³ØªØ«Ù†Ø§Ø¦ÙŠØ©.',
-      speculativeBtn: 'Ø£Ø±Ø³Ù„ Ø³ÙŠØ±ØªÙƒ Ø§Ù„Ø°Ø§ØªÙŠØ© Ø§Ù„Ø¹Ø§Ù…Ø©'
+      eyebrow: 'انضم إلى فريقنا',
+      title: 'ابنِ مسيرتك المهنية في لوجيكال',
+      desc: 'نحن نبحث دائماً عن المحامين الموهوبين والشغوفين والمهنيين القانونيين الذين يشاركوننا التزامنا بالتميز.',
+      lifeEyebrow: 'الحياة في لوجيكال',
+      lifeTitle: 'لماذا تعمل معنا؟',
+      peopleEyebrow: 'ماذا يقول موظفونا؟',
+      peopleTitle: 'أصوات من الفريق',
+      openEyebrow: 'الفرص المتاحة',
+      openTitle: 'الوظائف الشاغرة الحالية',
+      applyBtn: 'قدم الآن',
+      speculativeText: 'ألا ترى دوراً مناسباً لك؟ نحن مهتمون دائماً بالمواهب الاستثنائية.',
+      speculativeBtn: 'أرسل سيرتك الذاتية العامة'
     },
     zh: {
-      eyebrow: 'åŠ å…¥æˆ‘ä»¬',
-      title: 'åœ¨ Lawgical å¼€å¯æ‚¨çš„èŒä¸šç”Ÿæ¶¯',
-      desc: 'æˆ‘ä»¬å§‹ç»ˆåœ¨å¯»æ‰¾æ‰åŽæ¨ªæº¢ã€å……æ»¡å¹²åŠ²ã€ä¸Žæˆ‘ä»¬å…±åŒè¿½æ±‚å“è¶Šçš„å¾‹å¸ˆåŠæ³•åŠ¡ä¸“ä¸šç²¾è‹±ã€‚',
-      lifeEyebrow: 'åœ¨ Lawgical çš„å·¥ä½œä¸Žç”Ÿæ´»',
-      lifeTitle: 'ä¸ºä»€ä¹ˆé€‰æ‹©æˆ‘ä»¬',
-      peopleEyebrow: 'å›¢é˜Ÿå¿ƒå£°',
-      peopleTitle: 'æ¥è‡ªå†…éƒ¨å‘˜å·¥çš„å£°éŸ³',
-      openEyebrow: 'èŒä½ç©ºç¼º',
-      openTitle: 'å½“å‰æ‹›è˜å²—ä½',
-      applyBtn: 'ç«‹å³ç”³è¯·',
-      speculativeText: 'æ²¡æœ‰æ‰¾åˆ°å®Œå…¨åŒ¹é…çš„èŒä½ï¼Ÿæˆ‘ä»¬å§‹ç»ˆå¯¹å“è¶Šçš„äººæ‰æ•žå¼€å¤§é—¨ã€‚',
-      speculativeBtn: 'å‘é€è‡ªèç®€åŽ†'
+      eyebrow: '加入我们',
+      title: '在 Lawgical 开启您的职业生涯',
+      desc: '我们始终在寻找才华横溢、充满干劲、与我们共同追求卓越的律师及法务专业精英。',
+      lifeEyebrow: '在 Lawgical 的工作与生活',
+      lifeTitle: '为什么选择我们',
+      peopleEyebrow: '团队心声',
+      peopleTitle: '来自内部员工的声音',
+      openEyebrow: '职位空缺',
+      openTitle: '当前招聘岗位',
+      applyBtn: '立即申请',
+      speculativeText: '没有找到完全匹配的职位？我们始终对卓越的人才敞开大门。',
+      speculativeBtn: '发送自荐简历'
     }
   }[lang] || {};
 
@@ -811,8 +811,8 @@ function CareersPage({ onNav, lang = 'en' }) {
                   <div className="font-heading text-lg font-bold text-[var(--text-primary)] mb-2">{j.title}</div>
                   <div className="flex flex-wrap gap-4 items-center text-xs text-[var(--text-secondary)]">
                     <span className="bg-brand-gold/15 text-brand-gold px-2.5 py-0.5 rounded font-semibold">{j.dept}</span>
-                    <span>ðŸ“ {j.location}</span>
-                    <span>â± {j.type}</span>
+                    <span>📍 {j.location}</span>
+                    <span>⏱ {j.type}</span>
                     <span>{j.level}</span>
                   </div>
                 </div>
@@ -867,77 +867,77 @@ function ContactPage({ lang = 'en' }) {
       labelEmailShort: 'Email',
       labelHours: 'Office Hours',
       dubaiAddressVal: 'Unit 1602, Al Moosa Tower 2,\nSheikh Zayed Road, Dubai, UAE',
-      dubaiHoursVal: 'Mon â€“ Fri: 9:00 AM â€“ 6:00 PM\nSat: 9:00 AM â€“ 1:00 PM',
+      dubaiHoursVal: 'Mon – Fri: 9:00 AM – 6:00 PM\nSat: 9:00 AM – 1:00 PM',
       presenceEyebrow: 'OUR REGIONAL PRESENCE',
       presenceTitle: 'GCC Office Network',
       dubaiMapTitle: 'Dubai Office Map'
     },
     ar: {
-      eyebrow: 'ØªÙˆØ§ØµÙ„ Ù…Ø¹Ù†Ø§',
-      title: 'Ø§ØªØµÙ„ Ø¨ÙØ±ÙŠÙ‚Ù†Ø§',
-      desc: 'ØªÙˆØ§ØµÙ„ Ù…Ø¹Ù†Ø§ Ù„Ù…Ù†Ø§Ù‚Ø´Ø© Ø§Ø­ØªÙŠØ§Ø¬Ø§ØªÙƒ Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ©. ÙŠØ³ØªØ¬ÙŠØ¨ ÙØ±ÙŠÙ‚Ù†Ø§ Ø¹Ø§Ø¯Ø©Ù‹ Ø®Ù„Ø§Ù„ ÙŠÙˆÙ… Ø¹Ù…Ù„ ÙˆØ§Ø­Ø¯.',
-      formHeader: 'Ø§Ø­Ø¬Ø² Ø§Ø³ØªØ´Ø§Ø±Ø©',
-      formDesc: 'Ø§Ù…Ù„Ø£ Ø§Ù„Ù†Ù…ÙˆØ°Ø¬ ÙˆØ³ÙŠØªÙˆØ§ØµÙ„ Ù…Ø¹Ùƒ Ø£Ø­Ø¯ Ø£Ø¹Ø¶Ø§Ø¡ ÙØ±ÙŠÙ‚Ù†Ø§ Ù‚Ø±ÙŠØ¨Ù‹Ø§.',
-      successHeader: 'ØªÙ… Ø§Ø³ØªÙ„Ø§Ù… Ø§Ù„Ø±Ø³Ø§Ù„Ø©',
-      successDesc: 'Ø´ÙƒØ±Ù‹Ø§ Ù„Ùƒ. Ø³Ù†ØªÙˆØ§ØµÙ„ Ù…Ø¹Ùƒ Ø®Ù„Ø§Ù„ ÙŠÙˆÙ… Ø¹Ù…Ù„ ÙˆØ§Ø­Ø¯.',
-      labelName: 'Ø§Ù„Ø§Ø³Ù… Ø§Ù„ÙƒØ§Ù…Ù„ *',
-      placeholderName: 'Ø§Ø³Ù…Ùƒ Ø§Ù„ÙƒØ§Ù…Ù„',
-      labelEmail: 'Ø§Ù„Ø¨Ø±ÙŠØ¯ Ø§Ù„Ø¥Ù„ÙƒØªØ±ÙˆÙ†ÙŠ *',
-      labelPhone: 'Ø±Ù‚Ù… Ø§Ù„Ù‡Ø§ØªÙ',
-      labelPractice: 'Ù…Ø¬Ø§Ù„ Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†',
-      labelMessage: 'Ø±Ø³Ø§Ù„ØªÙƒ *',
-      placeholderMessage: 'ÙŠØ±Ø¬Ù‰ ÙˆØµÙ Ù…Ø³Ø£Ù„ØªÙƒ Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ø¨Ø¥ÙŠØ¬Ø§Ø²...',
-      submitBtn: 'Ø¥Ø±Ø³Ø§Ù„ Ø§Ù„Ø±Ø³Ø§Ù„Ø©',
-      disclaimer: 'Ø¨Ø§Ù„Ø¥Ø±Ø³Ø§Ù„ØŒ ÙØ¥Ù†Ùƒ ØªÙˆØ§ÙÙ‚ Ø¹Ù„Ù‰ Ø³ÙŠØ§Ø³Ø© Ø§Ù„Ø®ØµÙˆØµÙŠØ© Ø§Ù„Ø®Ø§ØµØ© Ø¨Ù†Ø§. ÙŠØªÙ… Ø§Ù„ØªØ¹Ø§Ù…Ù„ Ù…Ø¹ Ø¬Ù…ÙŠØ¹ Ø§Ù„Ù…Ø¹Ù„ÙˆÙ…Ø§Øª Ø¨Ø³Ø±ÙŠØ© ØªØ§Ù…Ø©.',
-      officeHeader: 'Ù…ÙƒØªØ¨ Ø¯Ø¨ÙŠ',
-      labelAddress: 'Ø§Ù„Ø¹Ù†ÙˆØ§Ù†',
-      labelPhoneShort: 'Ø§Ù„Ù‡Ø§ØªÙ',
-      labelEmailShort: 'Ø§Ù„Ø¨Ø±ÙŠØ¯ Ø§Ù„Ø¥Ù„ÙƒØªØ±ÙˆÙ†ÙŠ',
-      labelHours: 'Ø³Ø§Ø¹Ø§Øª Ø§Ù„Ø¹Ù…Ù„',
-      dubaiAddressVal: 'ÙˆØ­Ø¯Ø© 1602ØŒ Ø¨Ø±Ø¬ Ø§Ù„Ù…ÙˆØ³Ù‰ 2ØŒ\nØ´Ø§Ø±Ø¹ Ø§Ù„Ø´ÙŠØ® Ø²Ø§ÙŠØ¯ØŒ Ø¯Ø¨ÙŠØŒ Ø§Ù„Ø¥Ù…Ø§Ø±Ø§Øª',
-      dubaiHoursVal: 'Ø§Ù„Ø¥Ø«Ù†ÙŠÙ† â€“ Ø§Ù„Ø¬Ù…Ø¹Ø©: 9:00 Øµ â€“ 6:00 Ù…\nØ§Ù„Ø³Ø¨Øª: 9:00 Øµ â€“ 1:00 Ù…',
-      presenceEyebrow: 'ØªÙˆØ§Ø¬Ø¯Ù†Ø§ Ø§Ù„Ø¥Ù‚Ù„ÙŠÙ…ÙŠ',
-      presenceTitle: 'Ø´Ø¨ÙƒØ© Ù…ÙƒØ§ØªØ¨Ù†Ø§ ÙÙŠ Ø¯ÙˆÙ„ Ø§Ù„Ø®Ù„ÙŠØ¬',
-      dubaiMapTitle: 'Ø®Ø±ÙŠØ·Ø© Ù…ÙƒØªØ¨ Ø¯Ø¨ÙŠ'
+      eyebrow: 'تواصل معنا',
+      title: 'اتصل بفريقنا',
+      desc: 'تواصل معنا لمناقشة احتياجاتك القانونية. يستجيب فريقنا عادةً خلال يوم عمل واحد.',
+      formHeader: 'احجز استشارة',
+      formDesc: 'املأ النموذج وسيتواصل معك أحد أعضاء فريقنا قريبًا.',
+      successHeader: 'تم استلام الرسالة',
+      successDesc: 'شكرًا لك. سنتواصل معك خلال يوم عمل واحد.',
+      labelName: 'الاسم الكامل *',
+      placeholderName: 'اسمك الكامل',
+      labelEmail: 'البريد الإلكتروني *',
+      labelPhone: 'رقم الهاتف',
+      labelPractice: 'مجال القانون',
+      labelMessage: 'رسالتك *',
+      placeholderMessage: 'يرجى وصف مسألتك القانونية بإيجاز...',
+      submitBtn: 'إرسال الرسالة',
+      disclaimer: 'بالإرسال، فإنك توافق على سياسة الخصوصية الخاصة بنا. يتم التعامل مع جميع المعلومات بسرية تامة.',
+      officeHeader: 'مكتب دبي',
+      labelAddress: 'العنوان',
+      labelPhoneShort: 'الهاتف',
+      labelEmailShort: 'البريد الإلكتروني',
+      labelHours: 'ساعات العمل',
+      dubaiAddressVal: 'وحدة 1602، برج الموسى 2،\nشارع الشيخ زايد، دبي، الإمارات',
+      dubaiHoursVal: 'الإثنين – الجمعة: 9:00 ص – 6:00 م\nالسبت: 9:00 ص – 1:00 م',
+      presenceEyebrow: 'تواجدنا الإقليمي',
+      presenceTitle: 'شبكة مكاتبنا في دول الخليج',
+      dubaiMapTitle: 'خريطة مكتب دبي'
     },
     zh: {
-      eyebrow: 'å–å¾—è”ç³»',
-      title: 'è”ç³»æˆ‘ä»¬çš„å›¢é˜Ÿ',
-      desc: 'æ¬¢è¿Žä¸Žæˆ‘ä»¬è”ç³»ä»¥è®¨è®ºæ‚¨çš„æ³•å¾‹éœ€æ±‚ã€‚æˆ‘ä»¬çš„å›¢é˜Ÿé€šå¸¸ä¼šåœ¨ä¸€ä¸ªå·¥ä½œæ—¥å†…å›žå¤ã€‚',
-      formHeader: 'é¢„çº¦å’¨è¯¢',
-      formDesc: 'è¯·å¡«å†™ä»¥ä¸‹è¡¨æ ¼ï¼Œæˆ‘ä»¬çš„å›¢é˜Ÿæˆå‘˜å°†å°½å¿«ä¸Žæ‚¨è”ç³»ã€‚',
-      successHeader: 'æ‚¨çš„æ¶ˆæ¯å·²æ”¶åˆ°',
-      successDesc: 'æ„Ÿè°¢æ‚¨çš„æ¥ä¿¡ã€‚æˆ‘ä»¬å°†åœ¨ä¸€ä¸ªå·¥ä½œæ—¥å†…ä¸Žæ‚¨è”ç³»ã€‚',
-      labelName: 'å®Œæ•´å§“å *',
-      placeholderName: 'æ‚¨çš„å§“å',
-      labelEmail: 'ç”µå­é‚®ç®± *',
-      labelPhone: 'ç”µè¯å·ç ',
-      labelPractice: 'ä¸šåŠ¡é¢†åŸŸ',
-      labelMessage: 'æ‚¨çš„ç•™è¨€ *',
-      placeholderMessage: 'è¯·ç®€è¦æè¿°æ‚¨çš„æ³•å¾‹è¯‰æ±‚...',
-      submitBtn: 'å‘é€ç•™è¨€',
-      disclaimer: 'æäº¤æ­¤è¡¨å•å³è¡¨ç¤ºæ‚¨åŒæ„æˆ‘ä»¬çš„éšç§æ”¿ç­–ã€‚æ‰€æœ‰ä¿¡æ¯éƒ½å°†ä¸¥æ ¼ä¿å¯†ã€‚',
-      officeHeader: 'è¿ªæ‹œæ€»éƒ¨åŠžå…¬å®¤',
-      labelAddress: 'åŠžå…¬åœ°å€',
-      labelPhoneShort: 'è”ç³»ç”µè¯',
-      labelEmailShort: 'ç”µå­é‚®ä»¶',
-      labelHours: 'å·¥ä½œæ—¶é—´',
-      dubaiAddressVal: 'é˜¿è”é…‹è¿ªæ‹œè°¢èµ«æ‰Žè€¶å¾·è·¯é˜¿å°”ç©†è¨2å·å¤§åŽ¦1602å®¤',
-      dubaiHoursVal: 'å‘¨ä¸€è‡³å‘¨äº”: 9:00 AM â€“ 6:00 PM\nå‘¨å…­: 9:00 AM â€“ 1:00 PM',
-      presenceEyebrow: 'æˆ‘ä»¬çš„åŒºåŸŸç‰ˆå›¾',
-      presenceTitle: 'æµ·åˆä¼šï¼ˆGCCï¼‰åŠžå…¬å®¤ç½‘ç»œ',
-      dubaiMapTitle: 'è¿ªæ‹œæ€»éƒ¨åŠžå…¬å®¤åœ°å›¾'
+      eyebrow: '取得联系',
+      title: '联系我们的团队',
+      desc: '欢迎与我们联系以讨论您的法律需求。我们的团队通常会在一个工作日内回复。',
+      formHeader: '预约咨询',
+      formDesc: '请填写以下表格，我们的团队成员将尽快与您联系。',
+      successHeader: '您的消息已收到',
+      successDesc: '感谢您的来信。我们将在一个工作日内与您联系。',
+      labelName: '完整姓名 *',
+      placeholderName: '您的姓名',
+      labelEmail: '电子邮箱 *',
+      labelPhone: '电话号码',
+      labelPractice: '业务领域',
+      labelMessage: '您的留言 *',
+      placeholderMessage: '请简要描述您的法律诉求...',
+      submitBtn: '发送留言',
+      disclaimer: '提交此表单即表示您同意我们的隐私政策。所有信息都将严格保密。',
+      officeHeader: '迪拜总部办公室',
+      labelAddress: '办公地址',
+      labelPhoneShort: '联系电话',
+      labelEmailShort: '电子邮件',
+      labelHours: '工作时间',
+      dubaiAddressVal: '阿联酋迪拜谢赫扎耶德路阿尔穆萨2号大厦1602室',
+      dubaiHoursVal: '周一至周五: 9:00 AM – 6:00 PM\n周六: 9:00 AM – 1:00 PM',
+      presenceEyebrow: '我们的区域版图',
+      presenceTitle: '海合会（GCC）办公室网络',
+      dubaiMapTitle: '迪拜总部办公室地图'
     }
   }[lang] || {};
 
   const practices = isZh ? [
-    'å…¬å¸ä¸Žå•†ä¸šæ³•', 'å¹¶è´­ä¸Žé‡ç»„', 'åŠ³åŠ¨ä¸Žå°±ä¸šæ³•',
-    'å•†ä¸šè¯‰è®¼', 'æˆ¿åœ°äº§ä¸Žè´¢äº§æ³•', 'é“¶è¡Œä¸Žé‡‘èžæ³•',
-    'çŸ¥è¯†äº§æƒä¿æŠ¤', 'å…¶ä»– / ä¸€èˆ¬å’¨è¯¢'
+    '公司与商业法', '并购与重组', '劳动与就业法',
+    '商业诉讼', '房地产与财产法', '银行与金融法',
+    '知识产权保护', '其他 / 一般咨询'
   ] : (isAr ? [
-    'Ù‚Ø§Ù†ÙˆÙ† Ø§Ù„Ø´Ø±ÙƒØ§Øª ÙˆØ§Ù„ØªØ¬Ø§Ø±Ø©', 'Ø§Ù„Ø§Ù†Ø¯Ù…Ø§Ø¬ ÙˆØ§Ù„Ø§Ø³ØªØ­ÙˆØ§Ø°', 'Ù‚Ø§Ù†ÙˆÙ† Ø§Ù„Ø¹Ù…Ù„ ÙˆØ§Ù„ØªÙˆØ¸ÙŠÙ',
-    'Ø§Ù„ØªÙ‚Ø§Ø¶ÙŠ Ø§Ù„ØªØ¬Ø§Ø±ÙŠ', 'Ù‚Ø§Ù†ÙˆÙ† Ø§Ù„Ø¹Ù‚Ø§Ø±Ø§Øª ÙˆØ§Ù„Ù…Ù„ÙƒÙŠØ©', 'Ù‚Ø§Ù†ÙˆÙ† Ø§Ù„Ø¨Ù†ÙˆÙƒ ÙˆØ§Ù„ØªÙ…ÙˆÙŠÙ„',
-    'Ø§Ù„Ù…Ù„ÙƒÙŠØ© Ø§Ù„ÙÙƒØ±ÙŠØ©', 'Ø§Ø³ØªÙØ³Ø§Ø± Ø¢Ø®Ø± / Ø¹Ø§Ù…'
+    'قانون الشركات والتجارة', 'الاندماج والاستحواذ', 'قانون العمل والتوظيف',
+    'التقاضي التجاري', 'قانون العقارات والملكية', 'قانون البنوك والتمويل',
+    'الملكية الفكرية', 'استفسار آخر / عام'
   ] : [
     'Corporate & Commercial Law', 'Mergers & Acquisitions', 'Employment & Labour Law',
     'Commercial Litigation', 'Real Estate & Property Law', 'Banking & Finance Law',
@@ -947,34 +947,34 @@ function ContactPage({ lang = 'en' }) {
   const offices = [
     {
       id: 'dubai',
-      name: isZh ? "è¿ªæ‹œæ€»éƒ¨" : (isAr ? "Ø§Ù„Ù…Ù‚Ø± Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠ ÙÙŠ Ø¯Ø¨ÙŠ" : "Dubai HQ"),
-      city: isZh ? "é˜¿è”é…‹è¿ªæ‹œ" : (isAr ? "Ø¯Ø¨ÙŠØŒ Ø§Ù„Ø¥Ù…Ø§Ø±Ø§Øª" : "Dubai, UAE"),
-      address: isZh ? "é˜¿è”é…‹è¿ªæ‹œè°¢èµ«æ‰Žè€¶å¾·è·¯é˜¿å°”ç©†è¨2å·å¤§åŽ¦1602å®¤" : (isAr ? "Ø¨Ø±Ø¬ Ø§Ù„Ù…ÙˆØ³Ù‰ 2ØŒ Ø´Ø§Ø±Ø¹ Ø§Ù„Ø´ÙŠØ® Ø²Ø§ÙŠØ¯ØŒ Ø¯Ø¨ÙŠØŒ Ø§Ù„Ø¥Ù…Ø§Ø±Ø§Øª" : "Unit 1602, Al Moosa Tower 2, Sheikh Zayed Road, Dubai, UAE"),
+      name: isZh ? "迪拜总部" : (isAr ? "المقر الرئيسي في دبي" : "Dubai HQ"),
+      city: isZh ? "阿联酋迪拜" : (isAr ? "دبي، الإمارات" : "Dubai, UAE"),
+      address: isZh ? "阿联酋迪拜谢赫扎耶德路阿尔穆萨2号大厦1602室" : (isAr ? "برج الموسى 2، شارع الشيخ زايد، دبي، الإمارات" : "Unit 1602, Al Moosa Tower 2, Sheikh Zayed Road, Dubai, UAE"),
       phone: "+971 4 299 6542",
       email: "info@lawgicalgroup.com",
-      hours: isZh ? "å‘¨ä¸€è‡³å‘¨äº”: 9:00 AM â€“ 6:00 PM\nå‘¨å…­: 9:00 AM â€“ 1:00 PM" : (isAr ? "Ø§Ù„Ø¥Ø«Ù†ÙŠÙ† â€“ Ø§Ù„Ø¬Ù…Ø¹Ø©: 9:00 Øµ â€“ 6:00 Ù…\nØ§Ù„Ø³Ø¨Øª: 9:00 Øµ â€“ 1:00 Ù…" : "Mon â€“ Fri: 9:00 AM â€“ 6:00 PM\nSat: 9:00 AM â€“ 1:00 PM"),
+      hours: isZh ? "周一至周五: 9:00 AM – 6:00 PM\n周六: 9:00 AM – 1:00 PM" : (isAr ? "الإثنين – الجمعة: 9:00 ص – 6:00 م\nالسبت: 9:00 ص – 1:00 م" : "Mon – Fri: 9:00 AM – 6:00 PM\nSat: 9:00 AM – 1:00 PM"),
       mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3610.178652392705!2d55.2713788!3d25.2040582!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f43348a6d859d%3A0x8fc2e4c414902095!2sAl%20Moosa%20Tower%202!5e0!3m2!1sen!2sae!4v1700000000000!5m2!1sen!2sae",
       coords: { x: 76, y: 36 }
     },
     {
       id: 'abudhabi',
-      name: isZh ? "é˜¿å¸ƒæ‰Žæ¯”åŠžå…¬å®¤" : (isAr ? "Ù…ÙƒØªØ¨ Ø£Ø¨ÙˆØ¸Ø¨ÙŠ" : "Abu Dhabi Office"),
-      city: isZh ? "é˜¿è”é…‹é˜¿å¸ƒæ‰Žæ¯”" : (isAr ? "Ø£Ø¨ÙˆØ¸Ø¨ÙŠØŒ Ø§Ù„Ø¥Ù…Ø§Ø±Ø§Øª" : "Abu Dhabi, UAE"),
-      address: isZh ? "é˜¿è”é…‹é˜¿å¸ƒæ‰Žæ¯”çŽ›ä¸½äºšå²› ADGM å¹¿åœº Al Sila å¤§åŽ¦ 24 å±‚" : (isAr ? "Ø¨Ø±Ø¬ Ø§Ù„ØµÙÙ„Ø©ØŒ Ø§Ù„Ø·Ø§Ø¨Ù‚ 24ØŒ Ø³Ø§Ø­Ø© Ø³ÙˆÙ‚ Ø£Ø¨ÙˆØ¸Ø¨ÙŠ Ø§Ù„Ø¹Ø§Ù„Ù…ÙŠØŒ Ø¬Ø²ÙŠØ±Ø© Ø§Ù„Ù…Ø§Ø±ÙŠØ©ØŒ Ø£Ø¨ÙˆØ¸Ø¨ÙŠ" : "Al Sila Tower, Level 24, ADGM Square, Al Maryah Island, Abu Dhabi, UAE"),
+      name: isZh ? "阿布扎比办公室" : (isAr ? "مكتب أبوظبي" : "Abu Dhabi Office"),
+      city: isZh ? "阿联酋阿布扎比" : (isAr ? "أبوظبي، الإمارات" : "Abu Dhabi, UAE"),
+      address: isZh ? "阿联酋阿布扎比玛丽亚岛 ADGM 广场 Al Sila 大厦 24 层" : (isAr ? "برج الصِلة، الطابق 24، ساحة سوق أبوظبي العالمي، جزيرة المارية، أبوظبي" : "Al Sila Tower, Level 24, ADGM Square, Al Maryah Island, Abu Dhabi, UAE"),
       phone: "+971 2 444 8292",
       email: "abudhabi@lawgicalgroup.com",
-      hours: isZh ? "å‘¨ä¸€è‡³å‘¨äº”: 9:00 AM â€“ 6:00 PM" : (isAr ? "Ø§Ù„Ø¥Ø«Ù†ÙŠÙ† â€“ Ø§Ù„Ø¬Ù…Ø¹Ø©: 9:00 Øµ â€“ 6:00 Ù…" : "Mon â€“ Fri: 9:00 AM â€“ 6:00 PM"),
+      hours: isZh ? "周一至周五: 9:00 AM – 6:00 PM" : (isAr ? "الإثنين – الجمعة: 9:00 ص – 6:00 م" : "Mon – Fri: 9:00 AM – 6:00 PM"),
       mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3630.9329767851177!2d54.3848777!3d24.5009101!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5e665efb58e6e9%3A0xe54e60156d68b655!2sAl%20Sila%20Tower!5e0!3m2!1sen!2sae!4v1700000000001!5m2!1sen!2sae",
       coords: { x: 69, y: 44 }
     },
     {
       id: 'riyadh',
-      name: isZh ? "åˆ©é›…å¾—åŠžå…¬å®¤" : (isAr ? "Ù…ÙƒØªØ¨ Ø§Ù„Ø±ÙŠØ§Ø¶" : "Riyadh Office"),
-      city: isZh ? "æ²™ç‰¹åˆ©é›…å¾—" : (isAr ? "Ø§Ù„Ø±ÙŠØ§Ø¶ØŒ Ø§Ù„Ø³Ø¹ÙˆØ¯ÙŠØ©" : "Riyadh, KSA"),
-      address: isZh ? "æ²™ç‰¹é˜¿æ‹‰ä¼¯åˆ©é›…å¾—é˜¿åœæœæ‹‰å›½çŽ‹é‡‘èžåŒº (KAFD)" : (isAr ? "Ù…Ø±ÙƒØ² Ø§Ù„Ù…Ù„Ùƒ Ø¹Ø¨Ø¯ Ø§Ù„Ù„Ù‡ Ø§Ù„Ù…Ø§Ù„ÙŠ (ÙƒØ§ÙØ¯)ØŒ Ø§Ù„Ø±ÙŠØ§Ø¶ØŒ Ø§Ù„Ù…Ù…Ù„ÙƒØ© Ø§Ù„Ø¹Ø±Ø¨ÙŠØ© Ø§Ù„Ø³Ø¹ÙˆØ¯ÙŠØ©" : "King Abdullah Financial District (KAFD), Riyadh, Saudi Arabia"),
+      name: isZh ? "利雅得办公室" : (isAr ? "مكتب الرياض" : "Riyadh Office"),
+      city: isZh ? "沙特利雅得" : (isAr ? "الرياض، السعودية" : "Riyadh, KSA"),
+      address: isZh ? "沙特阿拉伯利雅得阿卜杜拉国王金融区 (KAFD)" : (isAr ? "مركز الملك عبد الله المالي (كافد)، الرياض، المملكة العربية السعودية" : "King Abdullah Financial District (KAFD), Riyadh, Saudi Arabia"),
       phone: "+966 11 800 2931",
       email: "riyadh@lawgicalgroup.com",
-      hours: isZh ? "å‘¨æ—¥è‡³å‘¨å››: 9:00 AM â€“ 6:00 PM" : (isAr ? "Ø§Ù„Ø£Ø­Ø¯ â€“ Ø§Ù„Ø®Ù…ÙŠØ³: 9:00 Øµ â€“ 6:00 Ù…" : "Sun â€“ Thu: 9:00 AM â€“ 6:00 PM"),
+      hours: isZh ? "周日至周四: 9:00 AM – 6:00 PM" : (isAr ? "الأحد – الخميس: 9:00 ص – 6:00 م" : "Sun – Thu: 9:00 AM – 6:00 PM"),
       mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3620.25433282928!2d46.6385419!3d24.7611844!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2eedcf6aa98dbd%3A0xd6891ebbe2947113!2sKing%20Abdullah%20Financial%20District!5e0!3m2!1sen!2ssa!4v1700000000002!5m2!1sen!2ssa",
       coords: { x: 28, y: 62 }
     }
@@ -1016,7 +1016,7 @@ function ContactPage({ lang = 'en' }) {
               <p className="text-xs text-[var(--text-secondary)] mb-8">{T.formDesc}</p>
               {submitted ? (
                 <div className="text-center py-16">
-                  <div className="text-brand-gold text-5xl mb-6">âœ“</div>
+                  <div className="text-brand-gold text-5xl mb-6">✓</div>
                   <h3 className="text-2xl font-heading font-bold text-[var(--text-primary)] mb-2">{T.successHeader}</h3>
                   <p className="text-[var(--text-secondary)] text-sm">{T.successDesc}</p>
                 </div>
@@ -1079,10 +1079,10 @@ function ContactPage({ lang = 'en' }) {
                 <span className="eyebrow text-brand-gold text-xs uppercase tracking-widest block mb-4">{T.officeHeader}</span>
                 <div className="flex flex-col gap-6">
                   {[
-                    { icon: 'ðŸ“', label: T.labelAddress, value: T.dubaiAddressVal },
-                    { icon: 'ðŸ“ž', label: T.labelPhoneShort, value: '+971 4 299 6542' },
-                    { icon: 'âœ‰', label: T.labelEmailShort, value: 'info@lawgicalgroup.com' },
-                    { icon: 'â°', label: T.labelHours, value: T.dubaiHoursVal },
+                    { icon: '📍', label: T.labelAddress, value: T.dubaiAddressVal },
+                    { icon: '📞', label: T.labelPhoneShort, value: '+971 4 299 6542' },
+                    { icon: '✉', label: T.labelEmailShort, value: 'info@lawgicalgroup.com' },
+                    { icon: '⏰', label: T.labelHours, value: T.dubaiHoursVal },
                   ].map(item => (
                     <div key={item.label} className="flex gap-4 items-start">
                       <span className="text-xl text-brand-gold">{item.icon}</span>
@@ -1151,7 +1151,7 @@ function ContactPage({ lang = 'en' }) {
                         <span className="relative flex h-6 w-6">
                           <span className={`animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-gold opacity-75 ${isSelected ? 'scale-150' : 'scale-90 opacity-20'}`}></span>
                           <span className={`relative inline-flex rounded-full h-6 w-6 border border-white/20 items-center justify-center transition-all ${isSelected ? 'bg-brand-gold text-brand-navy shadow-lg' : 'bg-[var(--surface)] text-brand-gold hover:bg-brand-gold/15'}`}>
-                            <span className="text-[10px]">ðŸ“</span>
+                            <span className="text-[10px]">📍</span>
                           </span>
                         </span>
                         <span className={`absolute top-7 left-1/2 -translate-x-1/2 bg-[var(--surface)] border border-[var(--color-border)] text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded shadow-lg whitespace-nowrap transition-opacity text-[var(--text-primary)] ${isSelected ? 'opacity-100' : 'opacity-60 group-hover:opacity-100'}`}>
@@ -1224,10 +1224,10 @@ export default function ClientsPage({ onNav, lang }) {
   const [hoveredLogo, setHoveredLogo] = useState(null);
 
   const trackerSections = [
-    { id: 'clients-hero', labelEn: 'Immersion Hero', labelAr: 'Ù…Ù‚Ø¯Ù…Ø© Ø§Ù„ØºÙ…Ø±' },
-    { id: 'client-universe', labelEn: 'Client Universe', labelAr: 'Ø¹Ø§Ù„Ù… Ø§Ù„Ø¹Ù…Ù„Ø§Ø¡' },
-    { id: 'clients-mosaic', labelEn: 'Media Showcase', labelAr: 'Ù…Ø¹Ø±Ø¶ Ø§Ù„ÙÙŠØ¯ÙŠÙˆÙ‡Ø§Øª' },
-    { id: 'clients-trust', labelEn: 'Trust Metrics', labelAr: 'Ù…Ø¤Ø´Ø±Ø§Øª Ø§Ù„Ø«Ù‚Ø©' }
+    { id: 'clients-hero', labelEn: 'Immersion Hero', labelAr: 'مقدمة الغمر' },
+    { id: 'client-universe', labelEn: 'Client Universe', labelAr: 'عالم العملاء' },
+    { id: 'clients-mosaic', labelEn: 'Media Showcase', labelAr: 'معرض الفيديوهات' },
+    { id: 'clients-trust', labelEn: 'Trust Metrics', labelAr: 'مؤشرات الثقة' }
   ];
 
   useEffect(() => {
@@ -1253,7 +1253,7 @@ export default function ClientsPage({ onNav, lang }) {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
+          entry.target.classList.add('visible'); entry.target.setAttribute('data-visible', 'true');
         }
       });
     }, { threshold: 0.1 });
@@ -1275,20 +1275,19 @@ export default function ClientsPage({ onNav, lang }) {
 
   return (
     <main className="bg-[var(--color-bg)] text-[var(--color-text)] relative">
-      <PageScrollTracker sections={trackerSections} lang={lang} />
 
       <section className="immersion-container" ref={immersionRef} id="clients-hero">
         <div className="immersion-sticky">
           <div className="immersion-quote-wrapper" style={{ opacity: quoteOpacity, transform: `scale(${1 - immersionProgress * 0.15})` }}>
             <span className="eyebrow text-brand-gold text-xs uppercase tracking-widest block mb-4">
-              {isAr ? 'Ø¹Ù„Ø§Ù‚Ø§Øª Ø§Ù„Ø«Ù‚Ø©' : 'SHIELD OF TRUST'}
+              {isAr ? 'علاقات الثقة' : 'SHIELD OF TRUST'}
             </span>
             <blockquote className="immersion-quote-text shield-quote">
               {isAr 
-                ? 'â€œØ§Ù„Ø«Ù‚Ø© Ù„Ø§ ØªÙÙ…Ù†Ø­ Ø¨Ù„ ØªÙØ¨Ù†Ù‰ Ø¨Ø§Ù„Ø¥Ù†Ø¬Ø§Ø² ÙˆØ§Ù„Ø§Ù„ØªØ²Ø§Ù… Ø§Ù„Ù…Ø·Ù„Ù‚â€'
-                : 'â€œTrust is not granted; it is built through relentless commitment and measurable outcomes.â€'}
+                ? '“الثقة لا تُمنح بل تُبنى بالإنجاز والالتزام المطلق”'
+                : '“Trust is not granted; it is built through relentless commitment and measurable outcomes.”'}
             </blockquote>
-            <cite className="immersion-quote-author text-brand-gold">{isAr ? 'Ù…Ø¬Ù…ÙˆØ¹Ø© Ù„ÙˆØ¬ÙŠÙƒØ§Ù„' : 'Lawgical Group'}</cite>
+            <cite className="immersion-quote-author text-brand-gold">{isAr ? 'مجموعة لوجيكال' : 'Lawgical Group'}</cite>
           </div>
 
           <div 
@@ -1317,30 +1316,30 @@ export default function ClientsPage({ onNav, lang }) {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <span className="eyebrow text-brand-gold text-xs uppercase tracking-widest block mb-2">
-                {isAr ? 'Ø§Ù„Ø±ÙŠØ§Ø¯Ø© ÙˆØ§Ù„Ø§Ù„ØªØ²Ø§Ù…' : 'COMMITMENT TO EXCELLENCE'}
+                {isAr ? 'الريادة والالتزام' : 'COMMITMENT TO EXCELLENCE'}
               </span>
               <h2 className="text-3xl md:text-4xl font-heading font-bold text-[var(--color-text)] mb-6">
-                {isAr ? 'Ù…Ø³ØªØ´Ø§Ø±ÙƒÙ… Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠ Ø§Ù„Ù…ÙˆØ«ÙˆÙ‚ Ø¹Ø¨Ø± Ø§Ù„Ø¥Ù…Ø§Ø±Ø§Øª ÙˆØ§Ù„Ø®Ù„ÙŠØ¬' : 'Your Legal Shield Across the UAE and GCC'}
+                {isAr ? 'مستشاركم القانوني الموثوق عبر الإمارات والخليج' : 'Your Legal Shield Across the UAE and GCC'}
               </h2>
               <div className="divider bg-brand-gold w-12 h-[2px] mb-6"></div>
               <p className="text-[var(--color-text-muted)] leading-relaxed mb-6">
                 {isAr
-                  ? 'Ø¹Ù„Ù‰ Ù…Ø¯Ù‰ Ø¹Ù‚Ø¯ÙŠÙ† Ù…Ù† Ø§Ù„Ø²Ù…Ø§Ù†ØŒ Ù…Ø«Ù„Ù†Ø§ ÙƒØ¨Ø±Ù‰ Ø§Ù„Ø´Ø±ÙƒØ§Øª ÙˆØ§Ù„ÙƒÙŠØ§Ù†Ø§Øª Ø§Ù„ØªØ¬Ø§Ø±ÙŠØ© ÙÙŠ Ø¯ÙˆÙ„Ø© Ø§Ù„Ø¥Ù…Ø§Ø±Ø§Øª Ø§Ù„Ø¹Ø±Ø¨ÙŠØ© Ø§Ù„Ù…ØªØ­Ø¯Ø©. Ù†Ø­Ù† Ù„Ø§ Ù†Ù‚Ø¯Ù… Ø§Ù„Ù…Ø´ÙˆØ±Ø© Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© ÙØ­Ø³Ø¨ØŒ Ø¨Ù„ Ù†Ø­Ø±Øµ Ø¹Ù„Ù‰ Ø¯Ù…Ø¬ Ø­Ù„ÙˆÙ„Ù†Ø§ Ø¨Ø§Ù„Ø£Ù‡Ø¯Ø§Ù Ø§Ù„ØªØ¬Ø§Ø±ÙŠØ© Ù„Ø¹Ù…Ù„Ø§Ø¦Ù†Ø§.'
+                  ? 'على مدى عقدين من الزمان، مثلنا كبرى الشركات والكيانات التجارية في دولة الإمارات العربية المتحدة. نحن لا نقدم المشورة القانونية فحسب، بل نحرص على دمج حلولنا بالأهداف التجارية لعملائنا.'
                   : 'For over two decades, we have represented corporate bodies and entrepreneurs. We align legal parameters with commercial goals, ensuring that your enterprise operates progressively and securely.'}
               </p>
               <button className="btn btn-outline-white border-[var(--color-border)] text-[var(--color-text)] hover:text-brand-gold px-6 py-2.5 font-semibold text-xs tracking-wider uppercase" onClick={() => onNav('contact')}>
-                {isAr ? 'ØªÙˆØ§ØµÙ„ Ù…Ø¹Ù†Ø§' : 'Get in Touch'}
+                {isAr ? 'تواصل معنا' : 'Get in Touch'}
               </button>
             </div>
             <div className="border border-[var(--color-border)] bg-[var(--color-bg-card)] p-8 rounded-lg">
-              <span className="text-brand-gold font-serif text-6xl opacity-30 select-none block h-6">â€œ</span>
+              <span className="text-brand-gold font-serif text-6xl opacity-30 select-none block h-6">“</span>
               <p className="font-heading italic text-sm md:text-base leading-relaxed text-[var(--color-text)] mt-4 mb-6">
                 {isAr
-                  ? 'Ø³Ø§Ø¹Ø¯Ù†Ø§ ÙØ±ÙŠÙ‚ ØªØ­ØµÙŠÙ„ Ù„ÙˆØ¬ÙŠÙƒØ§Ù„ ÙÙŠ Ø§Ø³ØªØ±Ø¯Ø§Ø¯ Ù…Ø¯ÙÙˆØ¹Ø§ØªÙ†Ø§ Ø§Ù„Ù…ØªØ£Ø®Ø±Ø© Ø§Ù„Ø·ÙˆÙŠÙ„Ø© ÙˆØ§Ù„ØªÙŠ Ø¨Ø¯Øª Ù…Ø³ØªØ­ÙŠÙ„Ø© Ø¨Ø§Ù„Ù†Ø³Ø¨Ø© Ù„Ù†Ø§. Ø§Ù„ØªØ²Ø§Ù… Ù…Ø°Ù‡Ù„ ÙˆÙ†Ø²Ø§Ù‡Ø© ÙƒØ§Ù…Ù„Ø©.'
+                  ? 'ساعدنا فريق تحصيل لوجيكال في استرداد مدفوعاتنا المتأخرة الطويلة والتي بدت مستحيلة بالنسبة لنا. التزام مذهل ونزاهة كاملة.'
                   : 'Lawgical collection team has helped us in recovery of our long overdue payments which seemed impossible to us. Commendable integrity.'}
               </p>
               <div className="text-xs font-body font-bold text-brand-gold uppercase tracking-wider">Nikhat Badami</div>
-              <div className="text-[10px] text-[var(--color-text-muted)] mt-1">{isAr ? 'Ø§Ù„Ù…Ø¯ÙŠØ± Ø§Ù„Ù…Ø§Ù„ÙŠ' : 'Finance Director'}</div>
+              <div className="text-[10px] text-[var(--color-text-muted)] mt-1">{isAr ? 'المدير المالي' : 'Finance Director'}</div>
             </div>
           </div>
         </div>
@@ -1351,10 +1350,10 @@ export default function ClientsPage({ onNav, lang }) {
         <div className="container">
           <div className="text-center max-w-2xl mx-auto mb-12 fade-in">
             <span className="eyebrow text-brand-gold text-xs uppercase tracking-widest block mb-2">
-              {isAr ? 'Ø´Ø±ÙƒØ§Ø¡ Ø§Ù„Ù†Ø¬Ø§Ø­' : 'CLIENTS'}
+              {isAr ? 'شركاء النجاح' : 'CLIENTS'}
             </span>
             <h2 className="text-2xl md:text-3xl font-heading font-bold text-[var(--color-text)]">
-              {isAr ? 'Ø¹Ø§Ù„Ù… ØªÙØ§Ø¹Ù„ÙŠ Ù„Ø´Ø±ÙƒØ§Ø¦Ù†Ø§ Ø§Ù„ØªØ¬Ø§Ø±ÙŠÙŠÙ†' : 'Corporate Partner Ecosystem'}
+              {isAr ? 'عالم تفاعلي لشركائنا التجاريين' : 'Corporate Partner Ecosystem'}
             </h2>
             <div className="divider bg-brand-gold w-12 h-[2px] mx-auto mt-4"></div>
           </div>
@@ -1401,10 +1400,10 @@ export default function ClientsPage({ onNav, lang }) {
         <div className="container">
           <div className="text-center max-w-2xl mx-auto mb-16 fade-in">
             <span className="eyebrow text-brand-gold text-xs uppercase tracking-widest block mb-2">
-              {isAr ? 'Ø§Ù„Ø£Ø±Ø´ÙŠÙ Ø§Ù„Ù…Ø±Ø¦ÙŠ' : 'MEDIA BRAND SHOWCASE'}
+              {isAr ? 'الأرشيف المرئي' : 'MEDIA BRAND SHOWCASE'}
             </span>
             <h2 className="text-2xl md:text-3xl font-heading font-bold text-[var(--color-text)]">
-              {isAr ? 'Ø´ÙˆØ§Ù‡Ø¯ Ø§Ù„Ù†Ø¬Ø§Ø­ ÙˆØ§Ù„Ø±ÙŠØ§Ø¯Ø© ÙÙŠ Ø§Ù„Ù…Ø­Ø§ÙƒÙ… ÙˆØ§Ù„Ø­Ù„ÙˆÙ„ Ø§Ù„ÙˆØ¯ÙŠØ©' : 'Lawgical in Action: Client Testimonials'}
+              {isAr ? 'شواهد النجاح والريادة في المحاكم والحلول الودية' : 'Lawgical in Action: Client Testimonials'}
             </h2>
             <div className="divider bg-brand-gold w-12 h-[2px] mx-auto mt-4"></div>
           </div>
@@ -1481,25 +1480,25 @@ export default function ClientsPage({ onNav, lang }) {
               <div className="stat-number text-brand-gold">
                 <AnimatedCounter endValue="98%" />
               </div>
-              <div className="stat-label text-[var(--color-text-muted)]">{isAr ? 'Ù†Ø³Ø¨Ø© Ø§Ù„Ù†Ø¬Ø§Ø­ Ø§Ù„Ø¥Ø¬Ù…Ø§Ù„ÙŠØ©' : 'Total Success Rate'}</div>
+              <div className="stat-label text-[var(--color-text-muted)]">{isAr ? 'نسبة النجاح الإجمالية' : 'Total Success Rate'}</div>
             </div>
             <div className="stat-item fade-in">
               <div className="stat-number text-brand-gold">
                 <AnimatedCounter endValue="200+" />
               </div>
-              <div className="stat-label text-[var(--color-text-muted)]">{isAr ? 'Ø¹Ù…Ù„Ø§Ø¡ Ø§Ù„Ø´Ø±ÙƒØ§Øª Ø§Ù„Ù†Ø´Ø·ÙŠÙ†' : 'Active Corporate Clients'}</div>
+              <div className="stat-label text-[var(--color-text-muted)]">{isAr ? 'عملاء الشركات النشطين' : 'Active Corporate Clients'}</div>
             </div>
             <div className="stat-item fade-in">
               <div className="stat-number text-brand-gold">
                 <AnimatedCounter endValue="20+" />
               </div>
-              <div className="stat-label text-[var(--color-text-muted)]">{isAr ? 'Ø¹Ù‚ÙˆØ¯ Ù…Ù† Ø§Ù„Ø®Ø¨Ø±Ø© Ø¨Ø§Ù„Ø¯ÙˆÙ„Ø©' : 'Years of UAE Advocacy'}</div>
+              <div className="stat-label text-[var(--color-text-muted)]">{isAr ? 'عقود من الخبرة بالدولة' : 'Years of UAE Advocacy'}</div>
             </div>
             <div className="stat-item fade-in">
               <div className="stat-number text-brand-gold">
                 <AnimatedCounter endValue="130+" />
               </div>
-              <div className="stat-label text-[var(--color-text-muted)]">{isAr ? 'Ø¯ÙˆÙ„Ø© Ù…Ù…Ø«Ù„Ø© Ø¨Ø§Ù„Ø´Ø¨ÙƒØ©' : 'Global Desks Represented'}</div>
+              <div className="stat-label text-[var(--color-text-muted)]">{isAr ? 'دولة ممثلة بالشبكة' : 'Global Desks Represented'}</div>
             </div>
           </div>
         </div>
@@ -1628,9 +1627,9 @@ function CSRPage({ lang }) {
   const csrStoryRef = useRef(null);
 
   const trackerSections = [
-    { id: 'csr-impact', labelEn: 'Lawgical Impact', labelAr: 'Ù…Ø¨Ø§Ø¯Ø±Ø§Øª Ø§Ù„Ø£Ø«Ø±' },
-    { id: 'csr-chapters', labelEn: 'Chapters Gallery', labelAr: 'Ù…Ø¹Ø±Ø¶ Ø§Ù„Ù…Ø¨Ø§Ø¯Ø±Ø§Øª' },
-    { id: 'csr-unsdg', labelEn: 'UN Social Goals', labelAr: 'Ø£Ù‡Ø¯Ø§Ù Ø§Ù„ØªÙ†Ù…ÙŠØ© Ø§Ù„Ù…Ø³ØªØ¯Ø§Ù…Ø©' }
+    { id: 'csr-impact', labelEn: 'Lawgical Impact', labelAr: 'مبادرات الأثر' },
+    { id: 'csr-chapters', labelEn: 'Chapters Gallery', labelAr: 'معرض المبادرات' },
+    { id: 'csr-unsdg', labelEn: 'UN Social Goals', labelAr: 'أهداف التنمية المستدامة' }
   ];
 
   useEffect(() => {
@@ -1649,85 +1648,85 @@ function CSRPage({ lang }) {
     {
       id: 'education',
       titleEn: 'Education Support',
-      titleAr: 'Ø¯Ø¹Ù… Ø§Ù„ØªØ¹Ù„ÙŠÙ… ÙˆØ§Ù„Ù…Ù†Ø­',
-      titleZh: 'æ•™è‚²æ”¯æŒ',
+      titleAr: 'دعم التعليم والمنح',
+      titleZh: '教育支持',
       descEn: 'Funding legal academic scholarships and distributing educational reference books for local UAE schools.',
-      descAr: 'ØªÙ…ÙˆÙŠÙ„ Ø§Ù„Ù…Ù†Ø­ Ø§Ù„Ø¯Ø±Ø§Ø³ÙŠØ© Ø§Ù„Ø£ÙƒØ§Ø¯ÙŠÙ…ÙŠØ© Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© ÙˆØªÙˆÙÙŠØ± Ø§Ù„Ù…Ø±Ø§Ø¬Ø¹ Ø§Ù„ØªØ¹Ù„ÙŠÙ…ÙŠØ© Ù„Ø·Ù„Ø§Ø¨ Ø§Ù„Ù…Ø¯Ø§Ø±Ø³ Ø§Ù„Ø¥Ù…Ø§Ø±Ø§ØªÙŠØ©.',
-      descZh: 'èµ„åŠ©æ³•å¾‹å­¦æœ¯å¥–å­¦é‡‘ï¼Œå¹¶ä¸ºé˜¿è”é…‹æœ¬åœ°å­¦æ ¡åˆ†å‘æ•™è‚²å‚è€ƒä¹¦ç±ã€‚'
+      descAr: 'تمويل المنح الدراسية الأكاديمية القانونية وتوفير المراجع التعليمية لطلاب المدارس الإماراتية.',
+      descZh: '资助法律学术奖学金，并为阿联酋本地学校分发教育参考书籍。'
     },
     {
       id: 'awareness',
       titleEn: 'Legal Awareness',
-      titleAr: 'Ø§Ù„ØªØ«Ù‚ÙŠÙ ÙˆØ§Ù„ØªÙˆØ¹ÙŠØ© Ø§Ù„Ø¹Ø§Ù…Ø©',
-      titleZh: 'æ³•å¾‹æ™®åŠ',
+      titleAr: 'التثقيف والتوعية العامة',
+      titleZh: '法律普及',
       descEn: 'Publishing free digital guidebooks and holding community legal education seminars on UAE civil codes.',
-      descAr: 'Ù†Ø´Ø± ÙƒØªÙŠØ¨Ø§Øª Ø§Ù„ØªÙˆØ¹ÙŠØ© Ø§Ù„Ø±Ù‚Ù…ÙŠØ© ÙˆØªÙ†Ø¸ÙŠÙ… Ø§Ù„Ù†Ø¯ÙˆØ§Øª Ø§Ù„Ø¹Ø§Ù…Ø© Ù„Ø´Ø±Ø­ Ø§Ù„Ø­Ù‚ÙˆÙ‚ ÙˆØ§Ù„ÙˆØ§Ø¬Ø¨Ø§Øª Ø¨Ù…ÙˆØ¬Ø¨ Ø§Ù„Ù‚ÙˆØ§Ù†ÙŠÙ† Ø§Ù„Ù…Ø¯Ù†ÙŠØ©.',
-      descZh: 'å‘å¸ƒå…è´¹çš„æ•°å­—æŒ‡å—ï¼Œå¹¶ä¸¾åŠžå…³äºŽé˜¿è”é…‹æ°‘æ³•å…¸çš„ç¤¾åŒºæ³•å¾‹æ•™è‚²ç ”è®¨ä¼šã€‚'
+      descAr: 'نشر كتيبات التوعية الرقمية وتنظيم الندوات العامة لشرح الحقوق والواجبات بموجب القوانين المدنية.',
+      descZh: '发布免费的数字指南，并举办关于阿联酋民法典的社区法律教育研讨会。'
     },
     {
       id: 'support',
       titleEn: 'Community Support',
-      titleAr: 'Ø§Ù„Ø±Ø¹Ø§ÙŠØ© ÙˆØ§Ù„Ø¯Ø¹Ù… Ø§Ù„Ù…Ø¬ØªÙ…Ø¹ÙŠ',
-      titleZh: 'ç¤¾åŒºæ´åŠ©',
+      titleAr: 'الرعاية والدعم المجتمعي',
+      titleZh: '社区援助',
       descEn: 'Providing pro bono legal representation in landlord disputes, labor claims, and family status affairs.',
-      descAr: 'ØªÙ‚Ø¯ÙŠÙ… ØªÙ…Ø«ÙŠÙ„ Ù‚Ø§Ù†ÙˆÙ†ÙŠ Ù…Ø¬Ø§Ù†ÙŠ (Ø¨Ø¯ÙˆÙ† Ø£Ø¬Ø±) Ù„Ù„Ø£ÙØ±Ø§Ø¯ ÙˆØ§Ù„Ø¹Ù…Ø§Ù„ ÙÙŠ Ù‚Ø¶Ø§ÙŠØ§ Ø§Ù„Ø¥ÙŠØ¬Ø§Ø± ÙˆÙ…Ù†Ø§Ø²Ø¹Ø§Øª Ø§Ù„Ø¹Ù…Ù„ ÙˆØ§Ù„Ø£Ø­ÙˆØ§Ù„ Ø§Ù„Ø´Ø®ØµÙŠØ©.',
-      descZh: 'åœ¨æˆ¿å±‹ç§Ÿèµçº çº·ã€åŠ³åŠ¨ç´¢èµ”å’Œå®¶åº­èº«ä»½äº‹åŠ¡ä¸­æä¾›å…¬ç›Šæ€§æ³•å¾‹ä»£ç†ã€‚'
+      descAr: 'تقديم تمثيل قانوني مجاني (بدون أجر) للأفراد والعمال في قضايا الإيجار ومنازعات العمل والأحوال الشخصية.',
+      descZh: '在房屋租赁纠纷、劳动索赔和家庭身份事务中提供公益性法律代理。'
     },
     {
       id: 'collaboration',
       titleEn: 'International Collaboration',
-      titleAr: 'Ø§Ù„Ø´Ø±Ø§ÙƒØ© Ø§Ù„Ø¯ÙˆÙ„ÙŠØ© ÙˆØ§Ù„ØªÙƒØ§Ù…Ù„',
-      titleZh: 'å›½é™…åˆä½œ',
+      titleAr: 'الشراكة الدولية والتكامل',
+      titleZh: '国际合作',
       descEn: 'Aligning corporate practices with UN sustainability frameworks and cooperating with international legal aid bodies.',
-      descAr: 'Ù…ÙˆØ§Ø¡Ù…Ø© Ø§Ù„Ø³ÙŠØ§Ø³Ø§Øª Ù…Ø¹ Ø£Ù‡Ø¯Ø§Ù Ø§Ù„ØªÙ†Ù…ÙŠØ© Ø§Ù„Ù…Ø³ØªØ¯Ø§Ù…Ø© Ù„Ù„Ø£Ù…Ù… Ø§Ù„Ù…ØªØ­Ø¯Ø© ÙˆØ§Ù„ØªØ¹Ø§ÙˆÙ† Ù…Ø¹ Ø¬Ù…Ø¹ÙŠØ§Øª Ø§Ù„Ù…Ø³Ø§Ø¹Ø¯Ø© Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ø§Ù„Ø¹Ø§Ù„Ù…ÙŠØ©.',
-      descZh: 'å°†å…¬å¸ä¸šåŠ¡å®žè·µä¸Žè”åˆå›½å¯æŒç»­å‘å±•æ¡†æž¶ç›¸å¯¹æŽ¥ï¼Œå¹¶ä¸Žå›½é™…æ³•å¾‹æ´åŠ©æœºæž„å¼€å±•åˆä½œã€‚'
+      descAr: 'مواءمة السياسات مع أهداف التنمية المستدامة للأمم المتحدة والتعاون مع جمعيات المساعدة القانونية العالمية.',
+      descZh: '将公司业务实践与联合国可持续发展框架相对接，并与国际法律援助机构开展合作。'
     }
   ];
 
   const floatingCards = [
     { 
       titleEn: 'Scholarships', 
-      titleAr: 'Ø§Ù„Ù…Ù†Ø­ Ø§Ù„Ø¯Ø±Ø§Ø³ÙŠØ©', 
-      titleZh: 'å­¦æœ¯å¥–å­¦é‡‘',
+      titleAr: 'المنح الدراسية', 
+      titleZh: '学术奖学金',
       descEn: 'Annual funding for law school candidates.', 
-      descAr: 'Ø¯Ø¹Ù… Ø³Ù†ÙˆÙŠ Ù„Ù„Ø­Ù‚ÙˆÙ‚ÙŠÙŠÙ† Ø§Ù„ØµØ§Ø¹Ø¯ÙŠÙ†.',
-      descZh: 'ä¸ºæ°å‡ºæ³•å­¦å­¦å­æä¾›å¹´åº¦å¥–å­¦é‡‘èµ„åŠ©ã€‚',
+      descAr: 'دعم سنوي للحقوقيين الصاعدين.',
+      descZh: '为杰出法学学子提供年度奖学金资助。',
       image: '/images/insights/corporate_law.png'
     },
     { 
       titleEn: 'Women Empowerment', 
-      titleAr: 'ØªÙ…ÙƒÙŠÙ† Ø§Ù„Ù…Ø±Ø£Ø©', 
-      titleZh: 'å¥³æ€§èµ‹æƒ',
+      titleAr: 'تمكين المرأة', 
+      titleZh: '女性赋权',
       descEn: 'Fostering leadership paths for women.', 
-      descAr: 'ØªØ¹Ø²ÙŠØ² ÙˆØªØ·ÙˆÙŠØ± Ø§Ù„ÙƒÙØ§Ø¡Ø§Øª Ø§Ù„Ù‚ÙŠØ§Ø¯ÙŠØ© Ø§Ù„Ù†Ø³Ø§Ø¦ÙŠØ©.',
-      descZh: 'åŠ©åŠ›å¥³æ€§èŒä¸šæˆé•¿ï¼Œæ‹“å®½ç®¡ç†ä¸Žé¢†å¯¼åŠ›è·¯å¾„ã€‚',
+      descAr: 'تعزيز وتطوير الكفاءات القيادية النسائية.',
+      descZh: '助力女性职业成长，拓宽管理与领导力路径。',
       image: '/images/insights/employment.png'
     },
     { 
       titleEn: 'Legal Education', 
-      titleAr: 'Ø§Ù„ØªØ¹Ù„ÙŠÙ… Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠ', 
-      titleZh: 'æ³•å¾‹æ™®åŠ',
+      titleAr: 'التعليم القانوني', 
+      titleZh: '法律普及',
       descEn: 'Public seminars and digital guidebooks.', 
-      descAr: 'Ù†Ø¯ÙˆØ§Øª Ø¹Ø§Ù…Ø© ÙˆÙƒØªÙŠØ¨Ø§Øª Ø­Ù‚ÙˆÙ‚ÙŠØ© Ù…Ø¬Ø§Ù†ÙŠØ©.',
-      descZh: 'ä¸¾åŠžå…¬å…±æ³•å¾‹ç§‘æ™®ç ”è®¨ä¼šï¼Œå‘å¸ƒæ•°å­—åŒ–æ™®æ³•æ‰‹å†Œã€‚',
+      descAr: 'ندوات عامة وكتيبات حقوقية مجانية.',
+      descZh: '举办公共法律科普研讨会，发布数字化普法手册。',
       image: '/images/insights/regulatory.png'
     },
     { 
       titleEn: 'Community Welfare', 
-      titleAr: 'Ø§Ù„Ø±Ø¹Ø§ÙŠØ© Ø§Ù„Ù…Ø¬ØªÙ…Ø¹ÙŠØ©', 
-      titleZh: 'ç¤¾åŒºç¦åˆ©',
+      titleAr: 'الرعاية المجتمعية', 
+      titleZh: '社区福利',
       descEn: 'Pro bono family and labor disputes.', 
-      descAr: 'ØªÙ…Ø«ÙŠÙ„ ÙˆØ¯ÙŠ ÙˆÙ‚Ø¶Ø§Ø¦ÙŠ Ù…Ø¬Ø§Ù†ÙŠ Ù„Ù„Ø¹Ù…Ø§Ù„ ÙˆØ§Ù„Ø£Ø³Ø±.',
-      descZh: 'ä¸ºå®¶åº­åŠ³åŠ¡çº çº·åŠå›°éš¾ç¾¤ä¼—æä¾›å…¬ç›Šä»£ç†ã€‚',
+      descAr: 'تمثيل ودي وقضائي مجاني للعمال والأسر.',
+      descZh: '为家庭劳务纠纷及困难群众提供公益代理。',
       image: '/images/insights/arbitration.png'
     },
     { 
       titleEn: 'UN Sustainability', 
-      titleAr: 'Ø§Ù„Ø¨ÙŠØ¦Ø© Ø§Ù„Ù…Ø³ØªØ¯Ø§Ù…Ø©', 
-      titleZh: 'è”åˆå›½å¯æŒç»­å‘å±•',
+      titleAr: 'البيئة المستدامة', 
+      titleZh: '联合国可持续发展',
       descEn: 'Eco-friendly paperless setups.', 
-      descAr: 'ØªØ¹Ø²ÙŠØ² Ù…Ù…Ø§Ø±Ø³Ø§Øª Ø§Ù„Ø§Ø³ØªØ¯Ø§Ù…Ø© ÙˆØ§Ù„Ø¨ÙŠØ¦Ø© Ø§Ù„Ø®Ø¶Ø±Ø§Ø¡.',
-      descZh: 'è·µè¡Œç»¿è‰²ä½Žç¢³ç†å¿µï¼Œæž„å»ºæ— çº¸åŒ–æ™ºèƒ½åŠžå…¬ç”Ÿæ€ã€‚',
+      descAr: 'تعزيز ممارسات الاستدامة والبيئة الخضراء.',
+      descZh: '践行绿色低碳理念，构建无纸化智能办公生态。',
       image: '/images/insights/real_estate.png'
     }
   ];
@@ -1739,7 +1738,6 @@ function CSRPage({ lang }) {
 
   return (
     <main className="bg-[var(--color-bg)] text-[var(--color-text)] relative">
-      <PageScrollTracker sections={trackerSections} lang={lang} />
 
       {/* Lawgical Impact Experience */}
       <section 
@@ -1754,15 +1752,15 @@ function CSRPage({ lang }) {
           {/* Headline (Sequential 1) */}
           <div className="text-center max-w-3xl mx-auto mb-16 reveal-fade-up">
             <span className="eyebrow text-brand-gold text-xs uppercase tracking-widest block mb-2">
-              {isZh ? 'ç¤¾åŒºè¶³è¿¹ä¸Žç¤¾ä¼šè´£ä»»' : (isAr ? 'Ø§Ù„Ø¹Ø·Ø§Ø¡ ÙˆØ§Ù„Ø£Ø«Ø± Ø§Ù„Ù…Ø¬ØªÙ…Ø¹ÙŠ' : 'LAWGICAL IMPACT')}
+              {isZh ? '社区足迹与社会责任' : (isAr ? 'العطاء والأثر المجتمعي' : 'LAWGICAL IMPACT')}
             </span>
             <h1 className="text-4xl md:text-5xl font-heading font-bold text-[var(--color-text)] mb-4">
-              {isZh ? 'çˆ±å¿ƒã€å…³æ€€ä¸Žå¸Œæœ›' : (isAr ? 'Ø§Ù„Ø­Ø¨ ÙˆØ§Ù„Ø±Ø¹Ø§ÙŠØ© ÙˆØ§Ù„Ø£Ù…Ù„' : 'Love, Care & Hope')}
+              {isZh ? '爱心、关怀与希望' : (isAr ? 'الحب والرعاية والأمل' : 'Love, Care & Hope')}
             </h1>
             <p className="text-[var(--color-text-muted)] text-base md:text-lg leading-relaxed max-w-2xl mx-auto">
               {isZh 
-                ? 'ä»¥ä¸“ä¸šæ‰€é•¿æœåŠ¡ç¤¾ä¼šï¼Œè‡´åŠ›äºŽåœ¨é˜¿è”é…‹æœ¬åœ°ç¤¾åŒºå®žçŽ°åˆ‡å®žä¸”å¯è¡¡é‡çš„ç¤¾ä¼šæ•ˆç›Šã€‚'
-                : (isAr ? 'ØªØ­ÙˆÙŠÙ„ Ø§Ù„Ø®Ø¨Ø±Ø© ÙˆØ§Ù„Ù…Ù…Ø§Ø±Ø³Ø© Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ø¥Ù„Ù‰ Ù…Ø¨Ø§Ø¯Ø±Ø§Øª Ù…Ù„Ù…ÙˆØ³Ø© ÙˆØ°Ø§Øª Ø£Ø«Ø± Ø­Ù‚ÙŠÙ‚ÙŠ ÙÙŠ Ø§Ù„Ù…Ø¬ØªÙ…Ø¹ Ø§Ù„Ø¥Ù…Ø§Ø±Ø§ØªÙŠ.' : 'Turning legal expertise into measurable community impact.')}
+                ? '以专业所长服务社会，致力于在阿联酋本地社区实现切实且可衡量的社会效益。'
+                : (isAr ? 'تحويل الخبرة والممارسة القانونية إلى مبادرات ملموسة وذات أثر حقيقي في المجتمع الإماراتي.' : 'Turning legal expertise into measurable community impact.')}
             </p>
             <div className="divider bg-brand-gold w-12 h-[2px] mx-auto mt-6"></div>
           </div>
@@ -1773,32 +1771,32 @@ function CSRPage({ lang }) {
               <div className="stat-number text-brand-gold">
                 <AnimatedCounter endValue="250+" />
               </div>
-              <div className="stat-label text-[var(--color-text-muted)]">{isZh ? 'å…¬ç›Šæ³•å¾‹æœåŠ¡æ—¶é•¿' : (isAr ? 'Ø³Ø§Ø¹Ø© Ø§Ø³ØªØ´Ø§Ø±Ø© Ù…Ø¬Ø§Ù†ÙŠØ©' : 'Pro Bono Hours')}</div>
+              <div className="stat-label text-[var(--color-text-muted)]">{isZh ? '公益法律服务时长' : (isAr ? 'ساعة استشارة مجانية' : 'Pro Bono Hours')}</div>
             </div>
             <div className="stat-item text-center">
               <div className="stat-number text-brand-gold">
                 <AnimatedCounter endValue="120+" />
               </div>
-              <div className="stat-label text-[var(--color-text-muted)]">{isZh ? 'æ‰¶åŠ©ç¤¾åŒºæ¡ˆä»¶æ•°' : (isAr ? 'Ù‚Ø¶ÙŠØ© Ù…Ø¬ØªÙ…Ø¹ÙŠØ© Ù…Ø¯Ø¹ÙˆÙ…Ø©' : 'Community Cases Supported')}</div>
+              <div className="stat-label text-[var(--color-text-muted)]">{isZh ? '扶助社区案件数' : (isAr ? 'قضية مجتمعية مدعومة' : 'Community Cases Supported')}</div>
             </div>
             <div className="stat-item text-center">
               <div className="stat-number text-brand-gold">
                 <AnimatedCounter endValue="18+" />
               </div>
-              <div className="stat-label text-[var(--color-text-muted)]">{isZh ? 'åˆä½œä¼™ä¼´æœºæž„' : (isAr ? 'Ù…Ù†Ø¸Ù…Ø© Ø´Ø±ÙŠÙƒØ©' : 'Partner Organizations')}</div>
+              <div className="stat-label text-[var(--color-text-muted)]">{isZh ? '合作伙伴机构' : (isAr ? 'منظمة شريكة' : 'Partner Organizations')}</div>
             </div>
             <div className="stat-item text-center">
               <div className="stat-number text-brand-gold">
                 <AnimatedCounter endValue="1000+" />
               </div>
-              <div className="stat-label text-[var(--color-text-muted)]">{isZh ? 'å—ç›Šç¤¾åŒºç¾¤ä¼—' : (isAr ? 'Ø´Ø®Øµ Ù…Ø³ØªÙÙŠØ¯' : 'Lives Impacted')}</div>
+              <div className="stat-label text-[var(--color-text-muted)]">{isZh ? '受益社区群众' : (isAr ? 'شخص مستفيد' : 'Lives Impacted')}</div>
             </div>
           </div>
 
           {/* Floating Impact Cards (Sequential 3) */}
           <div className="mb-20 reveal-fade-up delay-300">
             <h3 className="text-center font-heading text-lg font-bold text-brand-gold mb-10">
-              {isZh ? 'ç¤¾ä¼šè´£ä»»æ ¸å¿ƒæ”¯æŸ±' : (isAr ? 'Ø±ÙƒØ§Ø¦Ø² Ù…Ø¨Ø§Ø¯Ø±Ø© Ø§Ù„Ø£Ø«Ø± Ø§Ù„Ù…Ø¬ØªÙ…Ø¹ÙŠ' : 'CSR Impact Pillars')}
+              {isZh ? '社会责任核心支柱' : (isAr ? 'ركائز مبادرة الأثر المجتمعي' : 'CSR Impact Pillars')}
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-5 gap-6">
               {floatingCards.map((card, idx) => {
@@ -1815,7 +1813,7 @@ function CSRPage({ lang }) {
                     <div className="csr-hover-card-overlay"></div>
 
                     <div className="relative z-10">
-                      <span className="text-brand-gold text-xl mb-4 block">âœ¦</span>
+                      <span className="text-brand-gold text-xl mb-4 block">✦</span>
                       <h4 className="text-sm font-heading font-bold text-[var(--color-text)] mb-2">
                         {title}
                       </h4>
@@ -1832,7 +1830,7 @@ function CSRPage({ lang }) {
           {/* Interactive Horizontal Timeline (Sequential 4) */}
           <div className="reveal-fade-up delay-500">
             <h3 className="text-center font-heading text-lg font-bold text-brand-gold mb-10">
-              {isZh ? 'ç¤¾ä¼šæ•ˆåº”å‘å±•åŽ†ç¨‹' : (isAr ? 'Ù…Ø³Ø§Ø± Ø§Ù„Ø¹Ø·Ø§Ø¡ ÙˆØ§Ù„Ø£Ø«Ø±' : 'Horizontal Impact Journey')}
+              {isZh ? '社会效应发展历程' : (isAr ? 'مسار العطاء والأثر' : 'Horizontal Impact Journey')}
             </h3>
             
             {/* Horizontal timeline bar */}
@@ -1849,12 +1847,12 @@ function CSRPage({ lang }) {
                     onMouseEnter={() => setActiveStage(stage.id)}
                   >
                     <div className={`w-8 h-8 rounded-full border-2 flex items-center justify-center transition-all duration-300 ${isActive ? 'bg-brand-gold border-brand-gold text-brand-navy scale-110 shadow-lg' : 'bg-[var(--color-bg-card)] border-[var(--color-border)] text-[var(--color-text-muted)] group-hover:border-brand-gold'}`}>
-                      âœ¦
+                      ✦
                     </div>
                     <span className={`text-[10px] font-bold uppercase tracking-wider mt-2 transition-colors duration-300 ${isActive ? 'text-brand-gold' : 'text-[var(--color-text-muted)] group-hover:text-[var(--color-text)]'}`}>
                       {isZh 
-                        ? (stage.id === 'education' ? 'æ•™è‚²' : stage.id === 'awareness' ? 'æ™®æ³•' : stage.id === 'support' ? 'æ´åŠ©' : 'åˆä½œ') 
-                        : (isAr ? (stage.id === 'education' ? 'Ø§Ù„ØªØ¹Ù„ÙŠÙ…' : stage.id === 'awareness' ? 'Ø§Ù„ØªÙˆØ¹ÙŠØ©' : stage.id === 'support' ? 'Ø§Ù„Ø¯Ø¹Ù…' : 'Ø§Ù„ØªØ­Ø§Ù„Ù') : stage.id)}
+                        ? (stage.id === 'education' ? '教育' : stage.id === 'awareness' ? '普法' : stage.id === 'support' ? '援助' : '合作') 
+                        : (isAr ? (stage.id === 'education' ? 'التعليم' : stage.id === 'awareness' ? 'التوعية' : stage.id === 'support' ? 'الدعم' : 'التحالف') : stage.id)}
                     </span>
                   </button>
                 );
@@ -1888,22 +1886,22 @@ function CSRPage({ lang }) {
       <section className="section bg-[var(--color-bg-surface)] border-b border-[var(--color-border)]" id="csr-chapters">
         <div className="container">
           <div className="text-center max-w-2xl mx-auto mb-16">
-            <span className="eyebrow text-brand-gold text-xs uppercase tracking-widest block mb-2">{isAr ? 'Ù…Ø¹Ø±Ø¶ Ù…Ø¨Ø§Ø¯Ø±Ø§ØªÙ†Ø§ Ø§Ù„Ø§Ø¬ØªÙ…Ø§Ø¹ÙŠØ©' : 'CSR CASE DOSSIERS'}</span>
-            <h2 className="text-2xl md:text-3xl font-heading font-bold text-[var(--color-text)]">{isAr ? 'ÙØµÙˆÙ„ Ø§Ù„Ù…Ø³Ø¤ÙˆÙ„ÙŠØ© Ø§Ù„Ø§Ø¬ØªÙ…Ø§Ø¹ÙŠØ© ÙˆØ§Ù„Ø§Ù„ØªØ²Ø§Ù…' : 'Initiatives Showcase & Testimonials'}</h2>
+            <span className="eyebrow text-brand-gold text-xs uppercase tracking-widest block mb-2">{isAr ? 'معرض مبادراتنا الاجتماعية' : 'CSR CASE DOSSIERS'}</span>
+            <h2 className="text-2xl md:text-3xl font-heading font-bold text-[var(--color-text)]">{isAr ? 'فصول المسؤولية الاجتماعية والالتزام' : 'Initiatives Showcase & Testimonials'}</h2>
             <div className="divider bg-brand-gold w-12 h-[2px] mx-auto mt-4"></div>
           </div>
           
           {/* Chapter 1: Philanthropy */}
           <div id="chapter-philanthropy" data-chapter="philanthropy" className="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-32 items-start">
             <div className="lg:col-span-4 sticky top-[120px] bg-[var(--color-bg-card)] border border-[var(--color-border)] p-8 rounded-lg backdrop-blur-md">
-              <span className="text-brand-gold text-[10px] uppercase font-bold tracking-widest block mb-2">{isAr ? 'Ø§Ù„ÙØµÙ„ Ø§Ù„Ø£ÙˆÙ„' : 'CHAPTER ONE'}</span>
-              <h3 className="text-2xl md:text-3xl font-heading font-bold text-[var(--color-text)] mb-4">{isAr ? 'Ø§Ù„Ø¹Ù…Ù„ Ø§Ù„Ø®ÙŠØ±ÙŠ ÙˆØ§Ù„Ø¥Ù†Ø³Ø§Ù†ÙŠ' : 'Philanthropy & Care'}</h3>
+              <span className="text-brand-gold text-[10px] uppercase font-bold tracking-widest block mb-2">{isAr ? 'الفصل الأول' : 'CHAPTER ONE'}</span>
+              <h3 className="text-2xl md:text-3xl font-heading font-bold text-[var(--color-text)] mb-4">{isAr ? 'العمل الخيري والإنساني' : 'Philanthropy & Care'}</h3>
               <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-6">
-                {isAr ? 'Ù†Ø¯Ø¹Ù… Ø§Ù„ÙØ¹Ø§Ù„ÙŠØ§Øª Ø§Ù„Ø®ÙŠØ±ÙŠØ© ÙˆÙ…Ø¨Ø§Ø¯Ø±Ø§Øª Ø±Ø¹Ø§ÙŠØ© Ø§Ù„Ø£Ø³Ø± ÙÙŠ Ø¯ÙˆÙ„Ø© Ø§Ù„Ø¥Ù…Ø§Ø±Ø§ØªØŒ Ù…Ø¹ Ø§Ù„ØªØ±ÙƒÙŠØ² Ø¹Ù„Ù‰ Ø¥Ø´Ø±Ø§Ùƒ Ù…ÙˆØ¸ÙÙŠÙ†Ø§ Ù„Ø¨Ù†Ø§Ø¡ Ø±ÙˆØ§Ø¨Ø· Ø­Ù‚ÙŠÙ‚ÙŠØ©.' : 'Supporting charitable programs and health drives that offer care to local communities in Dubai and across the UAE.'}
+                {isAr ? 'ندعم الفعاليات الخيرية ومبادرات رعاية الأسر في دولة الإمارات، مع التركيز على إشراك موظفينا لبناء روابط حقيقية.' : 'Supporting charitable programs and health drives that offer care to local communities in Dubai and across the UAE.'}
               </p>
               <div className="border-t border-[var(--color-border)] pt-4">
                 <span className="text-brand-gold font-serif text-3xl font-bold"><AnimatedCounter endValue="15+" /></span>
-                <span className="text-[var(--color-text-muted)] text-[10px] block mt-1 uppercase tracking-wider">{isAr ? 'Ù…Ø´Ø§Ø±ÙŠØ¹ Ù…Ø¬ØªÙ…Ø¹ÙŠØ© Ù…ÙƒØªÙ…Ù„Ø©' : 'Completed Community Projects'}</span>
+                <span className="text-[var(--color-text-muted)] text-[10px] block mt-1 uppercase tracking-wider">{isAr ? 'مشاريع مجتمعية مكتملة' : 'Completed Community Projects'}</span>
               </div>
             </div>
             <div className="lg:col-span-8 scroll-stack-container">
@@ -1925,14 +1923,14 @@ function CSRPage({ lang }) {
           {/* Chapter 2: Sustainability */}
           <div id="chapter-sustainability" data-chapter="sustainability" className="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-32 items-start">
             <div className="lg:col-span-4 sticky top-[120px] bg-[var(--color-bg-card)] border border-[var(--color-border)] p-8 rounded-lg backdrop-blur-md">
-              <span className="text-brand-gold text-[10px] uppercase font-bold tracking-widest block mb-2">{isAr ? 'Ø§Ù„ÙØµÙ„ Ø§Ù„Ø«Ø§Ù†ÙŠ' : 'CHAPTER TWO'}</span>
-              <h3 className="text-2xl md:text-3xl font-heading font-bold text-[var(--color-text)] mb-4">{isAr ? 'Ø§Ù„Ø§Ø³ØªØ¯Ø§Ù…Ø© ÙˆØ§Ù„Ø¨ÙŠØ¦Ø©' : 'Sustainability & Operations'}</h3>
+              <span className="text-brand-gold text-[10px] uppercase font-bold tracking-widest block mb-2">{isAr ? 'الفصل الثاني' : 'CHAPTER TWO'}</span>
+              <h3 className="text-2xl md:text-3xl font-heading font-bold text-[var(--color-text)] mb-4">{isAr ? 'الاستدامة والبيئة' : 'Sustainability & Operations'}</h3>
               <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-6">
-                {isAr ? 'Ù†Ù„ØªØ²Ù… Ø¨Ø§Ù„Ù…Ù…Ø§Ø±Ø³Ø§Øª Ø§Ù„ØµØ¯ÙŠÙ‚Ø© Ù„Ù„Ø¨ÙŠØ¦Ø© ÙÙŠ Ù…ÙƒØ§Ù† Ø¹Ù…Ù„Ù†Ø§ ÙˆØªÙ‚Ù„ÙŠÙ„ Ø§Ù„Ø§Ù†Ø¨Ø¹Ø§Ø«Ø§Øª Ø§Ù„ÙƒØ±Ø¨ÙˆÙ†ÙŠØ© Ù…Ù† Ø®Ù„Ø§Ù„ Ø§Ù„ØªØ­ÙˆÙ„ Ø§Ù„Ø±Ù‚Ù…ÙŠ Ø§Ù„ÙƒØ§Ù…Ù„ Ù„Ø®Ø¯Ù…Ø§ØªÙ†Ø§.' : 'Commitment to eco-friendly practices within our workplace, paperless document workflows, and stress management seminars.'}
+                {isAr ? 'نلتزم بالممارسات الصديقة للبيئة في مكان عملنا وتقليل الانبعاثات الكربونية من خلال التحول الرقمي الكامل لخدماتنا.' : 'Commitment to eco-friendly practices within our workplace, paperless document workflows, and stress management seminars.'}
               </p>
               <div className="border-t border-[var(--color-border)] pt-4">
                 <span className="text-brand-gold font-serif text-3xl font-bold"><AnimatedCounter endValue="100%" /></span>
-                <span className="text-[var(--color-text-muted)] text-[10px] block mt-1 uppercase tracking-wider">{isAr ? 'Ø³ÙŠØ± Ø¹Ù…Ù„ Ø±Ù‚Ù…ÙŠ Ø¨Ø§Ù„ÙƒØ§Ù…Ù„' : 'Paperless & Green Audits'}</span>
+                <span className="text-[var(--color-text-muted)] text-[10px] block mt-1 uppercase tracking-wider">{isAr ? 'سير عمل رقمي بالكامل' : 'Paperless & Green Audits'}</span>
               </div>
             </div>
             <div className="lg:col-span-8 scroll-stack-container">
@@ -1954,14 +1952,14 @@ function CSRPage({ lang }) {
           {/* Chapter 3: Empowerment */}
           <div id="chapter-empowerment" data-chapter="empowerment" className="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-16 items-start">
             <div className="lg:col-span-4 sticky top-[120px] bg-[var(--color-bg-card)] border border-[var(--color-border)] p-8 rounded-lg backdrop-blur-md">
-              <span className="text-brand-gold text-[10px] uppercase font-bold tracking-widest block mb-2">{isAr ? 'Ø§Ù„ÙØµÙ„ Ø§Ù„Ø«Ø§Ù„Ø«' : 'CHAPTER THREE'}</span>
-              <h3 className="text-2xl md:text-3xl font-heading font-bold text-[var(--color-text)] mb-4">{isAr ? 'Ø§Ù„ØªÙ…ÙƒÙŠÙ† ÙˆØ§Ù„Ø¯Ø¹Ù… Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠ' : 'Empowerment & Education'}</h3>
+              <span className="text-brand-gold text-[10px] uppercase font-bold tracking-widest block mb-2">{isAr ? 'الفصل الثالث' : 'CHAPTER THREE'}</span>
+              <h3 className="text-2xl md:text-3xl font-heading font-bold text-[var(--color-text)] mb-4">{isAr ? 'التمكين والدعم القانوني' : 'Empowerment & Education'}</h3>
               <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-6">
-                {isAr ? 'Ù†Ø¹Ø²Ø² Ù†Ø´Ø± Ø§Ù„Ù…Ø¹Ø±ÙØ© Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© ÙˆØ¯Ø¹Ù… Ø£ØµØ­Ø§Ø¨ Ø§Ù„Ù…Ø´Ø§Ø±ÙŠØ¹ Ø§Ù„Ù†Ø§Ø´Ø¦Ø© ÙˆØ§Ù„Ø´Ø±ÙƒØ§Øª Ø§Ù„ØµØºÙŠØ±Ø© Ù…Ù† Ø®Ù„Ø§Ù„ Ø¬Ù„Ø³Ø§Øª Ø§Ø³ØªØ´Ø§Ø±ÙŠØ© Ù…Ø¬Ø§Ù†ÙŠØ©.' : 'Fostering knowledge sharing, legal education scholarships, and pro-bono counsel for small business owners.'}
+                {isAr ? 'نعزز نشر المعرفة القانونية ودعم أصحاب المشاريع الناشئة والشركات الصغيرة من خلال جلسات استشارية مجانية.' : 'Fostering knowledge sharing, legal education scholarships, and pro-bono counsel for small business owners.'}
               </p>
               <div className="border-t border-[var(--color-border)] pt-4">
                 <span className="text-brand-gold font-serif text-3xl font-bold"><AnimatedCounter endValue="250+" /></span>
-                <span className="text-[var(--color-text-muted)] text-[10px] block mt-1 uppercase tracking-wider">{isAr ? 'Ø³Ø§Ø¹Ø© Ø§Ø³ØªØ´Ø§Ø±Ø© Ù…Ø¬Ø§Ù†ÙŠØ© Ø³Ù†ÙˆÙŠØ©' : 'Pro-Bono Hours Granted Annually'}</span>
+                <span className="text-[var(--color-text-muted)] text-[10px] block mt-1 uppercase tracking-wider">{isAr ? 'ساعة استشارة مجانية سنوية' : 'Pro-Bono Hours Granted Annually'}</span>
               </div>
             </div>
             <div className="lg:col-span-8 scroll-stack-container">
@@ -1994,25 +1992,25 @@ function CSRPage({ lang }) {
             {/* Right Column: Initiatives Content */}
             <div className="lg:col-span-6">
               <span className="eyebrow text-brand-gold text-xs uppercase tracking-widest block mb-2">
-                {isAr ? 'Ø§Ù„ØªØ­Ø§Ù„Ù ÙˆØ§Ù„Ø§Ù…ØªØ«Ø§Ù„ Ø§Ù„ØªÙ†Ø¸ÙŠÙ…ÙŠ' : 'UN SDG ALIGNMENT'}
+                {isAr ? 'التحالف والامتثال التنظيمي' : 'UN SDG ALIGNMENT'}
               </span>
               <h2 className="text-3xl font-heading font-bold text-[var(--color-text)] mb-6">
-                {isAr ? 'Ù…ÙˆØ§Ø¡Ù…Ø© Ø³ÙŠØ§Ø³Ø§ØªÙ†Ø§ Ù…Ø¹ Ø§Ù„Ù…Ø¹Ø§ÙŠÙŠØ± ÙˆØ§Ù„Ù…Ø³Ø¤ÙˆÙ„ÙŠØ© Ø§Ù„Ø¨ÙŠØ¦ÙŠØ©' : 'UN Social Goals Alliance'}
+                {isAr ? 'مواءمة سياساتنا مع المعايير والمسؤولية البيئية' : 'UN Social Goals Alliance'}
               </h2>
               <div className="divider bg-brand-gold w-12 h-[2px] mb-6"></div>
               <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-6">
                 {isAr
-                  ? 'Ù†Ø­Ø±Øµ ÙÙŠ Ù…Ø¬Ù…ÙˆØ¹Ø© Ù„ÙˆØ¬ÙŠÙƒØ§Ù„ Ø¹Ù„Ù‰ Ù…ÙˆØ§Ø¡Ù…Ø© Ø§Ø³ØªØ±Ø§ØªÙŠØ¬ÙŠØ§ØªÙ†Ø§ ÙˆØ®Ø¯Ù…Ø§ØªÙ†Ø§ Ø§Ù„Ù…Ù‡Ù†ÙŠØ© Ù…Ø¹ Ù…Ø¤Ø´Ø±Ø§Øª Ø§Ù„ØªÙ†Ù…ÙŠØ© Ø§Ù„Ù…Ø³ØªØ¯Ø§Ù…Ø© Ù„Ù„Ø£Ù…Ù… Ø§Ù„Ù…ØªØ­Ø¯Ø©. ÙŠØ´Ù…Ù„ Ø°Ù„Ùƒ ØªÙ‚Ø¯ÙŠÙ… Ø§Ø³ØªØ´Ø§Ø±Ø§Øª Ù…Ø¬Ø§Ù†ÙŠØ© Ù„Ù„Ù…Ø´Ø§Ø±ÙŠØ¹ Ø§Ù„ØµØºÙŠØ±Ø©ØŒ ÙˆØ§Ù„Ø­Ø¯ Ù…Ù† Ø§Ù„Ø§Ø³ØªÙ‡Ù„Ø§Ùƒ Ø§Ù„ÙˆØ±Ù‚ÙŠØŒ ÙˆØªØ±Ø³ÙŠØ® Ø¨ÙŠØ¦Ø© Ø¹Ù…Ù„ ØµØ­ÙŠØ© ÙˆØ¢Ù…Ù†Ø© ØªØ¯Ø¹Ù… Ø§Ù„Ø³Ù„Ø§Ù…Ø© ÙˆØ§Ù„Ù†Ù…Ùˆ.'
+                  ? 'نحرص في مجموعة لوجيكال على مواءمة استراتيجياتنا وخدماتنا المهنية مع مؤشرات التنمية المستدامة للأمم المتحدة. يشمل ذلك تقديم استشارات مجانية للمشاريع الصغيرة، والحد من الاستهلاك الورقي، وترسيخ بيئة عمل صحية وآمنة تدعم السلامة والنمو.'
                   : 'At Lawgical Group, we align our corporate parameters with the United Nations Sustainable Development Goals. We extend pro bono aid to micro-enterprises, secure eco-friendly workplace practices, and operate fully digital paperless contract setups.'}
               </p>
               <div className="flex flex-col gap-3">
                 {[
-                  { labelEn: 'Pro Bono setup assistance for micro-retailers', labelAr: 'Ù…Ø³Ø§Ø¹Ø¯Ø© Ù…Ø¬Ø§Ù†ÙŠØ© ÙÙŠ ØªØ£Ø³ÙŠØ³ Ø§Ù„Ù…Ø´Ø§Ø±ÙŠØ¹ Ù…ØªÙ†Ø§Ù‡ÙŠØ© Ø§Ù„ØµØºØ±' },
-                  { labelEn: '100% paperless document workflow audit', labelAr: 'Ø³ÙŠØ± Ø¹Ù…Ù„ Ø±Ù‚Ù…ÙŠ Ù…ØªÙƒØ§Ù…Ù„ Ø¨Ù†Ø³Ø¨Ø© 100Ùª Ø®Ø§Ù„ÙŠ Ù…Ù† Ø§Ù„Ø£ÙˆØ±Ø§Ù‚' },
-                  { labelEn: 'Wellness support & health workshops for employees', labelAr: 'ÙˆØ±Ø´ Ø¹Ù…Ù„ ØµØ­ÙŠØ© Ù…ØªÙˆØ§ØµÙ„Ø© ÙˆØ¯Ø¹Ù… Ù†ÙØ³ÙŠ Ù„Ù„Ù…ÙˆØ¸ÙÙŠÙ†' }
+                  { labelEn: 'Pro Bono setup assistance for micro-retailers', labelAr: 'مساعدة مجانية في تأسيس المشاريع متناهية الصغر' },
+                  { labelEn: '100% paperless document workflow audit', labelAr: 'سير عمل رقمي متكامل بنسبة 100٪ خالي من الأوراق' },
+                  { labelEn: 'Wellness support & health workshops for employees', labelAr: 'ورش عمل صحية متواصلة ودعم نفسي للموظفين' }
                 ].map((item, idx) => (
                   <div key={idx} className="flex gap-3 items-center">
-                    <span className="text-brand-gold text-xs">âœ¦</span>
+                    <span className="text-brand-gold text-xs">✦</span>
                     <span className="text-xs text-[var(--color-text-muted)]">{isAr ? item.labelAr : item.labelEn}</span>
                   </div>
                 ))}
@@ -2030,7 +2028,7 @@ function GlobalCollaborationMap() {
   const cy = 150;
 
   const pins = [
-    { id: 'dubai', name: 'Dubai HQ', x: cx, y: cy, label: 'ðŸ“ Dubai' },
+    { id: 'dubai', name: 'Dubai HQ', x: cx, y: cy, label: '📍 Dubai' },
     { id: 'london', name: 'London Desk', x: 180, y: 90, label: 'London' },
     { id: 'newyork', name: 'New York Desk', x: 80, y: 110, label: 'New York' },
     { id: 'singapore', name: 'Singapore Desk', x: 360, y: 195, label: 'Singapore' },
@@ -2107,77 +2105,77 @@ function LLAPage({ lang }) {
   const [expandedRegion, setExpandedRegion] = useState(null);
 
   const trackerSections = [
-    { id: 'lla-hero', labelEn: 'Global Initiative', labelAr: 'Ø§Ù„Ù…Ø¨Ø§Ø¯Ø±Ø© Ø§Ù„Ø¹Ø§Ù„Ù…ÙŠØ©', labelZh: 'å…¨çƒåä½œå€¡è®®' },
-    { id: 'lla-network', labelEn: 'Global Network', labelAr: 'Ø§Ù„Ø´Ø¨ÙƒØ© Ø§Ù„Ø¹Ø§Ù„Ù…ÙŠØ©', labelZh: 'å…¨çƒåä½œç½‘ç»œ' },
-    { id: 'lla-leadership', labelEn: 'LLA Counsel', labelAr: 'Ù…Ø¬Ù„Ø³ Ø§Ù„Ø¥Ø¯Ø§Ø±Ø©', labelZh: 'LLAç†äº‹ä¼š' },
-    { id: 'lla-collaboration', labelEn: 'Global Map', labelAr: 'Ø®Ø±ÙŠØ·Ø© Ø§Ù„ØªØ¹Ø§ÙˆÙ†', labelZh: 'å…¨çƒåˆä½œç‰ˆå›¾' },
-    { id: 'lla-form', labelEn: 'Partnership Registration', labelAr: 'Ø·Ù„Ø¨ Ø§Ù„Ø¹Ø¶ÙˆÙŠØ©', labelZh: 'åˆä¼™äººæ³¨å†Œ' }
+    { id: 'lla-hero', labelEn: 'Global Initiative', labelAr: 'المبادرة العالمية', labelZh: '全球协作倡议' },
+    { id: 'lla-network', labelEn: 'Global Network', labelAr: 'الشبكة العالمية', labelZh: '全球协作网络' },
+    { id: 'lla-leadership', labelEn: 'LLA Counsel', labelAr: 'مجلس الإدارة', labelZh: 'LLA理事会' },
+    { id: 'lla-collaboration', labelEn: 'Global Map', labelAr: 'خريطة التعاون', labelZh: '全球合作版图' },
+    { id: 'lla-form', labelEn: 'Partnership Registration', labelAr: 'طلب العضوية', labelZh: '合伙人注册' }
   ];
 
   const regions = [
     {
       id: 'gcc',
       titleEn: 'GCC Desk',
-      titleAr: 'Ù…ÙƒØªØ¨ Ø¯ÙˆÙ„ Ù…Ø¬Ù„Ø³ Ø§Ù„ØªØ¹Ø§ÙˆÙ† Ø§Ù„Ø®Ù„ÙŠØ¬ÙŠ',
-      titleZh: 'æµ·åˆä¼šï¼ˆGCCï¼‰ä¸šåŠ¡éƒ¨',
+      titleAr: 'مكتب دول مجلس التعاون الخليجي',
+      titleZh: '海合会（GCC）业务部',
       tagEn: 'Regional Headquarters',
-      tagAr: 'Ø§Ù„Ù…Ù‚Ø± Ø§Ù„Ø¥Ù‚Ù„ÙŠÙ…ÙŠ Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠ',
-      tagZh: 'åŒºåŸŸæ€»éƒ¨',
-      lead: isAr ? 'Ø¯. Ø·Ø§Ø±Ù‚ Ø§Ù„Ù…Ù†ØµÙˆØ±' : (isZh ? 'å¡”é‡Œå…‹Â·é˜¿å°”Â·æ›¼è‹å°” åšå£«' : 'Dr. Tariq Al Mansoor'),
+      tagAr: 'المقر الإقليمي الرئيسي',
+      tagZh: '区域总部',
+      lead: isAr ? 'د. طارق المنصور' : (isZh ? '塔里克·阿尔·曼苏尔 博士' : 'Dr. Tariq Al Mansoor'),
       descEn: 'Centrally based in Dubai. Oversees and directs pre-litigation notifications, civil execution enforcement, and asset tracking files across the UAE, KSA, Oman, Qatar, Kuwait, and Bahrain.',
-      descAr: 'ÙŠÙ‚Ø¹ Ù…Ù‚Ø±Ù‡ ÙÙŠ Ø¯Ø¨ÙŠ. ÙŠØ´Ø±Ù ÙˆÙŠÙˆØ¬Ù‡ Ø¥Ø®Ø·Ø§Ø±Ø§Øª Ù…Ø§ Ù‚Ø¨Ù„ Ø§Ù„ØªÙ‚Ø§Ø¶ÙŠØŒ ÙˆØªØ¯Ø§Ø¨ÙŠØ± Ø§Ù„ØªÙ†ÙÙŠØ° Ø§Ù„Ù…Ø¯Ù†ÙŠØŒ ÙˆÙ…Ù„ÙØ§Øª ØªØªØ¨Ø¹ Ø§Ù„Ø£ØµÙˆÙ„ ÙÙŠ Ø§Ù„Ø¥Ù…Ø§Ø±Ø§ØªØŒ Ø§Ù„Ø³Ø¹ÙˆØ¯ÙŠØ©ØŒ Ø¹Ù…Ø§Ù†ØŒ Ù‚Ø·Ø±ØŒ Ø§Ù„ÙƒÙˆÙŠØªØŒ ÙˆØ§Ù„Ø¨Ø­Ø±ÙŠÙ†.',
-      descZh: 'è®¾äºŽé˜¿è”é…‹è¿ªæ‹œæ€»éƒ¨ã€‚è´Ÿè´£ç›‘ç£å’ŒæŒ‡å¯¼é˜¿è”é…‹ã€æ²™ç‰¹é˜¿æ‹‰ä¼¯ã€é˜¿æ›¼ã€å¡å¡”å°”ã€ç§‘å¨ç‰¹å’Œå·´æž—ç­‰æµ·åˆä¼šæˆå‘˜å›½çš„è¯‰å‰é€šçŸ¥ã€æ°‘äº‹æ‰§è¡ŒåŠèµ„äº§è¿½è¸ªç­‰äº‹å®œã€‚',
-      connections: isAr ? ['Ø£ÙˆØ±ÙˆØ¨Ø§', 'Ø¢Ø³ÙŠØ§ ÙˆØ§Ù„Ù…Ø­ÙŠØ· Ø§Ù„Ù‡Ø§Ø¯Ø¦', 'Ø§Ù„Ø£Ù…Ø±ÙŠÙƒÙŠØªÙŠÙ†'] : (isZh ? ['æ¬§æ´²', 'äºšå¤ª', 'ç¾Žæ´²'] : ['Europe', 'Asia Pacific', 'Americas'])
+      descAr: 'يقع مقره في دبي. يشرف ويوجه إخطارات ما قبل التقاضي، وتدابير التنفيذ المدني، وملفات تتبع الأصول في الإمارات، السعودية، عمان، قطر، الكويت، والبحرين.',
+      descZh: '设于阿联酋迪拜总部。负责监督和指导阿联酋、沙特阿拉伯、阿曼、卡塔尔、科威特和巴林等海合会成员国的诉前通知、民事执行及资产追踪等事宜。',
+      connections: isAr ? ['أوروبا', 'آسيا والمحيط الهادئ', 'الأمريكيتين'] : (isZh ? ['欧洲', '亚太', '美洲'] : ['Europe', 'Asia Pacific', 'Americas'])
     },
     {
       id: 'europe',
       titleEn: 'Europe Desk',
-      titleAr: 'Ù…ÙƒØªØ¨ Ø£ÙˆØ±ÙˆØ¨Ø§ ÙˆØ§Ù„Ø´Ø±ÙŠÙƒ Ø§Ù„Ø¯ÙˆÙ„ÙŠ',
-      titleZh: 'æ¬§æ´²ä¸šåŠ¡éƒ¨',
+      titleAr: 'مكتب أوروبا والشريك الدولي',
+      titleZh: '欧洲业务部',
       tagEn: 'Cross-Border Enforcement',
-      tagAr: 'Ø¥Ù†ÙØ§Ø° Ø§Ù„Ù‚Ø§Ù†ÙˆÙ† Ø¹Ø§Ø¨Ø± Ø§Ù„Ø­Ø¯ÙˆØ¯',
-      tagZh: 'è·¨å¢ƒæ‰§è¡Œ',
-      lead: isAr ? 'Ø¥Ù„ÙŠØ²Ø§Ø¨ÙŠØ« Ø³ØªÙŠØ±Ù„ÙŠÙ†Øº' : (isZh ? 'ä¼Šä¸½èŽŽç™½Â·æ–¯ç‰¹æž—' : 'Elizabeth Sterling'),
+      tagAr: 'إنفاذ القانون عابر الحدود',
+      tagZh: '跨境执行',
+      lead: isAr ? 'إليزابيث ستيرلينغ' : (isZh ? '伊丽莎白·斯特林' : 'Elizabeth Sterling'),
       descEn: 'Liaison office operating in London & Paris. Coordinates transnational asset recoveries, financial compliance advisory, and multi-jurisdictional enforcement treaties between European bodies and GCC jurisdictions.',
-      descAr: 'Ù…ÙƒØªØ¨ Ø§ØªØµØ§Ù„ ÙŠÙ†Ø´Ø· ÙÙŠ Ù„Ù†Ø¯Ù† ÙˆØ¨Ø§Ø±ÙŠØ³. ÙŠÙ†Ø³Ù‚ Ø§Ø³ØªØ±Ø¯Ø§Ø¯ Ø§Ù„Ø£ØµÙˆÙ„ Ø¹Ø¨Ø± Ø§Ù„Ø­Ø¯ÙˆØ¯ØŒ ÙˆØ§Ù„Ø§Ø³ØªØ´Ø§Ø±Ø§Øª Ø§Ù„Ù…Ø§Ù„ÙŠØ©ØŒ ÙˆÙ…Ø¹Ø§Ù‡Ø¯Ø§Øª Ø§Ù„Ø¥Ù†ÙØ§Ø° Ø¨ÙŠÙ† Ø§Ù„Ù‡ÙŠØ¦Ø§Øª Ø§Ù„Ø£ÙˆØ±ÙˆØ¨ÙŠØ© ÙˆØ§Ù„Ø¬Ù‡Ø§Øª Ø§Ù„Ù‚Ø¶Ø§Ø¦ÙŠØ© ÙÙŠ Ø§Ù„Ø®Ù„ÙŠØ¬.',
-      descZh: 'è®¾äºŽè‹±å›½ä¼¦æ•¦åŠæ³•å›½å·´é»Žçš„è”ç»œåŠžå…¬å®¤ã€‚åè°ƒæ¬§æ´²æœºæž„ä¸Žæµ·åˆä¼šå¸æ³•ç®¡è¾–åŒºä¹‹é—´çš„è·¨å›½èµ„äº§æ”¶å›žã€é‡‘èžåˆè§„å’¨è¯¢ä»¥åŠå¤šå¸æ³•ç®¡è¾–åŒºæ‰§è¡Œåå®šã€‚',
-      connections: isAr ? ['Ù…Ø¬Ù„Ø³ Ø§Ù„ØªØ¹Ø§ÙˆÙ† Ø§Ù„Ø®Ù„ÙŠØ¬ÙŠ', 'Ø§Ù„Ø£Ù…Ø±ÙŠÙƒÙŠØªÙŠÙ†'] : (isZh ? ['æµ·åˆä¼š', 'ç¾Žæ´²'] : ['GCC', 'Americas'])
+      descAr: 'مكتب اتصال ينشط في لندن وباريس. ينسق استرداد الأصول عبر الحدود، والاستشارات المالية، ومعاهدات الإنفاذ بين الهيئات الأوروبية والجهات القضائية في الخليج.',
+      descZh: '设于英国伦敦及法国巴黎的联络办公室。协调欧洲机构与海合会司法管辖区之间的跨国资产收回、金融合规咨询以及多司法管辖区执行协定。',
+      connections: isAr ? ['مجلس التعاون الخليجي', 'الأمريكيتين'] : (isZh ? ['海合会', '美洲'] : ['GCC', 'Americas'])
     },
     {
       id: 'asia',
       titleEn: 'Asia Pacific Desk',
-      titleAr: 'Ù…ÙƒØªØ¨ Ø¢Ø³ÙŠØ§ ÙˆØ§Ù„Ù…Ø­ÙŠØ· Ø§Ù„Ù‡Ø§Ø¯Ø¦',
-      titleZh: 'äºšå¤ªä¸šåŠ¡éƒ¨',
+      titleAr: 'مكتب آسيا والمحيط الهادئ',
+      titleZh: '亚太业务部',
       tagEn: 'Trade & Maritime Commerce',
-      tagAr: 'Ø§Ù„ØªØ¬Ø§Ø±Ø© ÙˆØ§Ù„Ù†Ù‚Ù„ Ø§Ù„Ø¨Ø­Ø±ÙŠ',
-      tagZh: 'è´¸æ˜“ä¸Žæµ·äº‹å•†ä¸š',
-      lead: isAr ? 'ÙƒÙ†Ø¬ÙŠ ØªØ§Ù†Ø§ÙƒØ§' : (isZh ? 'ç”°ä¸­å¥äºŒ' : 'Kenji Tanaka'),
+      tagAr: 'التجارة والنقل البحري',
+      tagZh: '贸易与海事商业',
+      lead: isAr ? 'كنجي تاناكا' : (isZh ? '田中健二' : 'Kenji Tanaka'),
       descEn: 'Centered in Singapore & Mumbai. Focuses on joint venture advisory, commercial contract breaches, maritime cargo claims, and trade finance default recovery across East and South Asia.',
-      descAr: 'ÙŠØ±ØªÙƒØ² ÙÙŠ Ø³Ù†ØºØ§ÙÙˆØ±Ø© ÙˆÙ…ÙˆÙ…Ø¨Ø§ÙŠ. ÙŠØ±ÙƒØ² Ø¹Ù„Ù‰ Ø§Ø³ØªØ´Ø§Ø±Ø§Øª Ø§Ù„Ù…Ø´Ø§Ø±ÙŠØ¹ Ø§Ù„Ù…Ø´ØªØ±ÙƒØ©ØŒ ÙˆØ®Ø±Ù‚ Ø§Ù„Ø¹Ù‚ÙˆØ¯ Ø§Ù„ØªØ¬Ø§Ø±ÙŠØ©ØŒ ÙˆÙ…Ø·Ø§Ù„Ø¨Ø§Øª Ø§Ù„Ø´Ø­Ù† Ø§Ù„Ø¨Ø­Ø±ÙŠØŒ ÙˆØªØ­ØµÙŠÙ„ ØªØ¹Ø«Ø± Ø§Ù„ØªÙ…ÙˆÙŠÙ„ Ø§Ù„ØªØ¬Ø§Ø±ÙŠ ÙÙŠ Ø´Ø±Ù‚ ÙˆØ¬Ù†ÙˆØ¨ Ø¢Ø³ÙŠØ§.',
-      descZh: 'ä»¥æ–°åŠ å¡å’Œå°åº¦å­Ÿä¹°ä¸ºä¸­å¿ƒã€‚é‡ç‚¹å¤„ç†ä¸œäºšåŠå—äºšåœ°åŒºçš„åˆèµ„ä¼ä¸šå’¨è¯¢ã€å•†äº‹åˆåŒè¿çº¦ã€æµ·äº‹è´§è¿ç´¢èµ”ä»¥åŠè´¸æ˜“èžèµ„è¿çº¦æ”¶å›žã€‚',
-      connections: isAr ? ['Ù…Ø¬Ù„Ø³ Ø§Ù„ØªØ¹Ø§ÙˆÙ† Ø§Ù„Ø®Ù„ÙŠØ¬ÙŠ', 'Ø£ÙˆØ±ÙˆØ¨Ø§'] : (isZh ? ['æµ·åˆä¼š', 'æ¬§æ´²'] : ['GCC', 'Europe'])
+      descAr: 'يرتكز في سنغافورة ومومباي. يركز على استشارات المشاريع المشتركة، وخرق العقود التجارية، ومطالبات الشحن البحري، وتحصيل تعثر التمويل التجاري في شرق وجنوب آسيا.',
+      descZh: '以新加坡和印度孟买为中心。重点处理东亚及南亚地区的合资企业咨询、商事合同违约、海事货运索赔以及贸易融资违约收回。',
+      connections: isAr ? ['مجلس التعاون الخليجي', 'أوروبا'] : (isZh ? ['海合会', '欧洲'] : ['GCC', 'Europe'])
     },
     {
       id: 'americas',
       titleEn: 'Americas Desk',
-      titleAr: 'Ù…ÙƒØªØ¨ Ø§Ù„Ø£Ù…Ø±ÙŠÙƒÙŠØªÙŠÙ† ÙˆØ§Ù„Ø§Ù…ØªØ«Ø§Ù„',
-      titleZh: 'ç¾Žæ´²ä¸šåŠ¡éƒ¨',
+      titleAr: 'مكتب الأمريكيتين والامتثال',
+      titleZh: '美洲业务部',
       tagEn: 'Corporate Setup & Compliance',
-      tagAr: 'ØªØ£Ø³ÙŠØ³ Ø§Ù„Ø´Ø±ÙƒØ§Øª ÙˆØ§Ù„Ø§Ù…ØªØ«Ø§Ù„',
-      tagZh: 'ä¼ä¸šè®¾ç«‹ä¸Žåˆè§„',
-      lead: isAr ? 'Ù…Ø§Ø±ÙƒÙˆØ³ ÙØ§Ù†Ø³' : (isZh ? 'é©¬åº“æ–¯Â·å‡¡æ–¯' : 'Marcus Vance'),
+      tagAr: 'تأسيس الشركات والامتثال',
+      tagZh: '企业设立与合规',
+      lead: isAr ? 'ماركوس فانس' : (isZh ? '马库斯·凡斯' : 'Marcus Vance'),
       descEn: 'Partner liaison based in New York. Facilitates international corporate setup, ADR dispute management, enforcement of international arbitration rewards, and US-GCC regulatory compliance audits.',
-      descAr: 'Ø´Ø±ÙŠÙƒ Ø§ØªØµØ§Ù„ Ù…Ù‚Ø±Ù‡ Ù†ÙŠÙˆÙŠÙˆØ±Ùƒ. ÙŠØ³Ù‡Ù„ Ø§Ù„ØªØ£Ø³ÙŠØ³ Ø§Ù„Ø¯ÙˆÙ„ÙŠ Ù„Ù„Ø´Ø±ÙƒØ§ØªØŒ ÙˆØ¥Ø¯Ø§Ø±Ø© Ù…Ù†Ø§Ø²Ø¹Ø§Øª Ø§Ù„ØªØ­ÙƒÙŠÙ… Ø§Ù„Ø¨Ø¯ÙŠÙ„Ø©ØŒ ÙˆØ¥Ù†ÙØ§Ø° Ø£Ø­ÙƒØ§Ù… Ø§Ù„ØªØ­ÙƒÙŠÙ… Ø§Ù„Ø¯ÙˆÙ„ÙŠØ©ØŒ ÙˆÙ…Ø±Ø§Ø¬Ø¹Ø§Øª Ø§Ù„Ø§Ù…ØªØ«Ø§Ù„ Ø§Ù„ØªÙ†Ø¸ÙŠÙ…ÙŠ.',
-      descZh: 'è®¾äºŽç¾Žå›½çº½çº¦çš„è”ç»œå¤„ã€‚ååŠ©å›½é™…ä¼ä¸šè®¾ç«‹ã€æ›¿ä»£äº‰è®®è§£å†³ï¼ˆADRï¼‰ç®¡ç†ã€å›½é™…ä»²è£è£å†³æ‰§è¡Œä»¥åŠç¾Žæ¹¾-æµ·åˆä¼šç›‘ç®¡åˆè§„å®¡è®¡ã€‚',
-      connections: isAr ? ['Ù…Ø¬Ù„Ø³ Ø§Ù„ØªØ¹Ø§ÙˆÙ† Ø§Ù„Ø®Ù„ÙŠØ¬ÙŠ', 'Ø£ÙˆØ±ÙˆØ¨Ø§'] : (isZh ? ['æµ·åˆä¼š', 'æ¬§æ´²'] : ['GCC', 'Europe'])
+      descAr: 'شريك اتصال مقره نيويورك. يسهل التأسيس الدولي للشركات، وإدارة منازعات التحكيم البديلة، وإنفاذ أحكام التحكيم الدولية، ومراجعات الامتثال التنظيمي.',
+      descZh: '设于美国纽约的联络处。协助国际企业设立、替代争议解决（ADR）管理、国际仲裁裁决执行以及美湾-海合会监管合规审计。',
+      connections: isAr ? ['مجلس التعاون الخليجي', 'أوروبا'] : (isZh ? ['海合会', '欧洲'] : ['GCC', 'Europe'])
     }
   ];
 
   const regionNodes = [
-    { id: 'gcc', label: isZh ? 'æµ·åˆä¼šä¸šåŠ¡éƒ¨' : (isAr ? 'Ù…ÙƒØªØ¨ Ø§Ù„Ø®Ù„ÙŠØ¬' : 'GCC Desk'), x: 420, y: 220 },
-    { id: 'europe', label: isZh ? 'æ¬§æ´²ä¸šåŠ¡éƒ¨' : (isAr ? 'Ù…ÙƒØªØ¨ Ø£ÙˆØ±ÙˆØ¨Ø§' : 'Europe Desk'), x: 270, y: 130 },
-    { id: 'asia', label: isZh ? 'äºšå¤ªä¸šåŠ¡éƒ¨' : (isAr ? 'Ù…ÙƒØªØ¨ Ø¢Ø³ÙŠØ§' : 'Asia Pacific'), x: 480, y: 180 },
-    { id: 'americas', label: isZh ? 'ç¾Žæ´²ä¸šåŠ¡éƒ¨' : (isAr ? 'Ù…ÙƒØªØ¨ Ø§Ù„Ø£Ù…Ø±ÙŠÙƒÙŠØªÙŠÙ†' : 'Americas Desk'), x: 120, y: 180 }
+    { id: 'gcc', label: isZh ? '海合会业务部' : (isAr ? 'مكتب الخليج' : 'GCC Desk'), x: 420, y: 220 },
+    { id: 'europe', label: isZh ? '欧洲业务部' : (isAr ? 'مكتب أوروبا' : 'Europe Desk'), x: 270, y: 130 },
+    { id: 'asia', label: isZh ? '亚太业务部' : (isAr ? 'مكتب آسيا' : 'Asia Pacific'), x: 480, y: 180 },
+    { id: 'americas', label: isZh ? '美洲业务部' : (isAr ? 'مكتب الأمريكيتين' : 'Americas Desk'), x: 120, y: 180 }
   ];
 
   const lines = [
@@ -2188,35 +2186,35 @@ function LLAPage({ lang }) {
     { from: 'europe', to: 'asia' }
   ];
 
-  const leaders = [
+    const leaders = [
     {
-      name: isAr ? 'Ø¯. Ø·Ø§Ø±Ù‚ Ø§Ù„Ù…Ù†ØµÙˆØ±' : (isZh ? 'å¡”é‡Œå…‹Â·é˜¿å°”Â·æ›¼è‹å°” åšå£«' : 'Dr. Tariq Al Mansoor'),
-      role: isAr ? 'Ø±Ø¦ÙŠØ³ Ù…Ø¬Ù„Ø³ LLA' : (isZh ? 'LLA ç†äº‹ä¼šä¸»å¸­' : 'Chairman, LLA Council'),
+      name: isAr ? 'د. عيسى النعيمي' : (isZh ? '埃萨·阿尔·努艾米 博士' : 'Dr. Essa Al Nuaimi'),
+      role: isAr ? 'شريك ومحامي إماراتي' : (isZh ? '合伙人及阿联酋出庭律师' : 'Partner & UAE Advocate'),
       desc: isAr 
-        ? 'Ø®Ø¨ÙŠØ± ÙÙŠ Ù‚Ø§Ù†ÙˆÙ† Ø§Ù„Ø¥Ø¬Ø±Ø§Ø¡Ø§Øª Ø§Ù„Ù…Ø¯Ù†ÙŠØ© ÙÙŠ Ø¯ÙˆÙ„ Ø§Ù„Ø®Ù„ÙŠØ¬ ÙˆØ§Ù„ØªØ­ÙƒÙŠÙ… Ø§Ù„Ø¯ÙˆÙ„ÙŠ.'
+        ? 'متخصص في التقاضي التجاري والمدني بخبرة تزيد عن 30 عاماً.'
         : (isZh 
-            ? 'æµ·åˆä¼šï¼ˆGCCï¼‰æ°‘äº‹è¯‰è®¼æ³•ä¸Žå›½é™…ä»²è£é¢†åŸŸä¸“å®¶ã€‚'
-            : 'Expert in GCC Civil Procedure Law and International Arbitration.'),
+            ? '商业及民事诉讼领域专家，拥有 30 多年代表客户并在法庭上维护其利益的经验。'
+            : 'Specializes in commercial and civil litigation with over 30 years of experience.'),
       img: '/images/portraits/essa-al-nuaimi.png'
     },
     {
-      name: isAr ? 'Ø¥Ù„ÙŠØ²Ø§Ø¨ÙŠØ« Ø³ØªÙŠØ±Ù„ÙŠÙ†Øº' : (isZh ? 'ä¼Šä¸½èŽŽç™½Â·æ–¯ç‰¹æž—' : 'Elizabeth Sterling'),
-      role: isAr ? 'Ù…Ø¯ÙŠØ±Ø© Ù…ÙƒØªØ¨ Ø§Ù„Ø§ØªØµØ§Ù„ Ø§Ù„Ø£ÙˆØ±ÙˆØ¨ÙŠ' : (isZh ? 'æ¬§æ´²è”ç»œå¤„æ€»ç›‘' : 'Director, European Liaison'),
+      name: isAr ? 'فاطمة سلام' : (isZh ? '法蒂玛·萨拉姆' : 'Fathima Salam'),
+      role: isAr ? 'مدير العمليات' : (isZh ? '运营总监' : 'Head of Operations'),
       desc: isAr
-        ? 'Ø®Ø¨Ø±Ø© ØªØ²ÙŠØ¯ Ø¹Ù† 18 Ø¹Ø§Ù…Ø§Ù‹ ÙÙŠ ØªØ³ÙˆÙŠØ© Ù…Ù†Ø§Ø²Ø¹Ø§Øª Ø§Ù„Ø¹Ù…Ù„Ø§Ø¡ ÙˆØ§Ù„ØªØ­ØµÙŠÙ„ Ø¹Ø§Ø¨Ø± Ù„Ù„Ø­Ø¯ÙˆØ¯.'
+        ? 'خبرة تزيد عن 14 عاماً في القطاع المصرفي وإدارة الديون.'
         : (isZh
-            ? 'åœ¨ç§äººå®¢æˆ·äº‰è®®è§£å†³å’Œè·¨å¢ƒå€ºåŠ¡å›žæ”¶é¢†åŸŸæ‹¥æœ‰è¶…è¿‡18å¹´çš„ä¸°å¯Œæ‰§ä¸šç»éªŒã€‚'
-            : 'Over 18 years in private client dispute resolution and cross-border collections.'),
+            ? '在阿联酋银行、法律及债务管理领域拥有 14 年的丰富经验。'
+            : '14 years of extensive experience in Banking, Legal, and Debt Management sectors.'),
       img: '/images/portraits/fathima-salam.png'
     },
     {
-      name: isAr ? 'ÙƒÙ†Ø¬ÙŠ ØªØ§Ù†Ø§ÙƒØ§' : (isZh ? 'ç”°ä¸­å¥äºŒ' : 'Kenji Tanaka'),
-      role: isAr ? 'Ø±Ø¦ÙŠØ³ Ù…ÙƒØªØ¨ Ø§Ù„ØªØ¬Ø§Ø±Ø© Ù„Ø¢Ø³ÙŠØ§ ÙˆØ§Ù„Ù…Ø­ÙŠØ· Ø§Ù„Ù‡Ø§Ø¯Ø¦' : (isZh ? 'äºšå¤ªè´¸æ˜“éƒ¨ä¸»ç®¡' : 'Head, Asia Pacific Trade Desk'),
+      name: isAr ? 'عبدالرحمن بركات' : (isZh ? '阿卜杜勒·拉赫曼·巴拉卡特' : 'AbdelRehman Atef Barakat'),
+      role: isAr ? 'مسؤول تحصيل الديون' : (isZh ? '债务收回主任' : 'Collection Officer'),
       desc: isAr
-        ? 'Ù…ØªØ®ØµØµ ÙÙŠ Ø§Ù„Ù‚Ø§Ù†ÙˆÙ† Ø§Ù„Ø¨Ø­Ø±ÙŠ ÙˆÙ…Ù†Ø§Ø²Ø¹Ø§Øª Ø§Ù„Ø§Ø³ØªØ«Ù…Ø§Ø± Ø§Ù„ØªØ¬Ø§Ø±ÙŠ Ø¹Ø§Ø¨Ø± Ø§Ù„Ø­Ø¯ÙˆØ¯.'
+        ? 'متخصص في التفاوض وتحصيل الديون بطرق استراتيجية.'
         : (isZh
-            ? 'æµ·å•†æ³•åŠè·¨å¢ƒå•†ä¸šæŠ•èµ„äº‰è®®è§£å†³ä¸“å®¶ã€‚'
-            : 'Specialist in maritime law and cross-border commercial investment disputes.'),
+            ? '精通阿拉伯语与英语，擅长实施战略性债务催收，并通过实地走访与客户直接沟通。'
+            : 'Skilled debt collection officer from Egypt, excelling in strategic debt recovery and client negotiation.'),
       img: '/images/portraits/abdelrehman-barakat.png'
     }
   ];
@@ -2255,68 +2253,68 @@ function LLAPage({ lang }) {
       submitBtn: 'Submit Application'
     },
     ar: {
-      eyebrow: 'Ø§Ù„ØªØ¹Ø§ÙˆÙ† Ø§Ù„Ø¯ÙˆÙ„ÙŠ',
-      title: 'Ø¬Ù…Ø¹ÙŠØ© Ù„ÙˆØ¬ÙŠÙƒØ§Ù„ Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© (LLA)',
-      desc: 'Ø¬Ù…Ø¹ÙŠØ© Ù„ÙˆØ¬ÙŠÙƒØ§Ù„ Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ù‡ÙŠ Ù…Ø¨Ø§Ø¯Ø±Ø© Ù…Ù† Ù…Ø¬Ù…ÙˆØ¹Ø© Ù„ÙˆØ¬ÙŠÙƒØ§Ù„ Ø­ÙŠØ« Ù†Ø±ØªØ¨Ø· Ø¨Ø§Ù„Ø®Ø¨ÙŠØ± (Ù…Ø­Ø§Ù…ÙˆÙ†ØŒ Ù…Ø³ØªØ´Ø§Ø±ÙˆÙ† Ù‚Ø§Ù†ÙˆÙ†ÙŠÙˆÙ† Ù„Ù„Ø´Ø±ÙƒØ§ØªØŒ Ø£Ø®ØµØ§Ø¦ÙŠÙˆ ØªØ­ØµÙŠÙ„ ÙˆÙ…Ø³ØªØ´Ø§Ø±ÙˆÙ†) Ø­ÙˆÙ„ Ø§Ù„Ø¹Ø§Ù„Ù… ÙÙŠ Ø£ÙƒØ«Ø± Ù…Ù† 130 Ø¯ÙˆÙ„Ø©.',
-      netEyebrow: 'Ù…ÙƒØ§ØªØ¨ Ø§Ù„ØªÙ†Ø³ÙŠÙ‚ Ø§Ù„Ø¹Ø§Ù„Ù…ÙŠØ©',
-      netTitle: 'ØªÙƒØ§Ù…Ù„ Ù‚Ø§Ù†ÙˆÙ†ÙŠ Ø¹Ø§Ø¨Ø± Ù„Ù„Ù‚Ø§Ø±Ø§Øª',
-      leadLabel: 'Ø§Ù„Ù…Ù†Ø³Ù‚ Ø§Ù„Ø±Ø¦ÙŠØ³ÙŠ:',
-      connLabel: 'Ø§Ù„Ù…ÙƒØ§ØªØ¨ Ø§Ù„Ø´Ø±ÙŠÙƒØ©:',
-      leadEyebrow: 'Ù…Ø¬Ù„Ø³ Ø¬Ù…Ø¹ÙŠØ© Ù„ÙˆØ¬ÙŠÙƒØ§Ù„',
-      leadTitle: 'Ø´Ø±Ø§ÙƒØ§Øª Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ø¨Ø¥Ø´Ø±Ø§Ù Ø®Ø¨Ø±Ø§Ø¡',
-      collEyebrow: 'ØªÙƒØ§Ù…Ù„ ÙˆØªØ­ØµÙŠÙ„ Ø¹Ø§Ø¨Ø± Ù„Ù„Ø­Ø¯ÙˆØ¯',
-      collTitle: 'Ø´Ø¨ÙƒØ© Ø¥Ù†ÙØ§Ø° Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ø³Ø±ÙŠØ¹Ø© ÙˆØ¹Ø§Ø¨Ø±Ø© Ù„Ù„Ø­Ø¯ÙˆØ¯',
-      collDesc: 'Ù…Ù† Ø®Ù„Ø§Ù„ Ø±Ø¨Ø· Ù…ÙƒØ§ØªØ¨ Ø§Ù„ØªÙ†Ø³ÙŠÙ‚ ÙˆØ§Ù„Ù…Ø­Ø§Ù…Ø§Ø© Ø§Ù„Ø´Ø±ÙŠÙƒØ© Ø­ÙˆÙ„ Ø§Ù„Ø¹Ø§Ù„Ù…ØŒ Ù†Ù‚Ø¯Ù… Ø®Ø¯Ù…Ø§Øª Ø¥Ù†ÙØ§Ø° Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© ÙˆØ£ÙˆØ§Ù…Ø± Ø­Ø¬Ø² Ø¹Ø§Ø¨Ø±Ø© Ù„Ù„Ø­Ø¯ÙˆØ¯ Ø¨Ø³Ø±Ø¹Ø© ÙˆØ³Ù„Ø§Ø³Ø© ØªØ§Ù…Ø© Ù„Ø­Ù…Ø§ÙŠØ© Ø­Ù‚ÙˆÙ‚ Ø¹Ù…Ù„Ø§Ø¦Ù†Ø§ Ø§Ù„Ù…Ø§Ù„ÙŠØ©.',
-      statCountries: 'Ø¯ÙˆÙ„Ø© Ø´Ø±ÙŠÙƒØ© Ù†Ø´Ø·Ø©',
-      statFirms: 'Ø´Ø±ÙƒØ© Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© Ø´Ø±ÙŠÙƒØ©',
-      statCoord: 'ØªÙ†Ø³ÙŠÙ‚ Ø¹Ù„Ù‰ Ù…Ø¯Ø§Ø± Ø§Ù„Ø³Ø§Ø¹Ø©',
-      statRecovery: 'Ù…Ø¹Ø¯Ù„ Ù†Ø¬Ø§Ø­ Ø§Ù„Ø¯Ø¹Ù… ÙˆØ§Ù„Ø§Ø³ØªØ±Ø¯Ø§Ø¯',
-      exploreBtn: 'Ø§Ø³ØªÙƒØ´Ù Ø§Ù„Ø´Ø¨ÙƒØ© Ø§Ù„Ø¹Ø§Ù„Ù…ÙŠØ©',
-      registerEyebrow: 'ØªÙ…ÙƒÙŠÙ† Ø§Ù„Ø£Ø¹Ù…Ø§Ù„ Ø§Ù„Ø¹Ø§Ù„Ù…ÙŠØ©',
-      registerTitle: 'ØªÙ…ÙƒÙŠÙ† Ø§Ù„Ø£Ø¹Ù…Ø§Ù„ Ø§Ù„ØªØ¬Ø§Ø±ÙŠØ© Ø§Ù„Ø¹Ø§Ù„Ù…ÙŠØ© Ù…Ù† Ø®Ù„Ø§Ù„ Ø§Ù„Ø®Ø¨Ø±Ø© Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ©',
-      registerDesc1: 'Ø¨Ø±Ø²Øª Ø¯ÙˆÙ„Ø© Ø§Ù„Ø¥Ù…Ø§Ø±Ø§Øª Ø§Ù„Ø¹Ø±Ø¨ÙŠØ© Ø§Ù„Ù…ØªØ­Ø¯Ø© ÙƒÙ…Ø±ÙƒØ² Ø£Ø¹Ù…Ø§Ù„ Ø¹Ø§Ù„Ù…ÙŠØŒ Ø­ÙŠØ« ØªØ¬ØªØ°Ø¨ Ø§Ù„Ù…Ø³ØªØ«Ù…Ø±ÙŠÙ† ÙˆØ±ÙˆØ§Ø¯ Ø§Ù„Ø£Ø¹Ù…Ø§Ù„ Ù…Ù† Ø¬Ù…ÙŠØ¹ Ø£Ù†Ø­Ø§Ø¡ Ø§Ù„Ø¹Ø§Ù„Ù…. ÙˆÙ…Ù† Ø®Ù„Ø§Ù„ Ø¬Ù…Ø¹ÙŠØ© Ù„ÙˆØ¬ÙŠÙƒØ§Ù„ Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠØ© (LLA)ØŒ Ù†Ø¯ÙŠØ± Ø´Ø¨ÙƒØ© ÙˆØ§Ø³Ø¹Ø© Ù…Ù† Ø§Ù„Ø®Ø¨Ø±Ø© ÙÙŠ Ø£ÙƒØ«Ø± Ù…Ù† 130 Ø¯ÙˆÙ„Ø©.',
-      registerDesc2: 'Ù…Ù† Ø®Ù„Ø§Ù„ Ø§Ù„Ø´Ø±Ø§ÙƒØ© Ù…Ø¹Ù†Ø§ØŒ ÙŠÙ…ÙƒÙ† Ù„Ù„Ù…Ø¤Ø³Ø³Ø§Øª ÙˆØ§Ù„Ø´Ø±ÙƒØ§Øª Ø§Ù„ÙƒØ¨ÙŠØ±Ø© Ø§Ù„ÙˆØµÙˆÙ„ Ø¥Ù„Ù‰ Ø®Ø¯Ù…Ø§Øª Ù‚ÙˆÙŠØ© ÙˆØ³Ù„Ø³Ø©ØŒ Ù…Ù…Ø§ ÙŠÙ…Ù‡Ø¯ Ø§Ù„Ø·Ø±ÙŠÙ‚ Ù„Ù„Ù…Ø³ØªÙ‚Ø¨Ù„ Ù‚Ø§Ù†ÙˆÙ†ÙŠØ§Ù‹ ÙˆÙŠÙ†ÙˆØ¹ Ù…ØµØ§Ø¯Ø± Ø¥ÙŠØ±Ø§Ø¯Ø§ØªÙ‡Ù… Ø¥Ù„Ù‰ Ø£Ø³ÙˆØ§Ù‚ Ø¬Ø¯ÙŠØ¯Ø©.',
-      formHeader: 'Ø³Ø¬Ù„ Ø§Ù‡ØªÙ…Ø§Ù…Ùƒ Ø§Ù„ÙŠÙˆÙ…',
-      formDesc: 'Ø§Ù†Ø¶Ù… Ø¥Ù„Ù‰ Ø´Ø¨ÙƒØªÙ†Ø§ Ø§Ù„Ø¹Ø§Ù„Ù…ÙŠØ© Ù…Ù† Ø§Ù„Ø´Ø±ÙƒØ§Ø¡ Ø§Ù„Ù‚Ø§Ù†ÙˆÙ†ÙŠÙŠÙ†.',
-      successHeader: 'Ø´ÙƒØ±Ø§Ù‹ Ù„ØªØ³Ø¬ÙŠÙ„Ùƒ',
-      successDesc: 'Ø³Ù†Ù‚ÙˆÙ… Ø¨Ù…Ø±Ø§Ø¬Ø¹Ø© Ø·Ù„Ø¨Ùƒ ÙˆØ§Ù„ØªÙˆØ§ØµÙ„ Ù…Ø¹Ùƒ Ù‚Ø±ÙŠØ¨Ø§Ù‹.',
-      labelName: 'Ø§Ù„Ø§Ø³Ù… Ø¨Ø§Ù„ÙƒØ§Ù…Ù„',
-      labelEmail: 'Ø§Ù„Ø¨Ø±ÙŠØ¯ Ø§Ù„Ø¥Ù„ÙƒØªØ±ÙˆÙ†ÙŠ',
-      labelCompany: 'Ø§Ù„Ø´Ø±ÙƒØ© / Ø¬Ù‡Ø© Ø§Ù„Ø¹Ù…Ù„',
-      labelCountry: 'Ø§Ù„Ø¯ÙˆÙ„Ø©',
-      submitBtn: 'ØªÙ‚Ø¯ÙŠÙ… Ø§Ù„Ø·Ù„Ø¨'
+      eyebrow: 'التعاون الدولي',
+      title: 'جمعية لوجيكال القانونية (LLA)',
+      desc: 'جمعية لوجيكال القانونية هي مبادرة من مجموعة لوجيكال حيث نرتبط بالخبير (محامون، مستشارون قانونيون للشركات، أخصائيو تحصيل ومستشارون) حول العالم في أكثر من 130 دولة.',
+      netEyebrow: 'مكاتب التنسيق العالمية',
+      netTitle: 'تكامل قانوني عابر للقارات',
+      leadLabel: 'المنسق الرئيسي:',
+      connLabel: 'المكاتب الشريكة:',
+      leadEyebrow: 'مجلس جمعية لوجيكال',
+      leadTitle: 'شراكات قانونية بإشراف خبراء',
+      collEyebrow: 'تكامل وتحصيل عابر للحدود',
+      collTitle: 'شبكة إنفاذ قانونية سريعة وعابرة للحدود',
+      collDesc: 'من خلال ربط مكاتب التنسيق والمحاماة الشريكة حول العالم، نقدم خدمات إنفاذ قانونية وأوامر حجز عابرة للحدود بسرعة وسلاسة تامة لحماية حقوق عملائنا المالية.',
+      statCountries: 'دولة شريكة نشطة',
+      statFirms: 'شركة قانونية شريكة',
+      statCoord: 'تنسيق على مدار الساعة',
+      statRecovery: 'معدل نجاح الدعم والاسترداد',
+      exploreBtn: 'استكشف الشبكة العالمية',
+      registerEyebrow: 'تمكين الأعمال العالمية',
+      registerTitle: 'تمكين الأعمال التجارية العالمية من خلال الخبرة القانونية',
+      registerDesc1: 'برزت دولة الإمارات العربية المتحدة كمركز أعمال عالمي، حيث تجتذب المستثمرين ورواد الأعمال من جميع أنحاء العالم. ومن خلال جمعية لوجيكال القانونية (LLA)، ندير شبكة واسعة من الخبرة في أكثر من 130 دولة.',
+      registerDesc2: 'من خلال الشراكة معنا، يمكن للمؤسسات والشركات الكبيرة الوصول إلى خدمات قوية وسلسة، مما يمهد الطريق للمستقبل قانونياً وينوع مصادر إيراداتهم إلى أسواق جديدة.',
+      formHeader: 'سجل اهتمامك اليوم',
+      formDesc: 'انضم إلى شبكتنا العالمية من الشركاء القانونيين.',
+      successHeader: 'شكراً لتسجيلك',
+      successDesc: 'سنقوم بمراجعة طلبك والتواصل معك قريباً.',
+      labelName: 'الاسم بالكامل',
+      labelEmail: 'البريد الإلكتروني',
+      labelCompany: 'الشركة / جهة العمل',
+      labelCountry: 'الدولة',
+      submitBtn: 'تقديم الطلب'
     },
     zh: {
-      eyebrow: 'è·¨å›½æ³•å¾‹åä½œ',
-      title: 'LLA - ç½—æ°æ³•å¾‹è”ç›Ÿ',
-      desc: 'LLA ç½—æ°æ³•å¾‹è”ç›Ÿæ˜¯ç”± Lawgical Groupï¼ˆç½—æ°é¡¾é—®é›†å›¢ï¼‰å‘èµ·çš„å›½é™…æ³•å¾‹åä½œå€¡è®®ã€‚æˆ‘ä»¬ä¸Žå…¨çƒ 130 å¤šä¸ªå›½å®¶çš„å„é¢†åŸŸä¸“å®¶ï¼ˆåŒ…æ‹¬æ‰§ä¸šå¾‹å¸ˆã€å…¬å¸æ³•å¾‹é¡¾é—®ã€å€ºåŠ¡å‚¬æ”¶ä¸“å®¶åŠæ³•å¾‹é¡¾é—®ï¼‰å»ºç«‹äº†ç´§å¯†çš„åˆä½œä¼™ä¼´å…³ç³»ã€‚',
-      netEyebrow: 'LLA å…¨çƒåä½œç½‘ç»œ',
-      netTitle: 'å…¨çƒå„å¤§æ´²ä¸šåŠ¡éƒ¨',
-      leadLabel: 'é¦–å¸­åè°ƒå®˜:',
-      connLabel: 'å¯¹æŽ¥å…¨çƒå·¥ä½œç»„:',
-      leadEyebrow: 'LLA é¢†å¯¼å§”å‘˜ä¼š',
-      leadTitle: 'æŒ‡å¯¼å§”å‘˜ä¼šä¸Žè”ç»œå®˜å‘˜',
-      collEyebrow: 'LLA å…¨çƒä¸šåŠ¡ååŒ',
-      collTitle: 'é«˜è´¨æ•ˆçš„å…¨çƒåä½œç½‘ç»œ',
-      collDesc: 'æˆ‘ä»¬åœ¨å…¨çƒæ³•å¾‹æœåŠ¡å°ä¸Žæœ¬åœ°æ‰§è¡Œæœºæž„ä¹‹é—´å»ºç«‹å¹¶è¿è¥ç›´æŽ¥ã€å®žæ—¶çš„åä½œæ¸ é“ï¼Œå®žçŽ°æ°‘äº‹åˆ¤å†³çš„æ— ç¼è·¨å¢ƒæ‰§è¡Œå’Œèµ„äº§å›žæ”¶ã€‚',
-      statCountries: 'åä½œè¦†ç›–å›½å®¶',
-      statFirms: 'åˆä½œä¼™ä¼´äº‹åŠ¡æ‰€',
-      statCoord: 'è·¨æ—¶åŒºé«˜æ•ˆåä½œ',
-      statRecovery: 'æ‰§è¡Œä¸Žå›žæ”¶æ”¯æŒçŽ‡',
-      exploreBtn: 'æŽ¢ç´¢å…¨çƒåˆä½œç½‘ç»œ',
-      registerEyebrow: 'èµ‹èƒ½å…¨çƒå•†åŠ¡',
-      registerTitle: 'ä»¥æ³•å¾‹ä¸“ä¸šçŸ¥è¯†èµ‹èƒ½å…¨çƒå•†ä¸šå‘å±•',
-      registerDesc1: 'é˜¿æ‹‰ä¼¯è”åˆé…‹é•¿å›½ï¼ˆé˜¿è”é…‹ï¼‰å·²æˆä¸ºå…¨çƒå•†ä¸šæž¢çº½ï¼Œå¸å¼•ç€ä¸–ç•Œå„åœ°çš„æŠ•èµ„è€…å’Œåˆ›ä¸šè€…ã€‚åœ¨ Lawgical Groupï¼Œæˆ‘ä»¬é€šè¿‡ LLA ç½—æ°æ³•å¾‹è”ç›Ÿåœ¨è¶…è¿‡ 130 ä¸ªå›½å®¶è¿è¥ç€å¹¿æ³›çš„ä¸“å®¶åˆä½œç½‘ç»œã€‚',
-      registerDesc2: 'é€šè¿‡ä¸Žæˆ‘ä»¬åˆä½œï¼Œä¸­å°ä¼ä¸šå’Œå¤§åž‹é›†å›¢å¯ä»¥èŽ·å¾—å¼ºå¤§è€Œæ— ç¼çš„æ³•å¾‹å’Œä¸šåŠ¡æ”¯æŒï¼Œåˆæ³•åˆè§„åœ°ä¸ºæœªæ¥å‘å±•é“ºå¹³é“è·¯ï¼Œå¹¶å°†ä¸šåŠ¡æ”¶å…¥æ¥æºæ‹“å±•åˆ°æ–°å¸‚åœºã€‚',
-      formHeader: 'å³åˆ»æ³¨å†ŒåŠ å…¥',
-      formDesc: 'åŠ å…¥æˆ‘ä»¬çš„å…¨çƒæ³•å¾‹åˆä½œä¼™ä¼´ç½‘ç»œã€‚',
-      successHeader: 'æ³¨å†Œä¿¡æ¯å·²æäº¤',
-      successDesc: 'æˆ‘ä»¬å°†å®¡æ ¸æ‚¨çš„æäº¤å†…å®¹ï¼Œå¹¶å°½å¿«ä¸Žæ‚¨è”ç³»ã€‚',
-      labelName: 'å®Œæ•´å§“å',
-      labelEmail: 'ç”µå­é‚®ç®±',
-      labelCompany: 'å…¬å¸ / å¾‹å¸ˆäº‹åŠ¡æ‰€',
-      labelCountry: 'æ‰€å±žå›½å®¶',
-      submitBtn: 'æäº¤ç”³è¯·'
+      eyebrow: '跨国法律协作',
+      title: 'LLA - 罗杰法律联盟',
+      desc: 'LLA 罗杰法律联盟是由 Lawgical Group（罗杰顾问集团）发起的国际法律协作倡议。我们与全球 130 多个国家的各领域专家（包括执业律师、公司法律顾问、债务催收专家及法律顾问）建立了紧密的合作伙伴关系。',
+      netEyebrow: 'LLA 全球协作网络',
+      netTitle: '全球各大洲业务部',
+      leadLabel: '首席协调官:',
+      connLabel: '对接全球工作组:',
+      leadEyebrow: 'LLA 领导委员会',
+      leadTitle: '指导委员会与联络官员',
+      collEyebrow: 'LLA 全球业务协同',
+      collTitle: '高质效的全球协作网络',
+      collDesc: '我们在全球法律服务台与本地执行机构之间建立并运营直接、实时的协作渠道，实现民事判决的无缝跨境执行和资产回收。',
+      statCountries: '协作覆盖国家',
+      statFirms: '合作伙伴事务所',
+      statCoord: '跨时区高效协作',
+      statRecovery: '执行与回收支持率',
+      exploreBtn: '探索全球合作网络',
+      registerEyebrow: '赋能全球商务',
+      registerTitle: '以法律专业知识赋能全球商业发展',
+      registerDesc1: '阿拉伯联合酋长国（阿联酋）已成为全球商业枢纽，吸引着世界各地的投资者和创业者。在 Lawgical Group，我们通过 LLA 罗杰法律联盟在超过 130 个国家运营着广泛的专家合作网络。',
+      registerDesc2: '通过与我们合作，中小企业和大型集团可以获得强大而无缝的法律和业务支持，合法合规地为未来发展铺平道路，并将业务收入来源拓展到新市场。',
+      formHeader: '即刻注册加入',
+      formDesc: '加入我们的全球法律合作伙伴网络。',
+      successHeader: '注册信息已提交',
+      successDesc: '我们将审核您的提交内容，并尽快与您联系。',
+      labelName: '完整姓名',
+      labelEmail: '电子邮箱',
+      labelCompany: '公司 / 律师事务所',
+      labelCountry: '所属国家',
+      submitBtn: '提交申请'
     }
   }[lang] || {};
 
@@ -2327,7 +2325,6 @@ function LLAPage({ lang }) {
 
   return (
     <main className="bg-[var(--color-bg)] text-[var(--color-text)] relative">
-      <PageScrollTracker sections={trackerSections} lang={lang} />
       <style>{`
         @keyframes dashMove {
           to {
@@ -2381,7 +2378,7 @@ function LLAPage({ lang }) {
                         </h3>
                       </div>
                       <span className="text-brand-gold text-xs transition-transform duration-300" style={{ transform: isActive ? 'rotate(45deg)' : 'rotate(0deg)' }}>
-                        âœš
+                        ✚
                       </span>
                     </div>
                     <div className="network-desk-details">
@@ -2583,7 +2580,7 @@ function LLAPage({ lang }) {
               
               {submitted ? (
                 <div className="text-center py-12">
-                  <div className="text-brand-gold text-4xl mb-4">âœ“</div>
+                  <div className="text-brand-gold text-4xl mb-4">✓</div>
                   <h4 className="text-lg font-heading font-bold text-[var(--color-text)] mb-2">{T.successHeader}</h4>
                   <p className="text-[var(--color-text-muted)] text-xs">{T.successDesc}</p>
                 </div>
